@@ -8,13 +8,13 @@ Trang tổng hợp các **VTuber (Virtual YouTuber) Việt Nam** tiêu biểu, �
 
 ## 📑 Mục lục
 
-1. [VTuber quy mô lớn (100.000+ Subscribers)](#-1-vtuber-quy-mô-lớn-100000-subscribers)
-2. [VTuber nổi bật & tầm trung (20.000 – 100.000 Subscribers)](#-2-vtuber-nổi-bật--tầm-trung-20000--100000-subscribers)
-3. [VTuber thuộc các Dự án / Công ty tiêu biểu](#-3-vtuber-thuộc-các-dự-án--công-ty-tiêu-biểu)
-4. [VTuber Indie kỳ cựu & hoạt động sôi nổi](#-4-vtuber-indie-kỳ-cựu--hoạt-động-sôi-nổi)
-5. [VTuber thế hệ mới & mới ra mắt (2025 – 2026)](#-5-vtuber-thế-hệ-mới--mới-ra-mắt-2025--2026)
-6. [Một số gương mặt đã tốt nghiệp (Lưu trữ lịch sử)](#-6-một-số-gương-mặt-đã-tốt-nghiệp-lưu-trữ-lịch-sử)
-7. [Các Dự án / Nhóm VTuber nổi bật tại Việt Nam](#-7-các-dự-án--nhóm-vtuber-nổi-bật-tại-việt-nam)
+1. [VTuber quy mô lớn (100.000+ Subscribers)](#1-vtuber-quy-mo-lon-100000-subscribers)
+2. [VTuber nổi bật & tầm trung (20.000 – 100.000 Subscribers)](#2-vtuber-noi-bat-tam-trung-20000-100000-subscribers)
+3. [VTuber thuộc các Dự án / Công ty tiêu biểu](#3-vtuber-thuoc-cac-du-an-cong-ty-tieu-bieu)
+4. [VTuber Indie kỳ cựu & hoạt động sôi nổi](#4-vtuber-indie-ky-cuu-hoat-ong-soi-noi)
+5. [VTuber thế hệ mới & mới ra mắt (2025 – 2026)](#5-vtuber-the-he-moi-moi-ra-mat-2025-2026)
+6. [Một số gương mặt đã tốt nghiệp (Lưu trữ lịch sử)](#6-mot-so-guong-mat-a-tot-nghiep-luu-tru-lich-su)
+7. [Các Dự án / Nhóm VTuber nổi bật tại Việt Nam](#7-cac-du-an-nhom-vtuber-noi-bat-tai-viet-nam)
 
 ---
 
