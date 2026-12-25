@@ -49,7 +49,7 @@
 | **Chủng loài / Danh hiệu** | Kẻ ngoại lai nửa người nửa Ma cà rồng *(đến từ Underworld)* |
 | **Biểu tượng (Emoji)** | 🦇 |
 | **Ngày ra mắt (Pre-debut)** | 05/10/2026 *(Voice Teaser: 22/09/2026; dự kiến ban đầu: 28/09/2026)* |
-| **Đơn vị chủ quản / Quản lý** | **Tự do (Independent)**<br>• Quản lý kênh: **Catty** |
+| **Đơn vị chủ quản / Quản lý** | **Tự do (Independent)**<br>• Quản lý kênh: **[Catty](./06-catty-support.md)** |
 | **Trạng thái** | Đang hoạt động *(giai đoạn Pre-debut, chuẩn bị model độc quyền cho Debut chính thức)* |
 | **Ngày sinh** | 28 tháng 9 |
 | **Cung hoàng đạo** | Thiên Bình (Libra) |
@@ -154,7 +154,7 @@ Từ một cuộc gặp gỡ định mệnh tại đây, Iris quyết định th
 * **Chuyện "ngược đời" cùng quản lý Catty:** Trong buổi stream Halloween ngày **31/10/2026**, quản lý **Catty** bất ngờ debut hẳn một **model mới độc quyền** trước cả khi Iris kịp ra mắt model độc quyền của mình — khiến cả hai đùa vui rằng *"chúng ta có model quản lý mới trước cả Iris và GTA 6"*.
 * **"Chiến thuật vô đạo bất lương" trong Plants vs. Zombies:** Iris có thói quen đặt cây phòng thủ lên tận hàng đầu tiên để dành toàn bộ diện tích phía sau trồng cây tấn công và rất chuộng dùng Nấm Hạt Nhân *(Doom-shroom)* để dọn sạch đợt quái cuối *(Final Wave)*.
 * **Nói không với 18+ & Đề cao bảo mật VTuber:** Iris duy trì định hướng nội dung sạch sẽ *(nói không với yếu tố 18+)* và cực kỳ coi trọng nguyên tắc giữ kín danh tính đời thực của văn hóa VTuber.
-* **Kỷ niệm tại lễ hội:** Iris từng ghé tham dự sự kiện **Hobby Horizon** và ủng hộ mua vật phẩm *(merch)* của tiền bối **Kronus Genovius**.
+* **Kỷ niệm tại lễ hội:** Iris từng ghé tham dự sự kiện **Hobby Horizon** và ủng hộ mua vật phẩm *(merch)* của tiền bối **[Kronus Genovius](./02-kronus-genovius-vtuber.md)**.
 
 ---
 

@@ -116,7 +116,7 @@ Thế nhưng, vì một sự cố bất ngờ khiến toàn bộ sức mạnh b�
 * **2023:** Loạt video cover hài hước lời Việt như *KAWAIKUTE GOMEN TIẾNG VIỆT* *(~793K lượt xem)* và *[COVER TIẾNG VIỆT] Kyoufuu All Back Quạc Quạc* *(~55K lượt xem)* giúp tên tuổi Miruku lan tỏa rộng rãi trong cộng đồng VTuber Việt Nam.
 
 ### Năm 2024 – Gia nhập LuAmi Media & Vươn ra sân khấu quốc tế
-* **02/05/2024:** Chính thức được công bố gia nhập dự án truyền thông **LuAmi Media** (thế hệ **ZERO**) cùng Káo Pinku, Suwaa Hakirin, Tani Kami và Gumi Gumi.
+* **02/05/2024:** Chính thức được công bố gia nhập dự án truyền thông **LuAmi Media** (thế hệ **ZERO**) cùng Káo Pinku, Suwaa Hakirin, [Tani Kami](./03-tani-kami-vtuber.md) và Gumi Gumi.
 * **04/07/2024:** Lễ hội văn hóa Nhật Bản **MARUYA** (Thái Lan) thông báo các VTuber của **LuAmi Media** sẽ tham gia **MARUYA #40 Tanabata Festival** (06–07/07/2024) với vai trò khách mời.
 * **02–03/11/2024:** Kỳ lễ hội **Hobby Horizon: Escape Velocity Relaunch** *(dời lịch từ 20–21/07/2024)* diễn ra tại TP.HCM với sự góp mặt của các thành viên LuAmi Media.
 

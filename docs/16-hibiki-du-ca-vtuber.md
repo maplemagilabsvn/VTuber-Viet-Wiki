@@ -28,7 +28,7 @@
 
 ---
 
-**Hibiki Du Ca** (`響ゆうか`, thường gọi tắt là **Du Ca**) là một nữ **VTuber Việt Nam** trực thuộc thế hệ đầu tiên (**Gen 1 – Rainbow**) của **&BLOOM Project** *(tiền thân là **NIJIGEN Vtuber Project**)* cùng với Akatsuki Ban Mai. Chính thức ra mắt (debut) vào ngày **8 tháng 8 năm 2021**, Du Ca gây ấn tượng mạnh nhờ hình tượng "vị thần đi đây đó ca hát vì đam mê ẩm thực Việt Nam", giọng hát truyền cảm với loạt bản cover đạt hàng trăm nghìn lượt xem và lối trò chuyện lầy lội, duyên dáng. Cô là thành viên có lượng người đăng ký và lượt xem dẫn đầu trong đại gia đình NIJIGEN / &BLOOM.
+**Hibiki Du Ca** (`響ゆうか`, thường gọi tắt là **Du Ca**) là một nữ **VTuber Việt Nam** trực thuộc thế hệ đầu tiên (**Gen 1 – Rainbow**) của **&BLOOM Project** *(tiền thân là **NIJIGEN Vtuber Project**)* cùng với [Akatsuki Ban Mai](./38-akatsuki-ban-mai-vtuber.md). Chính thức ra mắt (debut) vào ngày **8 tháng 8 năm 2021**, Du Ca gây ấn tượng mạnh nhờ hình tượng "vị thần đi đây đó ca hát vì đam mê ẩm thực Việt Nam", giọng hát truyền cảm với loạt bản cover đạt hàng trăm nghìn lượt xem và lối trò chuyện lầy lội, duyên dáng. Cô là thành viên có lượng người đăng ký và lượt xem dẫn đầu trong đại gia đình NIJIGEN / &BLOOM.
 
 ---
 
@@ -86,7 +86,7 @@
 * **Nội dung chủ đạo:**
   * **Âm nhạc, Karaoke & Cover:** Ra mắt đều đặn các bản cover V-Pop, J-Pop, Vocaloid và nhạc quốc tế chất lượng cao cùng nhiều buổi *Karaoke / Singing Stream* kéo dài hàng giờ.
   * **Chuyên mục định kỳ *Bar Con Thỏ*:** Talkshow tâm sự được phát sóng từ tháng 8/2021, nơi khán giả điền form gửi câu chuyện cá nhân để Du Ca bốc gacha, lắng nghe, góp ý và "pha chế" những ly nước đặc biệt.
-  * **Livestream Gaming & Reaction:** Trải nghiệm đa dạng thể loại game từ giải đố/kinh dị (*Rusty Lake Paradise*, *Tenebris Somnia*, *Shift at Midnight*), game thư giãn (*Petit Planet*, *Feeding Frenzy 2*, *Ring Fit Adventure*), thi đấu/xem giải **Puyo Puyo** chính thức của SEGA đến chuỗi reaction chương trình thực tế (*Anh Trai Vượt Ngàn Chông Gai* 2024 & 2026) và vlog IRL (*Suối Tiên* cùng Kitou An Sa).
+  * **Livestream Gaming & Reaction:** Trải nghiệm đa dạng thể loại game từ giải đố/kinh dị (*Rusty Lake Paradise*, *Tenebris Somnia*, *Shift at Midnight*), game thư giãn (*Petit Planet*, *Feeding Frenzy 2*, *Ring Fit Adventure*), thi đấu/xem giải **Puyo Puyo** chính thức của SEGA đến chuỗi reaction chương trình thực tế (*Anh Trai Vượt Ngàn Chông Gai* 2024 & 2026) và vlog IRL (*Suối Tiên* cùng [Kitou An Sa](./20-kitou-an-sa-vtuber.md)).
   * **Collab & Đa ngôn ngữ:** Thường xuyên thực hiện các buổi stream bằng tiếng Anh cùng cộng đồng quốc tế và các buổi collab sôi nổi cùng các thành viên **&BLOOM** và **FRAMERS**.
 
 ---
@@ -154,7 +154,7 @@
 
 * **AniAni Festival x NIJIGEN (27/01/2022):** Góp mặt giao lưu cùng đồng đội Gen 1 Akatsuki Ban Mai trong sự kiện đầu năm 2022 của dự án NIJIGEN *(địa điểm và hình thức sân khấu chi tiết: Đang cập nhật)*.
 * **Chiến dịch quảng bá manga *Blue Period* – NXB Trẻ x Hibiki Du Ca (06–07/2022):** Hợp tác cùng Nhà xuất bản Trẻ để giới thiệu tựa manga *Blue Period* phát hành mùa hè năm 2022 tại Việt Nam.
-* **Ra mắt tiểu nhóm trên Bilibili (10/2022):** Debut trực tuyến cùng **Sirens4U** (23/10/2022, gồm Hibiki Du Ca, Misora Kanon, Natsumi Hạ Chi, Nika Linh Lan — mảng âm nhạc) và **Talk-a-Tea** (25/10/2022, gồm Hibiki Du Ca, Kisaki Thiên Trà, Nika Linh Lan — mảng trò chuyện).
+* **Ra mắt tiểu nhóm trên Bilibili (10/2022):** Debut trực tuyến cùng **Sirens4U** (23/10/2022, gồm Hibiki Du Ca, [Misora Kanon](./17-kanon-vtuber.md), [Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md), [Nika Linh Lan](./19-nika-linh-lan-vtuber.md) — mảng âm nhạc) và **Talk-a-Tea** (25/10/2022, gồm Hibiki Du Ca, [Kisaki Thiên Trà](./37-kisaki-thien-tra-vtuber.md), Nika Linh Lan — mảng trò chuyện).
 * **Japan Trend Festival 2023 (23–24/09/2023 – Nhà Văn hóa Thanh niên TP.HCM, số 4 Phạm Ngọc Thạch, Q.1):** Lễ hội giao lưu văn hóa Nhật – Việt nhân kỷ niệm 50 năm thiết lập quan hệ ngoại giao Việt Nam – Nhật Bản. Hibiki Du Ca góp mặt trình diễn sân khấu *(ghi nhận fancam tiết mục "Kawaikutegomen")* và phát động tặng vé miễn phí trên kênh YouTube.
 * **Sự kiện Offline riêng & Kỷ niệm 5 năm `#DUCA55` (2023 & 08/2026):** Tổ chức gặp gỡ người hâm mộ trực tiếp *(ghi nhận teaser `HIBIKI DU CA'S OFFICIAL OFFLINE` năm 2023 và chuỗi stream mở bán vé, tặng vé và recap `OFFLINE #DUCA55` tháng 7–8/2026; địa điểm chi tiết: Đang cập nhật)*.
 * **Sự kiện Collab trực tuyến &BLOOM & Niji Ent (2026):** *Ngày hội Niji Ent (&BLOOM + FRAMERS)* (21/06/2026), *&BLOOM Tái ngộ dịp Halloween 2026* (31/10/2026).

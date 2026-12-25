@@ -22,7 +22,7 @@
 
 ---
 
-**Tunako** (thường gọi là **Tuna**, tên kênh **Tunako VTuber**) là một nam **VTuber Việt Nam** hoạt động tự do, bắt đầu lên sóng giai đoạn *Pre-debut* trên YouTube từ ngày **9 tháng 11 năm 2026**. Là em trai ruột của nam VTuber nổi tiếng **Kronus Genovius**, Tunako nhanh chóng tạo dấu ấn riêng cực kỳ độc đáo trong cộng đồng VTuber Việt Nam nhờ định hướng nội dung **chuyên về lập trình (coding), giải đề thi đấu thuật toán (HSG Tin học, ICPC)** và nghiên cứu **Trí tuệ nhân tạo (AI)** dưới hình tượng chú sóc dễ thương *(thường bị anh trai trêu là **"sóc 'lọ'"**)*.
+**Tunako** (thường gọi là **Tuna**, tên kênh **Tunako VTuber**) là một nam **VTuber Việt Nam** hoạt động tự do, bắt đầu lên sóng giai đoạn *Pre-debut* trên YouTube từ ngày **9 tháng 11 năm 2026**. Là em trai ruột của nam VTuber nổi tiếng **[Kronus Genovius](./02-kronus-genovius-vtuber.md)**, Tunako nhanh chóng tạo dấu ấn riêng cực kỳ độc đáo trong cộng đồng VTuber Việt Nam nhờ định hướng nội dung **chuyên về lập trình (coding), giải đề thi đấu thuật toán (HSG Tin học, ICPC)** và nghiên cứu **Trí tuệ nhân tạo (AI)** dưới hình tượng chú sóc dễ thương *(thường bị anh trai trêu là **"sóc 'lọ'"**)*.
 
 ---
 

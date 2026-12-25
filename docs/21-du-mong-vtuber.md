@@ -121,12 +121,12 @@ Trên các bài báo giới thiệu thế hệ Gaming VTuber Việt Nam (GameK, 
 * **27/04/2025:** Đăng tải video tự giới thiệu *VTuber Self Introduction Q&A*.
 * **14/05/2025:** Vượt mốc **10.000 người đăng ký** trên YouTube.
 * **07/2025:** Tham gia cast giải đấu Valorant **Takobel Summer Rumble**.
-* **02/09/2025:** Ra mắt bản cover kết hợp cùng Kronus Genovius: *Alluring Secret ~Black Vow~*.
+* **02/09/2025:** Ra mắt bản cover kết hợp cùng [Kronus Genovius](./02-kronus-genovius-vtuber.md): *Alluring Secret ~Black Vow~*.
 
 ### Năm 2026 – Chuyển sang TI AMO GAMING VTUBER PROJECT
 * **06/04/2026:** Tổ chức buổi livestream `[THE BOSS DEBUT] THE TRUTH ABOUT US!`, đánh dấu giai đoạn chuyển đổi sang hoạt động dưới dự án **TI AMO GAMING VTUBER PROJECT** (đồng hành cùng Tri Tiên và Khả Ái).
 * **04/06/2026:** Bản cover *Alluring Secret: Black Vow* (Du Mộng x Kronus, bản reup) tiếp tục thu hút sự quan tâm lớn (hơn 47.000 lượt xem).
-* **Cuối năm 2026:** Phát hành thêm các bản cover hợp tác mới (*magnet -recall-*, *Alluring Secret ~Black Vow~* song ca cùng Tếu Tếu); kênh YouTube đạt khoảng **16.600 người đăng ký** và **752 video/livestream** (dưới handle `@DuMongCh.TIAMOs`).
+* **Cuối năm 2026:** Phát hành thêm các bản cover hợp tác mới (*magnet -recall-*, *Alluring Secret ~Black Vow~* song ca cùng [Tếu Tếu](./14-teu-teu-vtuber.md)); kênh YouTube đạt khoảng **16.600 người đăng ký** và **752 video/livestream** (dưới handle `@DuMongCh.TIAMOs`).
 
 ---
 

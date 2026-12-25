@@ -22,7 +22,7 @@
 
 ---
 
-**Catty** (còn được biết đến với biệt danh **Anh Cat** hoặc tên kênh phụ **Pikapoo1357**) là một **Quản lý VTuber** đứng sau kênh **IrisCh.**, đồng thời là **Support (nhân sự hỗ trợ kỹ thuật / hậu trường)** quen thuộc của nam VTuber **Kronus Genovius**. Bên cạnh công việc quản lý và hỗ trợ phía sau ống kính, Catty hiện cũng đang ấp ủ dự định trở thành một **VTuber Việt Nam** hoạt động tự do, song vẫn chưa có kế hoạch ra mắt (debut) chính thức cũng như chưa công bố hình ảnh tạo hình nhân vật.
+**Catty** (còn được biết đến với biệt danh **Anh Cat** hoặc tên kênh phụ **Pikapoo1357**) là một **Quản lý VTuber** đứng sau kênh **IrisCh.**, đồng thời là **Support (nhân sự hỗ trợ kỹ thuật / hậu trường)** quen thuộc của nam VTuber **[Kronus Genovius](./02-kronus-genovius-vtuber.md)**. Bên cạnh công việc quản lý và hỗ trợ phía sau ống kính, Catty hiện cũng đang ấp ủ dự định trở thành một **VTuber Việt Nam** hoạt động tự do, song vẫn chưa có kế hoạch ra mắt (debut) chính thức cũng như chưa công bố hình ảnh tạo hình nhân vật.
 
 ---
 
@@ -56,7 +56,7 @@
 | **Trạng thái** | Đang hoạt động với vai trò Quản lý / Support *(chưa chính thức debut VTuber)* |
 | **Ngôn ngữ** | Tiếng Việt |
 | **Định dạng Model** | *(Chưa có hình ảnh / model VTuber)* |
-| **Mối quan hệ nổi bật** | Quản lý của VTuber **IrisCh.**; Support thân cận của **Kronus Genovius** *(từng hỗ trợ kỹ thuật cho **Tunako**)* |
+| **Mối quan hệ nổi bật** | Quản lý của VTuber **IrisCh.**; Support thân cận của **Kronus Genovius** *(từng hỗ trợ kỹ thuật cho **[Tunako](./05-tunako-vtuber.md)**)* |
 | **Tên Fandom** | *(Đang cập nhật)* |
 
 ---

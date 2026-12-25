@@ -22,7 +22,7 @@
 
 ---
 
-**Kisaki Thiên Trà** *(希幸天茶 / キサキテンチャ / Kisaki Tencha)* là cựu nữ **VTuber Việt Nam** trực thuộc thế hệ thứ hai **Colors Of Wishes** của dự án **NIJIGEN Vtuber Project** *(nay đã đổi tên thành **&BLOOM Project** vào tháng 11/2025)*, hoạt động cùng hai đồng đội thế hệ 2 là **Misora Kanon** *(KaNon)* và **Natsumi Hạ Chi**. Đại diện cho sắc màu điều ước **Hạnh phúc** *(Happiness)*, cô chính thức ra mắt (debut) vào ngày **29 tháng 4 năm 2022** và đã **tốt nghiệp** vào ngày **27 tháng 5 năm 2024**.
+**Kisaki Thiên Trà** *(希幸天茶 / キサキテンチャ / Kisaki Tencha)* là cựu nữ **VTuber Việt Nam** trực thuộc thế hệ thứ hai **Colors Of Wishes** của dự án **NIJIGEN Vtuber Project** *(nay đã đổi tên thành **&BLOOM Project** vào tháng 11/2025)*, hoạt động cùng hai đồng đội thế hệ 2 là **[Misora Kanon](./17-kanon-vtuber.md)** *(KaNon)* và **[Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md)**. Đại diện cho sắc màu điều ước **Hạnh phúc** *(Happiness)*, cô chính thức ra mắt (debut) vào ngày **29 tháng 4 năm 2022** và đã **tốt nghiệp** vào ngày **27 tháng 5 năm 2024**.
 
 ---
 
@@ -54,7 +54,7 @@
 | **Màu sắc chủ đạo** | Vàng – Xanh trà / Xanh ngọc |
 | **Ngày ra mắt (Debut)** | 29/04/2022 (YouTube) |
 | **Ngày tốt nghiệp** | 27/05/2024 |
-| **Đơn vị chủ quản / Nhóm** | **NIJIGEN Vtuber Project** — Gen 2 *Colors Of Wishes* *(đã đổi tên thành &BLOOM Project từ 25/11/2025)*<br>• Tiểu nhóm: **Talk-a-Tea** *(cùng Hibiki Du Ca & Nika Linh Lan)* |
+| **Đơn vị chủ quản / Nhóm** | **NIJIGEN Vtuber Project** — Gen 2 *Colors Of Wishes* *(đã đổi tên thành &BLOOM Project từ 25/11/2025)*<br>• Tiểu nhóm: **Talk-a-Tea** *(cùng [Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md) & [Nika Linh Lan](./19-nika-linh-lan-vtuber.md))* |
 | **Trạng thái** | Đã tốt nghiệp *(ngừng hoạt động từ 27/05/2024)* |
 | **Tuổi** | 19 tuổi *(Lore)* |
 | **Ngày sinh** | 24 tháng 12 |
@@ -113,7 +113,7 @@ Rồi tại một vùng đất xa, một bé gái ra đời trong gia đình bì
 
 ### Năm 2023 – Các bản cover nổi bật
 * **18/06/2023:** Ra mắt bản cover **"Kawaikute Gomen" (可愛くてごめん)** của HoneyWorks.
-* **23/12/2023:** Xuất hiện trong teaser bản song ca *"Watashi no Tenshi" (ワタシノテンシ)* cùng đàn chị Gen 1 **Akatsuki Ban Mai**.
+* **23/12/2023:** Xuất hiện trong teaser bản song ca *"Watashi no Tenshi" (ワタシノテンシ)* cùng đàn chị Gen 1 **[Akatsuki Ban Mai](./38-akatsuki-ban-mai-vtuber.md)**.
 * **24/12/2023:** Phát hành bản cover **"Pretender"** *(Official Hige Dandism)* nhân dịp sinh nhật.
 
 ### Năm 2024 – Lễ tốt nghiệp

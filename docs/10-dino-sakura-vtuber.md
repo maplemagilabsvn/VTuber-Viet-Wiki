@@ -157,7 +157,7 @@ Sau hàng trăm triệu năm sống nhàm chán với sở thích ăn rễ cây 
 * **Ý nghĩa tên gọi:** **Dino Sakura** là viết tắt của *"Dinosaur Sakura"* (Khủng long hoa anh đào), kết hợp giữa mái tóc hồng hoa anh đào và áo choàng khủng long xanh lá nhạt.
 * **Sở thích:** Học hỏi kiến thức loài người, chơi game hay, thích rừng cây, thích ở một mình và thường xem **Doraemon**, **Shin – Cậu Bé Bút Chì**, **Thám tử lừng danh Conan** khi ăn cơm.
 * **Không thích:** Con người, "FBI", ăn quá no, bị gọi là *"lép"* hoặc *"cute"*, và người xem nhõng nhẽo.
-* **Mối quan hệ đồng nghiệp:** Có mối quan hệ thân thiết với **Kronus Genovius** và **Kagami Toki** (cùng mạng lưới **Vietuber Production**), từng có thời gian cộng tác nội dung với **Suwako Nao** *(Sứa Có Não)*.
+* **Mối quan hệ đồng nghiệp:** Có mối quan hệ thân thiết với **[Kronus Genovius](./02-kronus-genovius-vtuber.md)** và **[Kagami Toki](./12-kagami-toki-vtuber.md)** (cùng mạng lưới **Vietuber Production**), từng có thời gian cộng tác nội dung với **Suwako Nao** *([Sứa Có Não](./04-suwakonao-vtuber.md))*.
 * **Về các tranh cãi năm 2024 & quyền riêng tư:** Trong năm 2024, từng xảy ra sự cố lộ thông tin tài khoản nhận donate dẫn tới nhiều tranh cãi và đồn đoán trên mạng xã hội về đời tư của Dino Sakura. Cô từng lên tiếng phủ nhận các suy đoán này và giải thích lý do bảo mật thông tin cá nhân. Tuân thủ nguyên tắc bảo vệ quyền riêng tư, VTuber Việt Wiki **không đăng tải thông tin đời tư (PL)** hay giấy tờ cá nhân chưa được công khai.
 * **Tình trạng kênh sau tốt nghiệp:** Sau ngày 25/04/2025, kênh YouTube chính chuyển sang đăng video podcast *Bad Friends*; kênh phụ *Dino Sakura Shorts* và tài khoản TikTok `@dinosakura3` đã bị xóa.
 

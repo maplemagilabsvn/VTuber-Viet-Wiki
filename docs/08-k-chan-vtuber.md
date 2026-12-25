@@ -40,7 +40,7 @@
 
 ---
 
-**K CHAN** (tiếng Nhật: **Kちゃん** / **ケイちゃん**, còn được gọi là **Cây**, **Ki chan** hay **Meow Ngoo**) là một nữ **VTuber**, **cosplayer** và **streamer** hoạt động độc lập, song ngữ **Việt – Nhật** tại Việt Nam. Chính thức debut trên YouTube vào ngày **17 tháng 8 năm 2024**, K CHAN đồng hành chặt chẽ cùng **Du Chama** trong hệ sinh thái cộng đồng **Nhà Trẻ Mèo Giặt**. Kênh YouTube của cô ghi dấu ấn với hơn **106.000 người đăng ký** (đạt mốc 100K vào năm 2026) nhờ loạt bản cover nhạc Việt lời Nhật giàu cảm xúc, đàn hát guitar, vlog cosplay, kể chuyện hài hước và các buổi livestream giao lưu gần gũi.
+**K CHAN** (tiếng Nhật: **Kちゃん** / **ケイちゃん**, còn được gọi là **Cây**, **Ki chan** hay **Meow Ngoo**) là một nữ **VTuber**, **cosplayer** và **streamer** hoạt động độc lập, song ngữ **Việt – Nhật** tại Việt Nam. Chính thức debut trên YouTube vào ngày **17 tháng 8 năm 2024**, K CHAN đồng hành chặt chẽ cùng **[Du Chama](./09-du-chama-vtuber.md)** trong hệ sinh thái cộng đồng **Nhà Trẻ Mèo Giặt**. Kênh YouTube của cô ghi dấu ấn với hơn **106.000 người đăng ký** (đạt mốc 100K vào năm 2026) nhờ loạt bản cover nhạc Việt lời Nhật giàu cảm xúc, đàn hát guitar, vlog cosplay, kể chuyện hài hước và các buổi livestream giao lưu gần gũi.
 
 > **Lưu ý phân biệt:** Trang này viết về **K CHAN** — VTuber/cosplayer song ngữ Việt–Nhật tại Việt Nam (kênh `@Kchan_iu_dau_cua_toi` / `@Kchan_ケイちゃん`), **không phải** ca sĩ utaite người Philippines cùng nghệ danh K-chan (Alleah).
 

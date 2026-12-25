@@ -77,7 +77,7 @@
 
 **Tếu Tếu** là một sinh vật bí ẩn mang tuổi thọ vượt qua mọi không gian, từng sinh sống tại **Không gian X**. Vì yêu thích sự sống ở nơi đây, cô thường hay đùa giỡn cùng chúng. Tuy nhiên, khi không gian đi tới tận cùng thời gian và sụp đổ, Tếu Tếu rơi vào cảnh trôi dạt cô độc cho đến một ngày cô cảm nhận được một vết nứt kỳ lạ và đặt chân tới Trái Đất.
 
-Tổ chức mạo hiểm giả **FRAMERS** — đơn vị chuyên nghiên cứu các chiều không gian 4.0 và đào tạo tài năng streamer/Esports — đã tiếp nhận Tếu Tếu cùng các thành viên Gen 1 (**Du Mộng**, **Ảnh Phong**, **Ma Thắng**), mở ra hành trình trở thành thế hệ Gaming VTuber tiên phong gắn liền với thể thao điện tử. Theo lời giới thiệu trên *GameK* (05/2024), dù mang ngoại hình nhỏ nhắn, dễ thương, Tếu Tếu lại là thành viên bí ẩn nhất nhóm với hàng loạt "thử nghiệm" kỳ quái — nổi bật nhất là việc trộn Sting với Coca-Cola — và nhanh chóng gây chú ý trong cộng đồng *Valorant*.
+Tổ chức mạo hiểm giả **FRAMERS** — đơn vị chuyên nghiên cứu các chiều không gian 4.0 và đào tạo tài năng streamer/Esports — đã tiếp nhận Tếu Tếu cùng các thành viên Gen 1 (**[Du Mộng](./21-du-mong-vtuber.md)**, **[Ảnh Phong](./22-anh-phong-vtuber.md)**, **[Ma Thắng](./23-ma-thang-vtuber.md)**), mở ra hành trình trở thành thế hệ Gaming VTuber tiên phong gắn liền với thể thao điện tử. Theo lời giới thiệu trên *GameK* (05/2024), dù mang ngoại hình nhỏ nhắn, dễ thương, Tếu Tếu lại là thành viên bí ẩn nhất nhóm với hàng loạt "thử nghiệm" kỳ quái — nổi bật nhất là việc trộn Sting với Coca-Cola — và nhanh chóng gây chú ý trong cộng đồng *Valorant*.
 
 ---
 

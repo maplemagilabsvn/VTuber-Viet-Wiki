@@ -25,7 +25,7 @@
 
 ---
 
-**Tenan Haruhi** *(thường gọi thân mật là **Haru** hay **Haruheo**)* là một **VTuber Việt Nam** hiện hoạt động cùng nhóm **DEKOBU** *(cùng **Kagami Toki** và **Volcaly Deri**)* và từng là thành viên của dự án **4Light Vtuber Project** trước khi dự án giải thể vào tháng 11/2023. Nổi bật với nét tính cách lầy lội, những đoạn Shorts/meme hài hước, các buổi stream ASMR – vẽ tranh – chơi game đa dạng cùng giọng hát cảm xúc qua các bản cover, Tenan Haruhi còn ghi dấu ấn khi chính thức ra mắt **Model 3D (VRChat)** vào ngày **20 tháng 12 năm 2026**.
+**Tenan Haruhi** *(thường gọi thân mật là **Haru** hay **Haruheo**)* là một **VTuber Việt Nam** hiện hoạt động cùng nhóm **DEKOBU** *(cùng **[Kagami Toki](./12-kagami-toki-vtuber.md)** và **Volcaly Deri**)* và từng là thành viên của dự án **4Light Vtuber Project** trước khi dự án giải thể vào tháng 11/2023. Nổi bật với nét tính cách lầy lội, những đoạn Shorts/meme hài hước, các buổi stream ASMR – vẽ tranh – chơi game đa dạng cùng giọng hát cảm xúc qua các bản cover, Tenan Haruhi còn ghi dấu ấn khi chính thức ra mắt **Model 3D (VRChat)** vào ngày **20 tháng 12 năm 2026**.
 
 ---
 

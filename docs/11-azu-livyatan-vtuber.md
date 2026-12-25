@@ -98,7 +98,7 @@ Tuy nhiên, thay vì thực sự chinh phạt thế giới, "chiến binh báo t
 * **Phong cách cá nhân:** Tự nhận là một người **hướng nội**, nhưng trên sóng livestream và vlog lại rất lầy lội, duyên dáng, giàu tính giải trí và hay pha trò *(kênh gắn cảnh báo không dành cho khán giả dưới 16 tuổi; Twitch gắn nhãn 18+)*.
 * **Nội dung chủ đạo:**
   * **Cosplay & Chuỗi AZUVLOG:** Hóa thân thành nhiều nhân vật anime/game đình đám (*Ganyu*, *Nicole*, *Ellen Joe*, *Raiden Shogun*, *Ahri*, *Vivian*, *Umamusume*...) kết hợp quay vlog đời thường, chụp ảnh cosplay và đi lễ hội (*24h ở Phan Thiết*, *Một ngày làm mommy~*, vlog đi *Hobby Horizon*...).
-  * **Gaming & Collab:** Chơi *Valorant*, *Minecraft* (từng tham gia máy chủ *NejiVN*, *Sea of bel SMP*), game kinh dị (*Reanimal*), *Plants vs. Zombies*, các tựa game giải trí hài hước (*Drunken Goddess Reflux*, *Rule34dle*...). Thường xuyên collab và tạo clip Shorts vui nhộn cùng **Kronus Genovius** và các streamer khác.
+  * **Gaming & Collab:** Chơi *Valorant*, *Minecraft* (từng tham gia máy chủ *NejiVN*, *Sea of bel SMP*), game kinh dị (*Reanimal*), *Plants vs. Zombies*, các tựa game giải trí hài hước (*Drunken Goddess Reflux*, *Rule34dle*...). Thường xuyên collab và tạo clip Shorts vui nhộn cùng **[Kronus Genovius](./02-kronus-genovius-vtuber.md)** và các streamer khác.
   * **Freetalk, ASMR & Megalive:** Trò chuyện tâm sự, stream ASMR (*Zuzu tới chơi*), stream trả kèo theo cột mốc người đăng ký và các chuỗi **Megalive** kéo dài nhiều giờ.
 
 ---

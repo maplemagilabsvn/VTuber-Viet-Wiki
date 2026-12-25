@@ -116,7 +116,7 @@
 * **29/12/2023 (20:30):** Chính thức Debut Live2D trên YouTube với buổi phát sóng [`【DEBUT STREAM】BALD HAMSTER | Tani Kami`](https://www.youtube.com/watch?v=C83TTJ6Dr3A) (khi kênh đang ở mốc ~4.000 người đăng ký), gây ấn tượng mạnh với màn dò vé số trực tiếp ngay trên sóng.
 
 ### Năm 2024 – Gia nhập LuAmi Media & Bước ra sân khấu sự kiện
-* **02/05/2024:** Được công bố chính thức tham gia dự án truyền thông **LuAmi Media** (do Hobby Horizon triển khai) cùng các VTuber Káo Pinku, Suwaa Hakirin, Nyan Nyan Miruku và Gumi Gumi.
+* **02/05/2024:** Được công bố chính thức tham gia dự án truyền thông **LuAmi Media** (do Hobby Horizon triển khai) cùng các VTuber Káo Pinku, Suwaa Hakirin, [Nyan Nyan Miruku](./15-nyan-nyan-miruku-vtuber.md) và Gumi Gumi.
 * **02–03/11/2024:** Góp mặt tại lễ hội **Hobby Horizon** (Sky Expo, TP.HCM) với vai trò **VIP Guest** cùng dàn VTuber nhà LuAmi.
 
 ### Năm 2025 – Ra mắt Summer Outfit & Mở rộng mạch Lore

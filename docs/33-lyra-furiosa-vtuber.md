@@ -108,7 +108,7 @@ Sở hữu phản xạ cực nhạy cùng phong thái khó lường, Lyra luôn 
 ### Năm 2026 – Bứt phá mạnh mẽ với VALORANT & Cột mốc 13.6K+ người đăng ký
 * **01/2026:** Thực hiện series livestream phá đảo *Hollow Knight: Silksong* kéo dài nhiều tập.
 * **06/2026:** Đăng tải video Vietsub *落泪DJ 2026 Rơi Lệ Remix*, đạt hơn **6.300 lượt xem**.
-* **11/2026:** Được CelestiVE nhắc tới như một trong hai gương mặt kênh tài năng chủ lực (song hành cùng **ARASORA**) định hướng hợp tác nhãn hàng mảng FPS/Valorant trong bài viết *VTuber Marketing* trên `celestive.vn`.
+* **11/2026:** Được CelestiVE nhắc tới như một trong hai gương mặt kênh tài năng chủ lực (song hành cùng **[ARASORA](./36-arasora-vtuber.md)**) định hướng hợp tác nhãn hàng mảng FPS/Valorant trong bài viết *VTuber Marketing* trên `celestive.vn`.
 * **Cuối năm 2026:** Cán mốc khoảng **13.600 người đăng ký** cùng trên **440 video/livestream** trên kênh YouTube, trở thành kênh có lượng người đăng ký cao nhất trong đội hình hiển thị trên trang chủ CelestiVE.
 
 ---

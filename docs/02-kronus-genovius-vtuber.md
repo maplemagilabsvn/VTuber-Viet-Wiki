@@ -123,7 +123,7 @@ Sau khi nữ thần Ironus qua đời, một mảnh vỡ của chiếc khiên đ
 ### Năm 2024 – Gia nhập Vietuber Production & Bứt phá Nút Bạc
 * **27/04/2024:** Đạt **10.000 người đăng ký**.
 * **25/05/2024:** Đạt **20.000 người đăng ký**.
-* **30/05/2024:** Fanpage **Vietuber Studio (Vietuber Production)** công bố Kronus trở thành VTuber thuộc thế hệ đầu tiên của dự án cùng với Suwako Nao.
+* **30/05/2024:** Fanpage **Vietuber Studio (Vietuber Production)** công bố Kronus trở thành VTuber thuộc thế hệ đầu tiên của dự án cùng với [Suwako Nao](./04-suwakonao-vtuber.md).
 * **14/07/2024:** Công bố lịch ra mắt Model 3.0.
 * **28/07/2024:** Chính thức Debut **Model 3.0** (`【DEBUT MODEL 3.0】KRO ĐÃ CHÍNH THỨC NHẬP GIA TÙY TỤC`).
 * **14/08/2024:** Chạm mốc **100.000 người đăng ký** trên YouTube (Nút Bạc).
@@ -141,7 +141,7 @@ Sau khi nữ thần Ironus qua đời, một mảnh vỡ của chiếc khiên đ
 ## 🎪 Sự kiện nổi bật
 
 * **AniAni Fes Hà Nội (05/11/2023):** Tổ chức buổi **Offline Fan Meeting** đầu tiên tại Hà Nội (bay từ TP.HCM ra gặp gỡ người hâm mộ), mở gian hàng giao lưu và ra mắt các vật phẩm *merchandise* phiên bản giới hạn đầu tiên.
-* **Hobby Horizon 2025: Stellar Drift (Công bố 03/07/2025):** Góp mặt giao lưu cùng **Kagami Toki** tại một trong những lễ hội văn hóa giải trí và ACG lớn trong năm.
+* **Hobby Horizon 2025: Stellar Drift (Công bố 03/07/2025):** Góp mặt giao lưu cùng **[Kagami Toki](./12-kagami-toki-vtuber.md)** tại một trong những lễ hội văn hóa giải trí và ACG lớn trong năm.
 
 ---
 
@@ -156,7 +156,7 @@ Sau khi nữ thần Ironus qua đời, một mảnh vỡ của chiếc khiên đ
 * **【MV】Memento Mori - Étoile**
 * **【MV】COMPASS – Limbus Company** *(French Lyrics)*
 * **Genshin Impact: La Vaguelette** *(French Cover)*
-* **Alluring Secret: Black Vow** *(Song ca cùng Du Mộng)*
+* **Alluring Secret: Black Vow** *(Song ca cùng [Du Mộng](./21-du-mong-vtuber.md))*
 
 ### Video Debut & Shorts tiêu biểu
 * *NEW VTUBER: Kronus Genovius VOICE TEASER (ft. Krokonut Song)*

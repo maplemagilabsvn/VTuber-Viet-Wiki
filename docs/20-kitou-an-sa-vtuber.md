@@ -82,7 +82,7 @@
 * **Nội dung chủ đạo:**
   * **Livestream Gaming đa dạng:** Tập trung vào các tựa game **sinh tồn** (*Minecraft*...), game kinh dị – giật gân (*DON'T SCREAM*, *Exit 8*, *Buckshot Roulette*...) và game cạnh tranh (*Valorant*, *Liên Minh Huyền Thoại*).
   * **Trò chuyện (Freetalk) & Reaction:** Giao lưu tâm sự cùng khán giả, chia sẻ chuyện đời thường (như thói quen đặt đồ ăn online) và reaction các dự án hoạt hình Việt Nam (*Anime Vietnam 7.1.111*).
-  * **Shorts & Collab cộng đồng:** Sản xuất các video ngắn hài hước cùng các tiền bối trong &BLOOM/NIJIGEN (*Hibiki Du Ca*, chị em nhà Nika *Lan Linh – Linh Lan*) cũng như các thành viên *FRAMERS* (*Ma Thắng*, *Ảnh Phong*).
+  * **Shorts & Collab cộng đồng:** Sản xuất các video ngắn hài hước cùng các tiền bối trong &BLOOM/NIJIGEN (*[Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md)*, chị em nhà Nika *Lan Linh – Linh Lan*) cũng như các thành viên *FRAMERS* (*[Ma Thắng](./23-ma-thang-vtuber.md)*, *[Ảnh Phong](./22-anh-phong-vtuber.md)*).
 
 ---
 

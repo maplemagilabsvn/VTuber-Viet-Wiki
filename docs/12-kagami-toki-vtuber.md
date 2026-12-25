@@ -65,7 +65,7 @@
 | **Biểu tượng (Emoji)** | ⚙️🐱 |
 | **Màu sắc chủ đạo** | Hồng – Đen *(theo Model 2.0)* |
 | **Ngày ra mắt (Debut)** | 05/05/2024 (YouTube, 20:00 GMT+7) |
-| **Đơn vị chủ quản / Nhóm** | **DEKOBU** *(cùng Tenan Haruhi, Volcaly Deri)*<br>• Vietuber Production *(cựu thành viên thứ 4, 06/2024)*<br>• Tự do / Independent *(trước đây)* |
+| **Đơn vị chủ quản / Nhóm** | **DEKOBU** *(cùng [Tenan Haruhi](./29-tenan-haruhi-vtuber.md), Volcaly Deri)*<br>• Vietuber Production *(cựu thành viên thứ 4, 06/2024)*<br>• Tự do / Independent *(trước đây)* |
 | **Trạng thái** | Đang hoạt động |
 | **Tuổi** | 1.000 tuổi *(theo thiết lập Fandom; tái sinh thành nữ sinh trung học cơ sở trên Trái Đất)* |
 | **Ngày sinh** | 16 tháng 11 *(HoloList ghi mốc 16/11/2013 theo hồ sơ nhân vật)* |
@@ -119,7 +119,7 @@ Bị mất hết sức mạnh thần linh, để mưu sinh và từng bước kh
 
 ### Năm 2025 – Model 2.0 & Lần đầu góp mặt tại Hobby Horizon
 * **28/06/2025:** Ra mắt **Model 2.0** (*Devi Nyannnnn*) phong cách hoodie mèo hồng – đen.
-* **03/07/2025:** Fanpage **Hobby Horizon** công bố Kagami Toki sẽ đồng hành cùng **Kronus Genovius** trong kỳ lễ hội mùa hè **Hobby Horizon 2025: Stellar Drift**.
+* **03/07/2025:** Fanpage **Hobby Horizon** công bố Kagami Toki sẽ đồng hành cùng **[Kronus Genovius](./02-kronus-genovius-vtuber.md)** trong kỳ lễ hội mùa hè **Hobby Horizon 2025: Stellar Drift**.
 * **18–20/07/2025:** Góp mặt tại gian hàng giao lưu cùng khán giả ở **Hobby Horizon 2025: Stellar Drift** (Sky Expo, TP.HCM).
 
 ### Năm 2026 – Trang phục bãi biển, HH26, 3D Debut & 70K người đăng ký

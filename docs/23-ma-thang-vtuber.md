@@ -112,7 +112,7 @@ Tuy nhiên, bản thân Ma Thắng trên sóng lại hài hước **phủ nhận
 ## 🗓️ Lịch sử hoạt động & Cột mốc
 
 ### Năm 2024 – Debut tại FRAMERS & Ấn tượng Cao Thủ LMHT
-* **09/05/2024:** Trang Facebook của **FRAMERS** đăng teaser công bố 3 VTuber mới (Ma Thắng, Ảnh Phong, Tếu Tếu).
+* **09/05/2024:** Trang Facebook của **FRAMERS** đăng teaser công bố 3 VTuber mới (Ma Thắng, [Ảnh Phong](./22-anh-phong-vtuber.md), [Tếu Tếu](./14-teu-teu-vtuber.md)).
 * **10/05/2024:** Ma Thắng chính thức xuất hiện trên Facebook.
 * **13/05/2024 & 22/05/2024:** Được báo **GameK** và **Kenh14** giới thiệu với điểm nhấn là thành tích nhiều mùa liên tiếp đạt bậc **Cao Thủ** trong *Liên Minh Huyền Thoại*.
 * **18/05/2024:** Chính thức debut trên YouTube với buổi stream [`【DEBUT STREAM】SAU KHI CHƠI GAME QUÁ 180P, MA THẮNG ĐÃ TRỞ LẠI! #FRAMERS`](https://www.youtube.com/watch?v=InzTcQrPUHg).
@@ -121,7 +121,7 @@ Tuy nhiên, bản thân Ma Thắng trên sóng lại hài hước **phủ nhận
 ### Năm 2025 – Cột mốc 3K Sub & Giải đấu Takobel Summer Rumble
 * **2025:** Đạt **3.000 người đăng ký** trên YouTube và thực hiện một bản cover ngắn kỷ niệm *(tên ca khúc đang cập nhật)*.
 * **01–02/07/2025:** Tham gia giải đấu Valorant **Takobel Summer Rumble** (vừa góp mặt trong đội hình **FRAMERS TEAM 5**, vừa lên sóng làm *"Caster Lốp"* cho Day 1 và Day 2).
-* **01/12/2025:** Collab duo *Liên Minh Huyền Thoại* cùng **Kitou An Sa**.
+* **01/12/2025:** Collab duo *Liên Minh Huyền Thoại* cùng **[Kitou An Sa](./20-kitou-an-sa-vtuber.md)**.
 
 ### Năm 2026 – Rời FRAMERS, Giai đoạn Indie & Hợp tác cùng N. Ent
 * **03/04/2026:** Chuyển sang hoạt động độc lập (`#indievtuber`) sau khi rời **FRAMERS VTuber Project** (mở đầu bằng buổi stream `【Eng/Viet】Em là Vtuber mới, mong mọi người giúp đỡ`).
@@ -188,7 +188,7 @@ Theo phần mô tả trên các buổi livestream năm 2026 của Ma Thắng:
 6. **Không quảng cáo / PR** trong kênh chat; tuyệt đối cấm nhắc tới YouTuber/streamer khác khi Ma Thắng chưa nhắc trước và ngược lại.
 7. **Ngôn ngữ:** Giữ kênh chat bằng tiếng Việt hoặc tiếng Anh.
 8. **Xem stream vui vẻ!**
-9. *(Quy tắc bổ sung trên kênh từ tháng 04/2026)* Không nhắc tới Du Mộng trên kênh chat (có thể bị ban vĩnh viễn không cảnh cáo).
+9. *(Quy tắc bổ sung trên kênh từ tháng 04/2026)* Không nhắc tới [Du Mộng](./21-du-mong-vtuber.md) trên kênh chat (có thể bị ban vĩnh viễn không cảnh cáo).
 
 ---
 

@@ -31,7 +31,7 @@
 
 ---
 
-**Du Chama** (cũng thường viết **Du-chama**) là một nữ **VTuber**, **cosplayer** và nhà sáng tạo nội dung độc lập hoạt động song ngữ **Việt – Nhật** tại Việt Nam. Chính thức debut vào ngày **11 tháng 8 năm 2024** với hình tượng chiếc "Máy Giặt hãng O-moe", Du Chama là gương mặt đồng hành cùng **K CHAN** trong cộng đồng **Nhà Trẻ Mèo Giặt**. Nhờ sự hài hước duyên dáng, loạt vlog cosplay đời thường (bao gồm cả vlog bằng tiếng Nhật), giọng hát truyền cảm qua các bản cover V-pop và tinh thần bền bỉ vượt qua sự cố mất kênh, cô đã chinh phục cột mốc hơn **105.000 người đăng ký** trên YouTube.
+**Du Chama** (cũng thường viết **Du-chama**) là một nữ **VTuber**, **cosplayer** và nhà sáng tạo nội dung độc lập hoạt động song ngữ **Việt – Nhật** tại Việt Nam. Chính thức debut vào ngày **11 tháng 8 năm 2024** với hình tượng chiếc "Máy Giặt hãng O-moe", Du Chama là gương mặt đồng hành cùng **[K CHAN](./08-k-chan-vtuber.md)** trong cộng đồng **Nhà Trẻ Mèo Giặt**. Nhờ sự hài hước duyên dáng, loạt vlog cosplay đời thường (bao gồm cả vlog bằng tiếng Nhật), giọng hát truyền cảm qua các bản cover V-pop và tinh thần bền bỉ vượt qua sự cố mất kênh, cô đã chinh phục cột mốc hơn **105.000 người đăng ký** trên YouTube.
 
 ---
 

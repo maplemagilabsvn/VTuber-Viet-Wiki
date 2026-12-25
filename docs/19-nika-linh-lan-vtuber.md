@@ -28,7 +28,7 @@
 
 ---
 
-**Nika Linh Lan** (`仁香リンラン`, thường gọi là **Linh Lan**, **Lan** hay **Lan Ngáo**) là một nữ **VTuber Việt Nam** trực thuộc **Gen 2.5** của **&BLOOM Project** *(tiền thân là **NIJIGEN Vtuber Project**)* cùng người chị sinh đôi **Nika Lan Linh**. Chính thức ra mắt vào ngày **20 tháng 8 năm 2022** cùng bản cover solo đầu tay *"God-ish"* gây chú ý mạnh mẽ, cô mang hình tượng tinh linh bánh **Tiramisu** do họa sĩ **Fujima Takuya** thiết kế. Nhờ sự hài hước "vô tri", giọng hát giàu cảm xúc và những câu chuyện đời thường chân thành, Nika Linh Lan hiện đứng thứ 2 về lượt đăng ký lẫn lượt xem trong đại gia đình NIJIGEN / &BLOOM.
+**Nika Linh Lan** (`仁香リンラン`, thường gọi là **Linh Lan**, **Lan** hay **Lan Ngáo**) là một nữ **VTuber Việt Nam** trực thuộc **Gen 2.5** của **&BLOOM Project** *(tiền thân là **NIJIGEN Vtuber Project**)* cùng người chị sinh đôi **[Nika Lan Linh](./18-nika-lan-linh-vtuber.md)**. Chính thức ra mắt vào ngày **20 tháng 8 năm 2022** cùng bản cover solo đầu tay *"God-ish"* gây chú ý mạnh mẽ, cô mang hình tượng tinh linh bánh **Tiramisu** do họa sĩ **Fujima Takuya** thiết kế. Nhờ sự hài hước "vô tri", giọng hát giàu cảm xúc và những câu chuyện đời thường chân thành, Nika Linh Lan hiện đứng thứ 2 về lượt đăng ký lẫn lượt xem trong đại gia đình NIJIGEN / &BLOOM.
 
 ---
 
@@ -125,7 +125,7 @@ Không còn muốn cô đơn giữa vũ trụ bao la, hai chị em chọn dừng
 
 ## 🎪 Sự kiện nổi bật
 
-* **Ra mắt tiểu nhóm trên Bilibili (10/2022):** Debut trực tuyến cùng **Sirens4U** (23/10/2022 — gồm Hibiki Du Ca, Misora Kanon, Natsumi Hạ Chi, Nika Linh Lan; mảng âm nhạc) và **Talk-a-Tea** (25/10/2022 — gồm Hibiki Du Ca, Kisaki Thiên Trà, Nika Linh Lan; mảng trò chuyện).
+* **Ra mắt tiểu nhóm trên Bilibili (10/2022):** Debut trực tuyến cùng **Sirens4U** (23/10/2022 — gồm [Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md), [Misora Kanon](./17-kanon-vtuber.md), [Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md), Nika Linh Lan; mảng âm nhạc) và **Talk-a-Tea** (25/10/2022 — gồm Hibiki Du Ca, [Kisaki Thiên Trà](./37-kisaki-thien-tra-vtuber.md), Nika Linh Lan; mảng trò chuyện).
 * **Birthday Concert Pt.1 (26/04/2024 – Trực tuyến YouTube):** Buổi hòa nhạc sinh nhật trực tuyến `WILL YOU MARRY ME? | BIRTHDAY CONCERT PT.1`.
 * **Dự án cộng đồng & MV Kỷ niệm 2 năm *Hand in Hand* (25/08/2024):** Phối hợp cùng Nika Lan Linh, đội ngũ sản xuất và cộng đồng fan Kani & Nal.
 * **Chuỗi hoạt động Collab trực tuyến &BLOOM (2026):** *Kỷ niệm 4 năm* cùng Lan Linh (08/2026), *Halloween / Mimic Party ft. &BLOOM*, *The Rat Squad's Heist &BLOOM*, *Mage Arena ft. Nanamii, Lan Linh, Tri Tiên*.

@@ -28,7 +28,7 @@
 
 ---
 
-**KaNon** (`カノン`, nghệ danh trước đây là **Misora Kanon** — `海空花音` / `ミソラカノン`) là một nữ **VSinger / VTuber Việt Nam** trực thuộc thế hệ thứ hai (**Gen 2 – Colors Of Wishes**) của **&BLOOM Project** *(tiền thân là **NIJIGEN Vtuber Project**)* cùng với Kisaki Thiên Trà và Natsumi Hạ Chi. Chính thức ra mắt vào ngày **30 tháng 4 năm 2022**, cô đại diện cho điều ước **Cuốn hút (Charm)** trong ba sắc màu của Gen 2. Đến tháng **8 năm 2025**, cô tinh gọn nghệ danh thành **KaNon** cùng thời điểm ra mắt ca khúc gốc đầu tay *"Nhảy dưới bầu trời xanh"*.
+**KaNon** (`カノン`, nghệ danh trước đây là **Misora Kanon** — `海空花音` / `ミソラカノン`) là một nữ **VSinger / VTuber Việt Nam** trực thuộc thế hệ thứ hai (**Gen 2 – Colors Of Wishes**) của **&BLOOM Project** *(tiền thân là **NIJIGEN Vtuber Project**)* cùng với [Kisaki Thiên Trà](./37-kisaki-thien-tra-vtuber.md) và [Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md). Chính thức ra mắt vào ngày **30 tháng 4 năm 2022**, cô đại diện cho điều ước **Cuốn hút (Charm)** trong ba sắc màu của Gen 2. Đến tháng **8 năm 2025**, cô tinh gọn nghệ danh thành **KaNon** cùng thời điểm ra mắt ca khúc gốc đầu tay *"Nhảy dưới bầu trời xanh"*.
 
 ---
 
@@ -103,13 +103,13 @@ Cô luôn mang bên mình một **chiếc vali đặc biệt chứa đầy nhữ
 * **25/04/2022:** Thành lập kênh YouTube chính thức.
 * **27/04/2022:** NIJIGEN công bố hình ảnh 3 thành viên Gen 2 (**Colors Of Wishes**): Kisaki Thiên Trà *(Hạnh phúc)*, Misora Kanon *(Cuốn hút)* và Natsumi Hạ Chi *(Năng lượng)*. Cùng ngày, cô đăng tải video PV giới thiệu `MISORA KANON 海空花音 - NIJIGEN GEN2 - PV`.
 * **30/04/2022 (21:00):** Chính thức debut trên YouTube với buổi phát sóng [`Cô gái rừng núi xuống thành thị mưu sinh | DEBUT STREAM | MISORA KANON`](https://www.youtube.com/watch?v=_baBfM9dBdo).
-* **22/05/2022:** Lần đầu tiên collab cùng VTuber ngoài NIJIGEN (chơi *Overcooked 2* với Hibiki Du Ca và Bao).
+* **22/05/2022:** Lần đầu tiên collab cùng VTuber ngoài NIJIGEN (chơi *Overcooked 2* với [Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md) và Bao).
 * **25/05/2022:** Cán mốc **10.000 người đăng ký** trên YouTube ngay trong một buổi stream ASMR.
 * **30/08/2022:** Đạt mốc **20.000 người đăng ký** trong buổi *Freetalk* chia sẻ cảm nhận sau lễ hội *Vietnam - Japan Comic Fes 2022*.
 * **31/08/2022:** Mở tính năng hội viên trên YouTube (*"Cửa hàng cà rem"*).
 * **23/10/2022:** Debut trực tuyến trên Bilibili cùng tiểu nhóm âm nhạc **Sirens4U**.
 * **02/11/2022:** Ra mắt bản cover solo chính thức đầu tiên — *"Itte"* (Yorushika).
-* **19/11/2022:** Phát hành bản cover nhóm *"See Tình" (Remix)* cùng Sirens4U (Hibiki Du Ca, Natsumi Hạ Chi, Nika Linh Lan).
+* **19/11/2022:** Phát hành bản cover nhóm *"See Tình" (Remix)* cùng Sirens4U (Hibiki Du Ca, Natsumi Hạ Chi, [Nika Linh Lan](./19-nika-linh-lan-vtuber.md)).
 
 ### Năm 2025 – Model mới, Đổi nghệ danh *KaNon* & Ca khúc gốc đầu tay
 * **01/01/2025:** Góp giọng **tiếng Việt** trong dự án cover đa ngôn ngữ *"Made to Order"* (Kasamura Tota) do Yomeguri Hana thực hiện cùng 10 VTuber quốc tế.

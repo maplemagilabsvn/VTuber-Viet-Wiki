@@ -28,7 +28,7 @@
 
 ---
 
-**Nika Lan Linh** (`仁香ランリン`, thường gọi là **Lan Linh** hay **Linh**) là một nữ **VTuber Việt Nam** trực thuộc **Gen 2.5** của **&BLOOM Project** *(tiền thân là **NIJIGEN Vtuber Project**)* cùng với người em gái sinh đôi **Nika Linh Lan**. Chính thức ra mắt (debut) vào ngày **20 tháng 8 năm 2022**, chị cả nhà Nika mang hình tượng tinh linh bánh **Tiramisu** do họa sĩ Nhật Bản nổi tiếng **Fujima Takuya** thiết kế, ghi dấu ấn bởi tính cách tinh nghịch, giọng nói đáng yêu và mục tiêu vui nhộn là "thống trị thế giới".
+**Nika Lan Linh** (`仁香ランリン`, thường gọi là **Lan Linh** hay **Linh**) là một nữ **VTuber Việt Nam** trực thuộc **Gen 2.5** của **&BLOOM Project** *(tiền thân là **NIJIGEN Vtuber Project**)* cùng với người em gái sinh đôi **[Nika Linh Lan](./19-nika-linh-lan-vtuber.md)**. Chính thức ra mắt (debut) vào ngày **20 tháng 8 năm 2022**, chị cả nhà Nika mang hình tượng tinh linh bánh **Tiramisu** do họa sĩ Nhật Bản nổi tiếng **Fujima Takuya** thiết kế, ghi dấu ấn bởi tính cách tinh nghịch, giọng nói đáng yêu và mục tiêu vui nhộn là "thống trị thế giới".
 
 ---
 
@@ -107,7 +107,7 @@ Vì cô đơn giữa muôn vàn vũ trụ, cặp song sinh quyết định dừn
 * **17/08/2022:** Đăng tải video đầu tiên giới thiệu giọng nói (`Nika Lan Linh Voice Teaser`).
 * **20/08/2022:** Chính thức debut với buổi livestream [`Lan Linh đáng yêu bắt đầu hành trình vào thế giới bánh | DEBUT STREAM | NIKA LAN LINH`](https://www.youtube.com/watch?v=N5hgyERw6cY).
 * **17/09/2022:** Chạm mốc **10.000 người đăng ký** trên YouTube ngay trong một buổi stream karaoke.
-* **24/10/2022:** Ra mắt trực tuyến trên Bilibili cùng tiểu nhóm gaming **QT Mania** (với Akatsuki Ban Mai và Natsumi Hạ Chi).
+* **24/10/2022:** Ra mắt trực tuyến trên Bilibili cùng tiểu nhóm gaming **QT Mania** (với [Akatsuki Ban Mai](./38-akatsuki-ban-mai-vtuber.md) và [Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md)).
 
 ### Năm 2024 – Kỷ niệm 2 năm & MV song ca *Hand in Hand*
 * **25/08/2024:** Ra mắt MV cover song ca **`HAND IN HAND`** (nguyên tác: Hatsune Miku / kz) cùng em gái Nika Linh Lan nhân dịp **Kỷ niệm 2 năm (2nd Anniversary)**, quy tụ nhiều fanart từ cộng đồng Kani và Nal.
@@ -119,14 +119,14 @@ Vì cô đơn giữa muôn vàn vũ trụ, cặp song sinh quyết định dừn
 ### Năm 2026 – Kỷ niệm 4 năm hoạt động
 * **15/01/2026:** Tổ chức buổi stream *Handcam* đặc biệt (`ĐÓNG GÓI TÌNH YÊU GỬI ĐẾN CUA`) gửi quà đến cộng đồng fan Kani.
 * **Tháng 08/2026:** Tổ chức buổi livestream **Kỷ niệm 4 năm debut** cùng em gái Nika Linh Lan.
-* **Tháng 12/2026:** Tiếp tục livestream đều đặn các series *Petit Planet*, *Stream Chia Ngọt*, *Chào Buổi Sáng* và collab cùng toàn bộ đội hình **&BLOOM** (*KaNon, Kitou An Sa, Hibiki Du Ca, Nika Linh Lan*). Kênh đạt **~20.400–20.500 người đăng ký**, **~935.600 tổng lượt xem** và **hơn 500 video/livestream** *(theo YouTube và Portal Virtual Creator)*.
+* **Tháng 12/2026:** Tiếp tục livestream đều đặn các series *Petit Planet*, *Stream Chia Ngọt*, *Chào Buổi Sáng* và collab cùng toàn bộ đội hình **&BLOOM** (*[KaNon](./17-kanon-vtuber.md), [Kitou An Sa](./20-kitou-an-sa-vtuber.md), [Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md), Nika Linh Lan*). Kênh đạt **~20.400–20.500 người đăng ký**, **~935.600 tổng lượt xem** và **hơn 500 video/livestream** *(theo YouTube và Portal Virtual Creator)*.
 
 ---
 
 ## 🎪 Sự kiện nổi bật
 
 * **Ra mắt tiểu nhóm gaming QT Mania (24/10/2022 – Bilibili):** Đêm debut trực tuyến của unit chuyên mảng trò chơi gồm 3 thành viên: Akatsuki Ban Mai, Natsumi Hạ Chi và Nika Lan Linh.
-* **Dự án cộng đồng & MV Kỷ niệm 2 năm *Hand in Hand* (25/08/2024):** Dự án âm nhạc đưa Lan và Linh "đi khắp mọi nơi" kết hợp cùng tranh fanart do cộng đồng **Kani** và **Nal** gửi tặng *(Video: Chú bé Hoàng; Mixing: Hanya; Staff hỗ trợ: Kyo, Nanami, Zavie, Ma Thắng, Fuu)*.
+* **Dự án cộng đồng & MV Kỷ niệm 2 năm *Hand in Hand* (25/08/2024):** Dự án âm nhạc đưa Lan và Linh "đi khắp mọi nơi" kết hợp cùng tranh fanart do cộng đồng **Kani** và **Nal** gửi tặng *(Video: Chú bé Hoàng; Mixing: Hanya; Staff hỗ trợ: Kyo, Nanami, Zavie, [Ma Thắng](./23-ma-thang-vtuber.md), Fuu)*.
 * **Chuỗi hoạt động kỷ niệm & Collab trực tuyến &BLOOM (2026):** Buổi stream **Kỷ niệm 4 năm** cùng Nika Linh Lan (08/2026) và các phiên collab nhóm quy tụ các thành viên đang hoạt động của **&BLOOM Project** (`GTA IV / Rat Game`,...).
 * **Sự kiện lễ hội offline:** *(Đang cập nhật — chưa ghi nhận nguồn công khai xác minh riêng sự góp mặt của Nika Lan Linh tại các festival offline như Hobby Horizon, Color Fiesta, Fuyu Festival,...)*
 

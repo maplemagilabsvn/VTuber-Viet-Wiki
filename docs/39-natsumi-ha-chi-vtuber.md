@@ -22,7 +22,7 @@
 
 ---
 
-**Natsumi Hạ Chi** *(夏実ハチ / ナツミハチ / Natsumi Hachi)* là cựu nữ **VTuber Việt Nam** trực thuộc thế hệ thứ hai **Colors Of Wishes** của dự án **NIJIGEN Vtuber Project** *(nay đổi tên thành **&BLOOM Project** từ tháng 11/2025)*, hoạt động cùng **Kisaki Thiên Trà** và **Misora Kanon** *(KaNon)*. Đại diện cho sắc màu điều ước **Năng lượng** *(Energy)* với hình tượng *"thần tượng cà tím"*, cô chính thức ra mắt (debut) ngày **1 tháng 5 năm 2022**, từng là thành viên nổi bật của cả hai tiểu nhóm **Sirens4U** (âm nhạc) lẫn **QT Mania** (gaming), và là thành viên đầu tiên của NIJIGEN **tốt nghiệp** vào ngày **31 tháng 10 năm 2023**.
+**Natsumi Hạ Chi** *(夏実ハチ / ナツミハチ / Natsumi Hachi)* là cựu nữ **VTuber Việt Nam** trực thuộc thế hệ thứ hai **Colors Of Wishes** của dự án **NIJIGEN Vtuber Project** *(nay đổi tên thành **&BLOOM Project** từ tháng 11/2025)*, hoạt động cùng **[Kisaki Thiên Trà](./37-kisaki-thien-tra-vtuber.md)** và **[Misora Kanon](./17-kanon-vtuber.md)** *(KaNon)*. Đại diện cho sắc màu điều ước **Năng lượng** *(Energy)* với hình tượng *"thần tượng cà tím"*, cô chính thức ra mắt (debut) ngày **1 tháng 5 năm 2022**, từng là thành viên nổi bật của cả hai tiểu nhóm **Sirens4U** (âm nhạc) lẫn **QT Mania** (gaming), và là thành viên đầu tiên của NIJIGEN **tốt nghiệp** vào ngày **31 tháng 10 năm 2023**.
 
 ---
 
@@ -54,7 +54,7 @@
 | **Màu sắc chủ đạo** | Tím – Xanh lá |
 | **Ngày ra mắt (Debut)** | 01/05/2022 (YouTube) |
 | **Ngày tốt nghiệp** | 31/10/2023 *(thành viên đầu tiên tốt nghiệp khỏi NIJIGEN)* |
-| **Đơn vị chủ quản / Nhóm** | **NIJIGEN Vtuber Project** — Gen 2 *Colors Of Wishes* *(nay là &BLOOM Project)*<br>• Tiểu nhóm âm nhạc: **Sirens4U** *(cùng Hibiki Du Ca, Misora Kanon, Nika Linh Lan)*<br>• Tiểu nhóm gaming: **QT Mania** *(cùng Akatsuki Ban Mai, Nika Lan Linh)* |
+| **Đơn vị chủ quản / Nhóm** | **NIJIGEN Vtuber Project** — Gen 2 *Colors Of Wishes* *(nay là &BLOOM Project)*<br>• Tiểu nhóm âm nhạc: **Sirens4U** *(cùng [Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md), Misora Kanon, [Nika Linh Lan](./19-nika-linh-lan-vtuber.md))*<br>• Tiểu nhóm gaming: **QT Mania** *(cùng [Akatsuki Ban Mai](./38-akatsuki-ban-mai-vtuber.md), [Nika Lan Linh](./18-nika-lan-linh-vtuber.md))* |
 | **Trạng thái** | Đã tốt nghiệp *(ngừng hoạt động từ 31/10/2023)* |
 | **Ngày sinh** | 17 tháng 8 *(Ngày Quốc tế Cà Tím)* |
 | **Cung hoàng đạo** | Sư Tử (Leo) |

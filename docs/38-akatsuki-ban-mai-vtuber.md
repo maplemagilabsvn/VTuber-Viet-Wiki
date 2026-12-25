@@ -28,7 +28,7 @@
 
 ---
 
-**Akatsuki Ban Mai** *(暁バンマイ)* là cựu nữ **VTuber Việt Nam** trực thuộc thế hệ đầu tiên (**Gen 1 — Rainbow**) của dự án **NIJIGEN Vtuber Project** *(cùng **Hibiki Du Ca**; dự án sau đó đổi tên thành **&BLOOM Project** vào tháng 11/2025)*. Chính thức ra mắt (debut) ngày **7 tháng 7 năm 2021**, cô là một trong những gương mặt tiên phong đưa làn sóng VTuber Việt Nam chạm mốc **Nút Bạc YouTube (100.000 người đăng ký)** chỉ sau hơn 5 tháng hoạt động. Sau đúng 3 năm gắn bó, Ban Mai đã **tốt nghiệp** vào ngày **7 tháng 7 năm 2024**.
+**Akatsuki Ban Mai** *(暁バンマイ)* là cựu nữ **VTuber Việt Nam** trực thuộc thế hệ đầu tiên (**Gen 1 — Rainbow**) của dự án **NIJIGEN Vtuber Project** *(cùng **[Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md)**; dự án sau đó đổi tên thành **&BLOOM Project** vào tháng 11/2025)*. Chính thức ra mắt (debut) ngày **7 tháng 7 năm 2021**, cô là một trong những gương mặt tiên phong đưa làn sóng VTuber Việt Nam chạm mốc **Nút Bạc YouTube (100.000 người đăng ký)** chỉ sau hơn 5 tháng hoạt động. Sau đúng 3 năm gắn bó, Ban Mai đã **tốt nghiệp** vào ngày **7 tháng 7 năm 2024**.
 
 ---
 
@@ -60,7 +60,7 @@
 | **Màu sắc chủ đạo** | Cam – Vàng pudding |
 | **Ngày ra mắt (Debut)** | 07/07/2021 (YouTube) |
 | **Ngày tốt nghiệp** | 07/07/2024 *(đúng kỷ niệm 3 năm debut)* |
-| **Đơn vị chủ quản / Nhóm** | **NIJIGEN Vtuber Project** — Gen 1 *Rainbow* *(cùng Hibiki Du Ca; nay là &BLOOM Project)*<br>• Tiểu nhóm: **QT Mania** *(cùng Natsumi Hạ Chi & Nika Lan Linh)* |
+| **Đơn vị chủ quản / Nhóm** | **NIJIGEN Vtuber Project** — Gen 1 *Rainbow* *(cùng Hibiki Du Ca; nay là &BLOOM Project)*<br>• Tiểu nhóm: **QT Mania** *(cùng [Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md) & [Nika Lan Linh](./18-nika-lan-linh-vtuber.md))* |
 | **Trạng thái** | Đã tốt nghiệp *(ngừng hoạt động từ 07/07/2024)* |
 | **Tuổi** | 15 tuổi *(Lore — học sinh lớp 10)* |
 | **Ngày sinh** | 25 tháng 12 |

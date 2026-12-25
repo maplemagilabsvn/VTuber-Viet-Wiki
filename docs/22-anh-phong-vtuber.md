@@ -77,7 +77,7 @@
 
 > *"Tôi là Ảnh Phong, là một tinh linh gió, tự do và khám phá, đó là những quy tắc vàng để sống của tôi, và ở lần đổ bộ lần này tôi và 2 người đồng hành nữa sẽ đến với trái đất với vai trò là VTuber của gia đình FRAMERS. Gia đình nhỏ này của chúng tôi có một chút khác thường, nhưng đừng vì vậy mà sợ hãi, vì đôi khi những điều khác thường như vậy lại đem lại cho nhân loại các người những cảm xúc mới mẻ đấy."*
 
-Trên tuyến bài giới thiệu thế hệ Gaming VTuber Việt Nam của **GameK** và **Kenh14** (05/2024), Ảnh Phong đại diện cho nguyên tố **gió** — mát lành, dịu êm và tự do, đối lập hài hòa với ngọn lửa cuồng nhiệt của người đồng đội Ma Thắng.
+Trên tuyến bài giới thiệu thế hệ Gaming VTuber Việt Nam của **GameK** và **Kenh14** (05/2024), Ảnh Phong đại diện cho nguyên tố **gió** — mát lành, dịu êm và tự do, đối lập hài hòa với ngọn lửa cuồng nhiệt của người đồng đội [Ma Thắng](./23-ma-thang-vtuber.md).
 
 ---
 
@@ -102,7 +102,7 @@ Trên tuyến bài giới thiệu thế hệ Gaming VTuber Việt Nam của **Ga
 ## 🗓️ Lịch sử hoạt động & Cột mốc
 
 ### Năm 2024 – Debut, Báo chí & Bản Cover đầu tay
-* **09/05/2024:** Trang Facebook của **FRAMERS** đăng teaser công bố 3 thành viên mới (Ma Thắng, Ảnh Phong, Tếu Tếu).
+* **09/05/2024:** Trang Facebook của **FRAMERS** đăng teaser công bố 3 thành viên mới (Ma Thắng, Ảnh Phong, [Tếu Tếu](./14-teu-teu-vtuber.md)).
 * **10/05/2024:** Ảnh Phong chính thức xuất hiện trên Facebook.
 * **13/05/2024 & 22/05/2024:** Xuất hiện trên các bài viết của **GameK** và **Kenh14** giới thiệu làn sóng Gaming VTuber Việt Nam của FRAMERS.
 * **17/05/2024:** Chính thức debut trên YouTube với buổi phát sóng [`【DEBUT STREAM】ẢNH PHONG VỪA CÓ PC MỚI NÊN DEBUT NGAY VÀ LUÔN #FRAMERS`](https://www.youtube.com/watch?v=pVjMVJK7mPk) *(bản lưu hiển thị ngày đăng 18/05/2024 theo múi giờ quốc tế)*.
