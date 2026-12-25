@@ -102,7 +102,7 @@ Cô luôn mang bên mình một **chiếc vali đặc biệt chứa đầy nhữ
 ### Năm 2022 – Debut Gen 2 *Colors Of Wishes* & Tiểu nhóm Sirens4U
 * **25/04/2022:** Thành lập kênh YouTube chính thức.
 * **27/04/2022:** NIJIGEN công bố hình ảnh 3 thành viên Gen 2 (**Colors Of Wishes**): Kisaki Thiên Trà *(Hạnh phúc)*, Misora Kanon *(Cuốn hút)* và Natsumi Hạ Chi *(Năng lượng)*. Cùng ngày, cô đăng tải video PV giới thiệu `MISORA KANON 海空花音 - NIJIGEN GEN2 - PV`.
-* **30/04/2022 (21:00):** Chính thức debut trên YouTube với buổi phát sóng `Cô gái rừng núi xuống thành thị mưu sinh | DEBUT STREAM | MISORA KANON`.
+* **30/04/2022 (21:00):** Chính thức debut trên YouTube với buổi phát sóng [`Cô gái rừng núi xuống thành thị mưu sinh | DEBUT STREAM | MISORA KANON`](https://www.youtube.com/watch?v=_baBfM9dBdo).
 * **22/05/2022:** Lần đầu tiên collab cùng VTuber ngoài NIJIGEN (chơi *Overcooked 2* với Hibiki Du Ca và Bao).
 * **25/05/2022:** Cán mốc **10.000 người đăng ký** trên YouTube ngay trong một buổi stream ASMR.
 * **30/08/2022:** Đạt mốc **20.000 người đăng ký** trong buổi *Freetalk* chia sẻ cảm nhận sau lễ hội *Vietnam - Japan Comic Fes 2022*.

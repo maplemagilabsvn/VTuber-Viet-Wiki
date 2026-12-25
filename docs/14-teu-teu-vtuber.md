@@ -106,7 +106,7 @@ Tổ chức mạo hiểm giả **FRAMERS** — đơn vị chuyên nghiên cứu 
 * **09/05/2024:** Fanpage chính thức của **FRAMERS VTuber Project** thông báo về 3 VTuber mới sắp lộ diện (Tếu Tếu, Ma Thắng, Ảnh Phong) qua video teaser.
 * **10/05/2024:** Tếu Tếu chính thức xuất hiện trên Facebook.
 * **13/05 & 22/05/2024:** Được giới thiệu trên các trang tin game/giải trí **GameK** và **Kenh14** trong loạt bài về thế hệ Gaming VTuber Việt Nam.
-* **19/05/2024:** Chính thức debut trên YouTube với buổi phát sóng `【DEBUT STREAM】QUÁI VẬT XÚC TU TẾU TẾU ĐÃ ĐỔ BỘ ĐẾN TRÁI ĐẤT #FRAMERS`.
+* **19/05/2024:** Chính thức debut trên YouTube với buổi phát sóng [`【DEBUT STREAM】QUÁI VẬT XÚC TU TẾU TẾU ĐÃ ĐỔ BỘ ĐẾN TRÁI ĐẤT #FRAMERS`](https://www.youtube.com/watch?v=f8xStSkWAcY).
 * **28/06/2024:** Đạt **1.000 người đăng ký** trên YouTube.
 * **25/12/2024:** Đạt **5.000 người đăng ký** trên YouTube.
 

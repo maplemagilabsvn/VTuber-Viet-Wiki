@@ -105,7 +105,7 @@ Vì cô đơn giữa muôn vàn vũ trụ, cặp song sinh quyết định dừn
 * **12–13/08/2022:** Lần đầu tiên tiết lộ tên gọi "Linh" & "Lan" và công bố trang Facebook của hai chị em theo kịch bản hài hước *"bị trộm đột nhập fanpage"*.
 * **15/08/2022:** Thành lập kênh YouTube chính thức; NIJIGEN đăng teaser công bố hai chị em sinh đôi Nika Lan Linh & Nika Linh Lan sẽ cùng debut ngày 20/08/2022.
 * **17/08/2022:** Đăng tải video đầu tiên giới thiệu giọng nói (`Nika Lan Linh Voice Teaser`).
-* **20/08/2022:** Chính thức debut với buổi livestream `Lan Linh đáng yêu bắt đầu hành trình vào thế giới bánh | DEBUT STREAM | NIKA LAN LINH`.
+* **20/08/2022:** Chính thức debut với buổi livestream [`Lan Linh đáng yêu bắt đầu hành trình vào thế giới bánh | DEBUT STREAM | NIKA LAN LINH`](https://www.youtube.com/watch?v=N5hgyERw6cY).
 * **17/09/2022:** Chạm mốc **10.000 người đăng ký** trên YouTube ngay trong một buổi stream karaoke.
 * **24/10/2022:** Ra mắt trực tuyến trên Bilibili cùng tiểu nhóm gaming **QT Mania** (với Akatsuki Ban Mai và Natsumi Hạ Chi).
 

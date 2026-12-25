@@ -110,7 +110,7 @@ Thế nhưng, vì một sự cố bất ngờ khiến toàn bộ sức mạnh b�
 * **27/07/2020:** Thành lập kênh YouTube `@nyannyanmiruku` *(tài khoản Twitter thứ nhất cũng được tạo trong tháng 07/2020)*.
 * **28/03/2022:** Đăng bài giới thiệu tên đầy đủ *Nyan Nyan Miruku De Rosettia Dark Dracul Nyaa...* trên Facebook.
 * **08/2022:** Tạo tài khoản Twitter phụ (`@NyanNyanMiruku`).
-* **17/09/2022:** Chính thức ra mắt (debut) trên YouTube với buổi stream `【DEBUT STREAM】KAKAKA MA CÀ MÈO ANIME ĐÃ ĐẾN RỒI ĐÂY` và đạt **1.000 người đăng ký ngay trong ngày debut**.
+* **17/09/2022:** Chính thức ra mắt (debut) trên YouTube với buổi stream [`【DEBUT STREAM】KAKAKA MA CÀ MÈO ANIME ĐÃ ĐẾN RỒI ĐÂY`](https://www.youtube.com/watch?v=l-b-O0XVLDw) và đạt **1.000 người đăng ký ngay trong ngày debut**.
 
 ### Năm 2023 – Bùng nổ với loạt Cover lời Việt
 * **2023:** Loạt video cover hài hước lời Việt như *KAWAIKUTE GOMEN TIẾNG VIỆT* *(~793K lượt xem)* và *[COVER TIẾNG VIỆT] Kyoufuu All Back Quạc Quạc* *(~55K lượt xem)* giúp tên tuổi Miruku lan tỏa rộng rãi trong cộng đồng VTuber Việt Nam.

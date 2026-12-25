@@ -106,7 +106,7 @@ Không còn muốn cô đơn giữa vũ trụ bao la, hai chị em chọn dừng
 * **12–13/08/2022:** Tiết lộ tên "Linh" & "Lan" và mở trang Facebook chính thức cho hai chị em.
 * **15/08/2022:** NIJIGEN giới thiệu chính thức cặp song sinh Gen 2.5 — Nika Lan Linh & Nika Linh Lan.
 * **18/08/2022:** Đăng video giới thiệu giọng nói (`Nika Linh Lan Voice Teaser`).
-* **20/08/2022:** Phát hành bản cover solo đầu tay **`神っぽいな | God-ish`** (Pinocchio-P) và chính thức debut ngay sau đó với buổi phát sóng `Cùng Linh Lan đi t...tìm chiếc bánh thống trị thế giới | DEBUT STREAM | NIKA LINH LAN`.
+* **20/08/2022:** Phát hành bản cover solo đầu tay **`神っぽいな | God-ish`** (Pinocchio-P) và chính thức debut ngay sau đó với buổi phát sóng [`Cùng Linh Lan đi t...tìm chiếc bánh thống trị thế giới | DEBUT STREAM | NIKA LINH LAN`](https://www.youtube.com/watch?v=Ijl5lmYaiVw).
 * **25/08/2022:** Cán mốc **10.000 người đăng ký** trên YouTube chỉ **5 ngày sau khi debut**.
 * **23/10/2022 & 25/10/2022:** Debut trực tuyến trên Bilibili cùng hai tiểu nhóm **Sirens4U** (mảng âm nhạc) và **Talk-a-Tea** (mảng trò chuyện).
 * **19/11/2022:** Ra mắt bản cover nhóm *"See Tình" (Remix)* cùng Sirens4U.

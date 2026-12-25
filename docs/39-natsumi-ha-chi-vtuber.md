@@ -99,7 +99,7 @@ Thực ra, cô thần tượng bí ẩn ấy chính là **Natsumi Hạ Chi** —
 * **27/03/2022:** NIJIGEN hé lộ Gen 2 **Colors Of Wishes** trong dịp **AniAni Festival**.
 * **25/04/2022:** Thành lập kênh YouTube chính thức (`@hachich.nijigen7918`).
 * **27/04/2022:** NIJIGEN chính thức công bố ba thành viên Gen 2 (*Kisaki Thiên Trà, Misora Kanon, Natsumi Hạ Chi*); cùng ngày Hạ Chi đăng tải PV giới thiệu đầu tiên.
-* **01/05/2022:** Chính thức **Debut** trên YouTube (`3🍆... 2🍆... 1🍆 Cuối cùng thì Chi đã tới rồi đâyyyy! | DEBUT STREAM`) — thành viên cuối cùng của Gen 2 ra mắt *(đến 04/05/2022 được bổ sung kẹp tóc cà tím còn thiếu khi debut)*.
+* **01/05/2022:** Chính thức **Debut** trên YouTube ([`3🍆... 2🍆... 1🍆 Cuối cùng thì Chi đã tới rồi đâyyyy! | DEBUT STREAM`](https://www.youtube.com/watch?v=Jplcn7urUw8)) — thành viên cuối cùng của Gen 2 ra mắt *(đến 04/05/2022 được bổ sung kẹp tóc cà tím còn thiếu khi debut)*.
 * **29/05/2022:** Đạt mốc **10.000 người đăng ký** trên YouTube.
 * **07/09/2022:** Kích hoạt tính năng **hội viên** *(Hội Deetbu)* trên YouTube.
 * **03/10/2022:** Chạm mốc **20.000 người đăng ký** trên YouTube.

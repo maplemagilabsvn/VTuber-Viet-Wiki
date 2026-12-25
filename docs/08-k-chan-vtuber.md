@@ -122,7 +122,7 @@
 * **27/05/2024:** Thành lập kênh YouTube hiện tại (`@Kchan_iu_dau_cua_toi` / `@Kchan_ケイちゃん`).
 * **19/06/2024:** Đăng tải video giới thiệu Live2D *[ ARE YOU READY FOR K ] - K CHAN SHOWCASE !*, mở đầu song ngữ Việt – Nhật.
 * **02/08/2024:** Phát hành bản nhạc nền chính thức *[KCHAN BGM] 空の破片 - Mảnh vỡ của bầu trời !*.
-* **17/08/2024:** Chính thức debut trên YouTube với buổi phát sóng `[KCHAN DEBUT STREAM] Mèo Ngoo Tới Rùi Ây!!! - PART 1` *(nhà tài trợ chính: Albert_21 studio; hỗ trợ bởi Datas102, Hazel Venny và Luna Leporidae)*.
+* **17/08/2024:** Chính thức debut trên YouTube với buổi phát sóng [`[KCHAN DEBUT STREAM] Mèo Ngoo Tới Rùi Ây!!! - PART 1`](https://www.youtube.com/watch?v=gtpGdDdWXNs) *(nhà tài trợ chính: Albert_21 studio; hỗ trợ bởi Datas102, Hazel Venny và Luna Leporidae)*.
 * **11/10/2024:** Lên sóng khám phá máy chủ Minecraft cộng đồng *Nhà Trẻ Mèo Giặt*.
 * **26/10/2024:** Đăng tải bản demo sáng tác đầu tay *[KCHAN ORIGINAL] Dopamine Tồi Tệ - Demo 1*.
 * **19/12/2024:** Tổ chức livestream sinh nhật chung đầu tiên cùng **Du Chama**.

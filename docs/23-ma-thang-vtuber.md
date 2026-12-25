@@ -115,7 +115,7 @@ Tuy nhiên, bản thân Ma Thắng trên sóng lại hài hước **phủ nhận
 * **09/05/2024:** Trang Facebook của **FRAMERS** đăng teaser công bố 3 VTuber mới (Ma Thắng, Ảnh Phong, Tếu Tếu).
 * **10/05/2024:** Ma Thắng chính thức xuất hiện trên Facebook.
 * **13/05/2024 & 22/05/2024:** Được báo **GameK** và **Kenh14** giới thiệu với điểm nhấn là thành tích nhiều mùa liên tiếp đạt bậc **Cao Thủ** trong *Liên Minh Huyền Thoại*.
-* **18/05/2024:** Chính thức debut trên YouTube với buổi stream `【DEBUT STREAM】SAU KHI CHƠI GAME QUÁ 180P, MA THẮNG ĐÃ TRỞ LẠI! #FRAMERS`.
+* **18/05/2024:** Chính thức debut trên YouTube với buổi stream [`【DEBUT STREAM】SAU KHI CHƠI GAME QUÁ 180P, MA THẮNG ĐÃ TRỞ LẠI! #FRAMERS`](https://www.youtube.com/watch?v=InzTcQrPUHg).
 * **18/07/2024:** Tròn 2 tháng sau debut, kênh YouTube đạt cột mốc **1.000 người đăng ký**.
 
 ### Năm 2025 – Cột mốc 3K Sub & Giải đấu Takobel Summer Rumble

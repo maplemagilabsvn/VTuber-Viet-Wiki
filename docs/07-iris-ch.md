@@ -100,7 +100,7 @@ Từ một cuộc gặp gỡ định mệnh tại đây, Iris quyết định th
 * **28/09/2026:** Buổi Pre-debut buộc phải tạm hoãn 1 tuần do gặp sự cố kỹ thuật ngoài ý muốn.
 
 ### Tháng 10/2026 – Chính thức Pre-debut & Mở rộng nội dung
-* **05/10/2026:** Chính thức lên sóng buổi `【PRE DEBUT STREAM】THỜI KHẮC THỨC TỈNH CỦA MA CÀ RỒNG ĐÃ ĐẾN!!!` kéo dài hơn 3 tiếng rưỡi với sự đồng hành của quản lý **Catty**.
+* **05/10/2026:** Chính thức lên sóng buổi [`【PRE DEBUT STREAM】THỜI KHẮC THỨC TỈNH CỦA MA CÀ RỒNG ĐÃ ĐẾN!!!`](https://www.youtube.com/watch?v=ue4lrMvwoe4) kéo dài hơn 3 tiếng rưỡi với sự đồng hành của quản lý **Catty**.
 * **10/10/2026:** Tổ chức buổi `【FREETALK】TÂM SỰ HẬU PRE DEBUT` cùng quản lý **Catty** và người bạn **Vĩnh** *(lần đầu thử nghiệm kết nối đồng thời 3 model Live2D trên sóng qua VNet)*.
 * **Giữa & Cuối tháng 10/2026:** Liên tục lên sóng các nội dung đa dạng như *Brother Hai's Pho Restaurant*, *Delta Force*, *Poppy Playtime*, mở đầu chuỗi *Karaoke* (`BẢN GIAO HƯỞNG CỦA MA CÀ RỒNG` – **21/10/2026**) và từng có buổi livestream *Plants vs. Zombies* kéo dài tận 6 tiếng.
 * **31/10/2026:** Tổ chức buổi `【FREETALK】BỮA TIỆC ĐÊM HALLOWEEN` đúng đêm Halloween; ngay trên sóng, quản lý **Catty** bất ngờ debut trước một **model mới độc quyền** khiến cả phòng chat thích thú.

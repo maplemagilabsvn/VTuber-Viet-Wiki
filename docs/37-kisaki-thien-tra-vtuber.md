@@ -101,7 +101,7 @@ Rồi tại một vùng đất xa, một bé gái ra đời trong gia đình bì
 * **27/03/2022:** NIJIGEN tung teaser giới thiệu thế hệ thứ hai **Colors Of Wishes** gồm 3 sắc màu điều ước (*Hạnh phúc – Cuốn hút – Năng lượng*) ngay trong dịp lễ hội **AniAni Festival**.
 * **25/04/2022:** Thành lập kênh YouTube chính thức (`@thientrach.nijigen660`).
 * **27/04/2022:** NIJIGEN chính thức công bố tạo hình của Gen 2 gồm **Kisaki Thiên Trà**, **Misora Kanon** và **Natsumi Hạ Chi**; cùng ngày Thiên Trà đăng tải video giới thiệu PV.
-* **29/04/2022 (20:00):** Chính thức **Debut** trên YouTube với buổi phát sóng `ĐI UỐNG CHÈ CÙNG THIÊN TRÀ | DEBUT STREAM | KISAKI THIÊN TRÀ` — là thành viên đầu tiên của Gen 2 ra mắt.
+* **29/04/2022 (20:00):** Chính thức **Debut** trên YouTube với buổi phát sóng [`ĐI UỐNG CHÈ CÙNG THIÊN TRÀ | DEBUT STREAM | KISAKI THIÊN TRÀ`](https://www.youtube.com/watch?v=jtm_8u2Q31s) — là thành viên đầu tiên của Gen 2 ra mắt.
 * **25/05/2022:** Đạt mốc **10.000 người đăng ký** trên YouTube.
 * **22/06 – 08/07/2022:** Tạm nghỉ livestream để tập trung ôn thi.
 * **28/08/2022:** Lên sóng freetalk chia sẻ cảm nhận sau lễ hội **Vietnam - Japan Comic Fes 2022**.

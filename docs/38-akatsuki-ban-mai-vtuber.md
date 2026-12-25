@@ -106,7 +106,7 @@
 ### Năm 2021 – Debut bùng nổ & Chạm mốc Nút Bạc YouTube 100K
 * **02/07/2021:** Thành lập kênh YouTube chính thức (`@akatsukibanmai`).
 * **05/07/2021:** NIJIGEN công bố thành viên đầu tiên của dự án; Ban Mai đăng video giới thiệu đầu tiên `MY NAME IS AKATSUKI BAN MAI 暁バンマイです！`.
-* **07/07/2021 (19:00):** Chính thức **Debut** trên YouTube với buổi phát sóng `Cô gái dễ thương đi lập băng đảng Pudding cùng Hooman | DEBUT STREAM` *(tính năng Superchat bật ngày 11/07/2021)*.
+* **07/07/2021 (19:00):** Chính thức **Debut** trên YouTube với buổi phát sóng [`Cô gái dễ thương đi lập băng đảng Pudding cùng Hooman | DEBUT STREAM`](https://www.youtube.com/watch?v=SjwLwQ7e8ng) *(tính năng Superchat bật ngày 11/07/2021)*.
 * **16/07/2021:** Chạm mốc **20.000 người đăng ký**.
 * **17/07/2021:** Có màn collab đầu tiên cùng **Ringo-senpai** *(Niji Universe Inc.)* và xuất hiện trong bài phỏng vấn trên trang tin Nhật Bản **Japanew**.
 * **30/07/2021:** Phát hành bản cover **"KING"** *(Kanaria)* — video có lượt xem cao nhất trên kênh (~587K lượt xem).

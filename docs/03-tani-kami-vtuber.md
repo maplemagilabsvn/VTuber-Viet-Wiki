@@ -113,7 +113,7 @@
 * **30/10/2022:** Thành lập kênh YouTube chính thức, bắt đầu hành trình livestream với hình tượng PNGTuber.
 * **25/12/2023:** Chính thức công bố Model Live2D đầu tiên (*God Hamster*).
 * **28/12/2023:** Ra mắt video *【TRAILER VTUBER】Tani Kami Vtuber* và *【TANI LORE】Sự Khởi Đầu*.
-* **29/12/2023 (20:30):** Chính thức Debut Live2D trên YouTube với buổi phát sóng `【DEBUT STREAM】BALD HAMSTER | Tani Kami` (khi kênh đang ở mốc ~4.000 người đăng ký), gây ấn tượng mạnh với màn dò vé số trực tiếp ngay trên sóng.
+* **29/12/2023 (20:30):** Chính thức Debut Live2D trên YouTube với buổi phát sóng [`【DEBUT STREAM】BALD HAMSTER | Tani Kami`](https://www.youtube.com/watch?v=C83TTJ6Dr3A) (khi kênh đang ở mốc ~4.000 người đăng ký), gây ấn tượng mạnh với màn dò vé số trực tiếp ngay trên sóng.
 
 ### Năm 2024 – Gia nhập LuAmi Media & Bước ra sân khấu sự kiện
 * **02/05/2024:** Được công bố chính thức tham gia dự án truyền thông **LuAmi Media** (do Hobby Horizon triển khai) cùng các VTuber Káo Pinku, Suwaa Hakirin, Nyan Nyan Miruku và Gumi Gumi.

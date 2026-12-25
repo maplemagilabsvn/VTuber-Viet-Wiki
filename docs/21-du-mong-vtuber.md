@@ -110,7 +110,7 @@ Trên các bài báo giới thiệu thế hệ Gaming VTuber Việt Nam (GameK, 
 * **02/02/2024:** Trang Facebook chính thức của **FRAMERS** hé lộ VTuber đầu tiên với hai chữ cái **"D"** và **"Ộ"**.
 * **05/02/2024:** Công bố tên **Du Mộng** cùng trang Facebook chính thức.
 * **12/02/2024:** Dự định ra mắt nhưng phải dời lịch sang đầu tháng 3 do sự cố kỹ thuật.
-* **02/03/2024:** Chính thức debut trên YouTube với buổi livestream `Các cưng hãy đến và chọn ngay cho mình một chị Succubus múp zụp nhóe !`.
+* **02/03/2024:** Chính thức debut trên YouTube với buổi livestream [`Các cưng hãy đến và chọn ngay cho mình một chị Succubus múp zụp nhóe !`](https://www.youtube.com/watch?v=o0YbZv49IYM).
 * **01/04/2024:** Đạt mốc **1.000 người đăng ký** trên YouTube.
 * **29/04/2024:** Đạt mốc **2.000 người đăng ký** trên YouTube.
 * **05/2024:** Được báo **GameK** (13/05/2024) và **Kenh14** (22/05/2024) giới thiệu với tư cách trưởng nhóm thế hệ Gaming VTuber đầu tiên của **FRAMERS VTuber Project**.

@@ -107,7 +107,7 @@
 ### Năm 2021 – Ra mắt Gen 1 & Tăng trưởng thần tốc
 * **03/08/2021:** Thành lập kênh YouTube chính thức.
 * **04/08/2021:** Đăng tải video giới thiệu đầu tiên `MY NAME IS HIBIKI DU CA ゴッドの響ゆうかです！`.
-* **08/08/2021:** Chính thức debut trên YouTube với buổi phát sóng `Lễ cưới của Hibiki Du Ca cùng các Người đẹp | HIBIKI DU CA DEBUT STREAM`.
+* **08/08/2021:** Chính thức debut trên YouTube với buổi phát sóng [`Lễ cưới của Hibiki Du Ca cùng các Người đẹp | HIBIKI DU CA DEBUT STREAM`](https://www.youtube.com/watch?v=RZ6LFJwYxL0).
 * **10/08/2021:** Đạt mốc **10.000 người đăng ký** chỉ sau 2 ngày debut.
 * **11/08/2021:** Ra mắt bản cover solo chính thức đầu tiên — *"Goodbye Sengen"* (Chinozo).
 * **22/08/2021:** Lên sóng số đầu tiên của chuyên mục định kỳ **Bar Con Thỏ**.

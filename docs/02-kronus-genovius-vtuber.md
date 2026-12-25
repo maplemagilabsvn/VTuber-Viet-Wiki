@@ -106,7 +106,7 @@ Sau khi nữ thần Ironus qua đời, một mảnh vỡ của chiếc khiên đ
 ### Năm 2022 – Khởi đầu hành trình
 * **26/06/2022:** Thành lập kênh YouTube chính thức.
 * **05/12/2022:** Phát hành video *Voice Teaser (ft. Krokonut Song)* với tư cách thành viên thế hệ đầu tiên (**Gen 1 – EPICA**) thuộc dự án **DYD VTuber Project**.
-* **17/12/2022:** Chính thức Debut trên YouTube với buổi phát sóng `-DEBUT STREAM- Something Is Rising & It Is a SHIELD VTUBER!!`.
+* **17/12/2022:** Chính thức Debut trên YouTube với buổi phát sóng [`-DEBUT STREAM- Something Is Rising & It Is a SHIELD VTUBER!!`](https://www.youtube.com/watch?v=OXCzRwDwlz8).
 * **21/12/2022:** Đạt cột mốc **500 người đăng ký** chỉ 4 ngày sau debut.
 
 ### Năm 2023 – Xây dựng cộng đồng & Bước đầu chuyên nghiệp hóa
@@ -160,7 +160,7 @@ Sau khi nữ thần Ironus qua đời, một mảnh vỡ của chiếc khiên đ
 
 ### Video Debut & Shorts tiêu biểu
 * *NEW VTUBER: Kronus Genovius VOICE TEASER (ft. Krokonut Song)*
-* *-DEBUT STREAM- Something Is Rising & It Is a SHIELD VTUBER!!*
+* [*-DEBUT STREAM- Something Is Rising & It Is a SHIELD VTUBER!!*](https://www.youtube.com/watch?v=OXCzRwDwlz8)
 * *【DEBUT】MODEL 2.0 REVEALS!!*
 * *【DEBUT MODEL 3.0】KRO ĐÃ CHÍNH THỨC NHẬP GIA TÙY TỤC*
 * Các Shorts triệu view nổi bật: *Kro Quên Tắt Mic & Cái Kết*, *Show Facebook Cho Viewer & Cái Kết*, *Kro Show Full Tay & Cái Kết*.
