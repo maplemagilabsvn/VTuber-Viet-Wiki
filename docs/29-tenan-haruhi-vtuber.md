@@ -88,7 +88,7 @@ Trên phần giới thiệu kênh YouTube chính thức, **Tenan Haruhi** tự m
 | Phiên bản | Ngày ra mắt | Thiết kế (Design) | Minh họa (Mama / Illustrator) | Chuyển động (Papa / Rigger) | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Model Live2D** | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Sử dụng trong giai đoạn 4Light & hoạt động độc lập/DEKOBU |
-| **Model 3D (VRChat)** | 20/12/2026 *(19:20 GMT+7)* | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt qua buổi stream `ĐÔNG RỒI CÓ THIẾU AI HONG ? \| DEBUT MODEL 3D` |
+| **Model 3D (VRChat)** | 20/12/2026 *(19:20 GMT+7)* | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt qua buổi stream [`ĐÔNG RỒI CÓ THIẾU AI HONG ? \| DEBUT MODEL 3D`](https://www.youtube.com/watch?v=9QgMdweEUFs) |
 
 ---
 

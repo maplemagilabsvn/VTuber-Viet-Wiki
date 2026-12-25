@@ -108,7 +108,7 @@
 ### Năm 2023 – 2026 – Duy trì hoạt động bền bỉ & Chuỗi nội dung mới
 * **2023:** Tiếp tục được tạp chí **Kilala** nhắc đến như một trong những VTuber Việt Nam đời đầu tạo được sự chú ý.
 * **2024 – 2025:** Mở rộng nội dung sang chuỗi nhập vai **Emun** *(gồm nhiều tập chơi OMORI, Feeding Frenzy 2, Đột Kích và video "Stream Cuối Cùng (?) của Emun")*, các buổi vẽ xả stress và đăng tải Shorts về chú mèo nhà mình tên **Gấu (Bear)**.
-* **Cuối năm 2026:** Hoạt động đều đặn với tư cách nhà sáng tạo độc lập (*"One-man operation. Solo player."*), duy trì lịch stream các tựa game như *Lamento*, *Catboys Paradise*, *DRAMAtical Murder (DEMO)*, *Night Delivery* và *Small Mouse Big House*. Kênh YouTube đạt khoảng **4.000 người đăng ký**, hơn **164.000 lượt xem** và trên **226 video/livestream** *(theo số liệu VNVTUBER & YouTube tháng 12/2026)*.
+* **Cuối năm 2026:** Hoạt động đều đặn với tư cách nhà sáng tạo độc lập (*"One-man operation. Solo player."*), duy trì lịch stream các tựa game như *Lamento*, *Catboys Paradise*, *DRAMAtical Murder (DEMO)*, [*Night Delivery*](https://www.youtube.com/watch?v=vP8Oh1CLJac) và *Small Mouse Big House*. Kênh YouTube đạt khoảng **4.000 người đăng ký**, hơn **164.000 lượt xem** và trên **226 video/livestream** *(theo số liệu VNVTUBER & YouTube tháng 12/2026)*.
 
 ---
 

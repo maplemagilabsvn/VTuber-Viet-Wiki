@@ -79,7 +79,7 @@ Theo hồ sơ mật *(CLASSIFIED // 03)* của nhóm **TWILIGHT** trên **Celest
 
 * **Phong cách cá nhân:** Trái ngược hoàn toàn với danh xưng "Thiên thần phán quyết" đầy uy nghiêm, đời thường của Ashar lại vô cùng gần gũi, dễ thương và duyên dáng — tự nhận bản thân *"tâm hiền, mỏ hỗn, tính hơi hèn"*, hay ho hắng, ốm vặt và thích những buổi tối trò chuyện chậm rãi.
 * **Nội dung chủ đạo:**
-  * **Kể chuyện đêm khuya & Free Talk (Yapping):** Các buổi *Random stream* đánh úp, tâm sự tuổi hồng, đọc truyện gay cấn hoặc kể *truyện audio chạy bằng cơm nghe để ngủ* ấm áp cho hội Angel.
+  * **Kể chuyện đêm khuya & Free Talk (Yapping):** Các buổi [*Random stream*](https://www.youtube.com/watch?v=ild5SWGWufw) đánh úp, tâm sự tuổi hồng, đọc truyện gay cấn hoặc kể *truyện audio chạy bằng cơm nghe để ngủ* ấm áp cho hội Angel.
   * **MMORPG & Gaming giải trí:** Dạo chơi trong thế giới kiếm hiệp/nhập vai như *Nghịch Thủy Hàn*, *Aniimo* — tự thừa nhận trình độ chơi game *"cố gắng là chính"* để mang lại tiếng cười và sự thoải mái.
   * **Ca hát & Cover:** Những buổi hát karaoke giải trí cực "lầy" (*Ka nhạt*, *Kara?Oke*) xen lẫn các bản cover tiếng Việt đầy cảm xúc.
 
@@ -124,7 +124,7 @@ Theo hồ sơ mật *(CLASSIFIED // 03)* của nhóm **TWILIGHT** trên **Celest
 * *Truyện audio chạy bằng cơm nghe để ngủ:3*
 * *【Ka nhạt】Quyết không để cổ họng được yên 👀* & *【Kara?Oke】Khi âm nhạc là liều thuốc xổ 👀*
 * *Đánh úp trước khi nghỉ Tết 😇* & *I'm hể. Chạy quest chill chill sau chuỗi ngày ngụp lặn trong deadline*
-* *【Random stream】YAPPING CUỐI TUẦN 👀* & *【Random stream】Tâm sự tuổi hồng:3*
+* [*【Random stream】YAPPING CUỐI TUẦN 👀*](https://www.youtube.com/watch?v=svwpO_y_O-o) & [*【Random stream】Tâm sự tuổi hồng:3*](https://www.youtube.com/watch?v=WB-1n3k_53U)
 * *Còn ho lắm nhưng mình có đôi lời muốn gửi:3* *(Shorts)*
 
 ---

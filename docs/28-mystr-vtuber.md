@@ -100,7 +100,7 @@ Trên phần giới thiệu kênh YouTube **Myst Ch.ミストガン**, anh tự 
 ## 🗓️ Lịch sử hoạt động & Cột mốc
 
 ### Năm 2023 – Giai đoạn hoạt động đầu & giao lưu cùng cộng đồng
-* **16/04/2023:** Xuất hiện làm khách mời trong buổi talkshow *【RADIO with VTUBER #9】Tán nhảm, Q&A và chơi game cùng anh bạch toẹt @mystr.vtuber* trên kênh của Lunaby (**LUNABY Ch.【HOJO】**).
+* **16/04/2023:** Xuất hiện làm khách mời trong buổi talkshow [*【RADIO with VTUBER #9】Tán nhảm, Q&A và chơi game cùng anh bạch toẹt @mystr.vtuber*](https://www.youtube.com/watch?v=BsOpdJAxIrY) trên kênh của Lunaby (**LUNABY Ch.【HOJO】**).
 
 ### Năm 2024 – 2025 – Hoạt động dưới danh xưng Hakase Shoichi / Hoshikawa Sho
 * **Tháng 07/2024:** Đều đặn phát sóng các buổi leo rank *Valorant* cùng đồng đội dưới bộ hashtag `#sholive` / `#shoart` / `#shomeme`.
@@ -108,9 +108,9 @@ Trên phần giới thiệu kênh YouTube **Myst Ch.ミストガン**, anh tự 
 * **14/06/2025:** Lên sóng số *【PODCAST】Bạn đến chơi nhà #2 Làm Vtuber có khó không?*, bàn luận cởi mở về trải nghiệm làm VTuber.
 
 ### Năm 2026 – Trở lại & chuyển sang nhận diện Myst Octolock
-* **28/07/2026:** Phát sóng *【FREETALK】Chính thức quay lại làm Vtuber và chia sẻ câu chuyện thầm kín với người ấy*, đánh dấu màn comeback và bắt đầu xưng danh **Myst Octolock** trong mô tả video.
-* **08/08/2026:** Ra mắt *【TALK】Tôi rì viu Vtuber của bạn - Part 1* đồng thời cập nhật đồng bộ bộ hashtag sang `#mystlive` / `#mystart`, Fanpage mới (`facebook.com/mystvtuber`) và trang ủng hộ Gank (`ganknow.com/mystvtuber`).
-* **Tháng 12/2026:** Phát sóng trải nghiệm tựa game *Silver Palace* (`14/12/2026`, `16/12/2026`) cùng chuỗi *Stardew Valley*, *Cobblemon*, *Valorant*, *Wuthering Waves*, *Final Fantasy VII Remake*, *Delta Force*; kênh YouTube ghi nhận khoảng **3.250 người đăng ký** và **269 video**.
+* **28/07/2026:** Phát sóng [*【FREETALK】Chính thức quay lại làm Vtuber và chia sẻ câu chuyện thầm kín với người ấy*](https://www.youtube.com/watch?v=gULm1JB9Xws), đánh dấu màn comeback và bắt đầu xưng danh **Myst Octolock** trong mô tả video.
+* **08/08/2026:** Ra mắt [*【TALK】Tôi rì viu Vtuber của bạn - Part 1*](https://www.youtube.com/watch?v=byYTNPlLhSA) đồng thời cập nhật đồng bộ bộ hashtag sang `#mystlive` / `#mystart[`, Fanpage mới (`](https://www.youtube.com/watch?v=20p8XtM6F0I)facebook.com/mystvtuber`) và trang ủng hộ Gank (`ganknow.com/mystvtuber`).
+* **Tháng 12/2026:** Phát sóng trải nghiệm tựa game *Silver Palace* ([`14/12/2026`](https://www.youtube.com/watch?v=JiLQ5-TWYaA), [`16/12/2026`](https://www.youtube.com/watch?v=RLRJZYQc9zY)) cùng chuỗi *Stardew Valley*, *Cobblemon*, *Valorant*, *Wuthering Waves*, *Final Fantasy VII Remake*, *Delta Force*; kênh YouTube ghi nhận khoảng **3.250 người đăng ký** và **269 video**.
 
 ---
 

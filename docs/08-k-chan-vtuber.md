@@ -120,11 +120,11 @@
 
 ### Năm 2024 – Khởi động kênh & Debut chính thức
 * **27/05/2024:** Thành lập kênh YouTube hiện tại (`@Kchan_iu_dau_cua_toi` / `@Kchan_ケイちゃん`).
-* **19/06/2024:** Đăng tải video giới thiệu Live2D *[ ARE YOU READY FOR K ] - K CHAN SHOWCASE !*, mở đầu song ngữ Việt – Nhật.
+* **19/06/2024:** Đăng tải video giới thiệu Live2D [*[ ARE YOU READY FOR K ] - K CHAN SHOWCASE !*](https://www.youtube.com/watch?v=ZTtNt3oCfiE), mở đầu song ngữ Việt – Nhật.
 * **02/08/2024:** Phát hành bản nhạc nền chính thức *[KCHAN BGM] 空の破片 - Mảnh vỡ của bầu trời !*.
 * **17/08/2024:** Chính thức debut trên YouTube với buổi phát sóng [`[KCHAN DEBUT STREAM] Mèo Ngoo Tới Rùi Ây!!! - PART 1`](https://www.youtube.com/watch?v=gtpGdDdWXNs) *(nhà tài trợ chính: Albert_21 studio; hỗ trợ bởi Datas102, Hazel Venny và Luna Leporidae)*.
 * **11/10/2024:** Lên sóng khám phá máy chủ Minecraft cộng đồng *Nhà Trẻ Mèo Giặt*.
-* **26/10/2024:** Đăng tải bản demo sáng tác đầu tay *[KCHAN ORIGINAL] Dopamine Tồi Tệ - Demo 1*.
+* **26/10/2024:** Đăng tải bản demo sáng tác đầu tay [*[KCHAN ORIGINAL] Dopamine Tồi Tệ - Demo 1*](https://www.youtube.com/watch?v=Y0YgTWToc-U).
 * **19/12/2024:** Tổ chức livestream sinh nhật chung đầu tiên cùng **Du Chama**.
 
 ### Năm 2025 – Bùng nổ với Vlog Cosplay & Cover lời Nhật
@@ -133,7 +133,7 @@
 * **19/12/2025:** Tổ chức livestream mừng sinh nhật chung năm 2025 cùng **Du Chama** (*art bìa: Komikan*).
 
 ### Năm 2026 – Trang phục mới & Cán mốc 100K+ người đăng ký
-* **14/02/2026:** Ra mắt bộ trang phục mới dịp lễ tình nhân trong buổi stream *[ New Outfits ] Happy Valentine Ngọt ngào cùng K chan*.
+* **14/02/2026:** Ra mắt bộ trang phục mới dịp lễ tình nhân trong buổi stream [*[ New Outfits ] Happy Valentine Ngọt ngào cùng K chan*](https://www.youtube.com/watch?v=2DNUcvORvrM).
 * **09/04/2026:** Phát hành bản cover **Ai đưa Em về - Japanese version (Low Cortisol)** (vượt **70.000 lượt xem**).
 * **Khoảng tháng 07/2026:** Tổ chức stream đặc biệt chinh phục cột mốc **100.000 người đăng ký** (*Nút Bạc YouTube*), đồng thời thực hiện các buổi stream kể chuyện và mở hộp đồ đi lễ hội (*Hobby Horizon* / fes).
 * **18–19/12/2026:** Livestream đếm ngược và đón sinh nhật chung năm 2026 cùng **Du Chama** (*art & animation: Kiệt Nguyễn*).
@@ -143,7 +143,7 @@
 
 ## 🎪 Sự kiện nổi bật
 
-* **Tham dự Hobby Horizon & các lễ hội cosplay (2026):** K CHAN có các buổi phát sóng chia sẻ kỷ niệm đi fes (như stream kể chuyện sau lễ hội khoảng tháng 07/2026 và buổi *[ UNBOX STREAM ] Unbox đồ đi chơi Hobby với các cốt yêu* khoảng tháng 08/2026), cũng như nhắc tới kỷ niệm tham dự *Hobby Horizon* trong buổi đếm ngược sinh nhật 12/2026. *(Thông tin cụ thể về từng kỳ lễ hội, địa điểm và vai trò khách mời/gian hàng chính thức: đang cập nhật).*
+* **Tham dự Hobby Horizon & các lễ hội cosplay (2026):** K CHAN có các buổi phát sóng chia sẻ kỷ niệm đi fes (như stream kể chuyện sau lễ hội khoảng tháng 07/2026 và buổi [*[ UNBOX STREAM ] Unbox đồ đi chơi Hobby với các cốt yêu*](https://www.youtube.com/watch?v=u-IZvKI5pkw) khoảng tháng 08/2026), cũng như nhắc tới kỷ niệm tham dự *Hobby Horizon* trong buổi đếm ngược sinh nhật 12/2026. *(Thông tin cụ thể về từng kỳ lễ hội, địa điểm và vai trò khách mời/gian hàng chính thức: đang cập nhật).*
 * **Sự kiện cộng đồng trực tuyến – Nhà Trẻ Mèo Giặt:**
   * Livestream **Sinh nhật chung K CHAN & Du Chama** thường niên vào ngày **19 tháng 12** (2024, 2025, 2026).
   * Hoạt động giao lưu trên máy chủ Minecraft **MeoGiatMC** (`mc.ntmeogiat.com`) thuộc cổng thông tin `ntmeogiat.com`.
@@ -155,7 +155,7 @@
 ### Các bản Cover lời Nhật & Nhạc gốc / BGM
 * [Đá Tan (氷溶け) - Ngọt | Full Japanese Cover by K Chan](https://www.youtube.com/watch?v=3z8u9sltUEg) *(07/06/2025 — 194K+ lượt xem; Lời Nhật: K Chan, Mix & Master: LOWA Recordings, Art: Mikan, MV & Animation: A-sama)*
 * [Ai đưa Em về - Japanese version (Low Cortisol) | K chan Vtuber Cover](https://www.youtube.com/watch?v=umlJE4xcYT0) *(09/04/2026 — 70K+ lượt xem; Nhạc gốc: @TIAdeart, Lời Nhật & Vocal: K Chan, 3D Model: Bơ Vui vẻ, Beat/Mix/Master: Rimi)*
-* *Mấy Khi (たまに) - Ngọt | Full Japanese Cover by K Chan* *(33K+ lượt xem)*
+* [*Mấy Khi (たまに) - Ngọt | Full Japanese Cover by K Chan*](https://www.youtube.com/watch?v=hTotUXTd9d4) *(33K+ lượt xem)*
 * [[KCHAN ORIGINAL] Dopamine Tồi Tệ - Demo 1](https://www.youtube.com/watch?v=Y0YgTWToc-U) *(26/10/2024)*
 * [[KCHAN BGM] 空の破片 - Mảnh vỡ của bầu trời !](https://www.youtube.com/watch?v=yus4gN-kWTI) *(02/08/2024 — Prod: Kevin P, Art: Midori Kohaku)*
 

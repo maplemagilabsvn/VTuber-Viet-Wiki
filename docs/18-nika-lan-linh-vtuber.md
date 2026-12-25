@@ -82,7 +82,7 @@ Vì cô đơn giữa muôn vàn vũ trụ, cặp song sinh quyết định dừn
 
 * **Phong cách cá nhân:** Lém lỉnh, đáng yêu, thích trêu chọc khán giả (đặc biệt hay "phản kháng" mỗi khi bị trêu về chiều cao!). Tuy tự nhận có tham vọng "thống trị thế giới", Lan Linh lại rất gần gũi và tình cảm với các bạn fan **Kani**.
 * **Nội dung chủ đạo:**
-  * **Freetalk & Giao lưu:** Các buổi trò chuyện buổi sáng/chia sẻ đời thường (*Stream Chia Ngọt*, *Chào Buổi Sáng*), cùng các buổi **Handcam** làm quà / đóng gói gửi tặng người hâm mộ Kani.
+  * **Freetalk & Giao lưu:** Các buổi trò chuyện buổi sáng/chia sẻ đời thường ([*Stream Chia Ngọt*](https://www.youtube.com/watch?v=fD2xYqhT0-E), *Chào Buổi Sáng*), cùng các buổi **Handcam** làm quà / đóng gói gửi tặng người hâm mộ Kani.
   * **Gaming & Collab:** Chơi đa dạng game từ *Petit Planet*, *Brother Hai's Pho Restaurant*, *Dressmaker*, game mô phỏng siêu thị đến *GTA IV / Rat Game* và các buổi quậy phá cùng em gái Linh Lan hay dàn thành viên **&BLOOM**.
   * **Cover, Shorts & Lồng tiếng:** Các video ngắn hài hước, thử thách lồng tiếng (*Genshin Impact 3.0*), reaction anime Việt Nam và các bản cover ngọt ngào.
 
@@ -104,7 +104,7 @@ Vì cô đơn giữa muôn vàn vũ trụ, cặp song sinh quyết định dừn
 * **02/05/2022:** NIJIGEN đăng tải video ngắn hé lộ thế hệ kế tiếp mang tên **"Gen 2.5"**.
 * **12–13/08/2022:** Lần đầu tiên tiết lộ tên gọi "Linh" & "Lan" và công bố trang Facebook của hai chị em theo kịch bản hài hước *"bị trộm đột nhập fanpage"*.
 * **15/08/2022:** Thành lập kênh YouTube chính thức; NIJIGEN đăng teaser công bố hai chị em sinh đôi Nika Lan Linh & Nika Linh Lan sẽ cùng debut ngày 20/08/2022.
-* **17/08/2022:** Đăng tải video đầu tiên giới thiệu giọng nói (`Nika Lan Linh Voice Teaser`).
+* **17/08/2022:** Đăng tải video đầu tiên giới thiệu giọng nói ([`Nika Lan Linh Voice Teaser`](https://www.youtube.com/watch?v=59LweghAqJQ)).
 * **20/08/2022:** Chính thức debut với buổi livestream [`Lan Linh đáng yêu bắt đầu hành trình vào thế giới bánh | DEBUT STREAM | NIKA LAN LINH`](https://www.youtube.com/watch?v=N5hgyERw6cY).
 * **17/09/2022:** Chạm mốc **10.000 người đăng ký** trên YouTube ngay trong một buổi stream karaoke.
 * **24/10/2022:** Ra mắt trực tuyến trên Bilibili cùng tiểu nhóm gaming **QT Mania** (với [Akatsuki Ban Mai](./38-akatsuki-ban-mai-vtuber.md) và [Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md)).
@@ -113,11 +113,11 @@ Vì cô đơn giữa muôn vàn vũ trụ, cặp song sinh quyết định dừn
 * **25/08/2024:** Ra mắt MV cover song ca **`HAND IN HAND`** (nguyên tác: Hatsune Miku / kz) cùng em gái Nika Linh Lan nhân dịp **Kỷ niệm 2 năm (2nd Anniversary)**, quy tụ nhiều fanart từ cộng đồng Kani và Nal.
 
 ### Năm 2025 – Chuyển mình cùng *&BLOOM Project*
-* **25/11/2025:** NIJIGEN chính thức đổi tên thương hiệu thành **&BLOOM Project**; kênh YouTube cập nhật tên `Lan Linh Ch. 仁香ランリン【&BLOOM】`.
+* **25/11/2025:** NIJIGEN chính thức đổi tên thương hiệu thành **&BLOOM Project**; kênh YouTube cập nhật tên [`Lan Linh Ch. 仁香ランリン【&BLOOM】`](https://www.youtube.com/watch?v=gm6ZcUxx-70).
 * **Năm 2025:** Phát hành bản cover *"EM LÀ BÔNG HỒNG NHỎ"* (OST *Thỏ Bảy Màu và Mắt Đo Phước Nghiệp*) và chuỗi video reaction, gaming.
 
 ### Năm 2026 – Kỷ niệm 4 năm hoạt động
-* **15/01/2026:** Tổ chức buổi stream *Handcam* đặc biệt (`ĐÓNG GÓI TÌNH YÊU GỬI ĐẾN CUA`) gửi quà đến cộng đồng fan Kani.
+* **15/01/2026:** Tổ chức buổi stream *Handcam* đặc biệt ([`ĐÓNG GÓI TÌNH YÊU GỬI ĐẾN CUA`](https://www.youtube.com/watch?v=38hll83MBbA)) gửi quà đến cộng đồng fan Kani.
 * **Tháng 08/2026:** Tổ chức buổi livestream **Kỷ niệm 4 năm debut** cùng em gái Nika Linh Lan.
 * **Tháng 12/2026:** Tiếp tục livestream đều đặn các series *Petit Planet*, *Stream Chia Ngọt*, *Chào Buổi Sáng* và collab cùng toàn bộ đội hình **&BLOOM** (*[KaNon](./17-kanon-vtuber.md), [Kitou An Sa](./20-kitou-an-sa-vtuber.md), [Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md), Nika Linh Lan*). Kênh đạt **~20.400–20.500 người đăng ký**, **~935.600 tổng lượt xem** và **hơn 500 video/livestream** *(theo YouTube và Portal Virtual Creator)*.
 
@@ -127,7 +127,7 @@ Vì cô đơn giữa muôn vàn vũ trụ, cặp song sinh quyết định dừn
 
 * **Ra mắt tiểu nhóm gaming QT Mania (24/10/2022 – Bilibili):** Đêm debut trực tuyến của unit chuyên mảng trò chơi gồm 3 thành viên: Akatsuki Ban Mai, Natsumi Hạ Chi và Nika Lan Linh.
 * **Dự án cộng đồng & MV Kỷ niệm 2 năm *Hand in Hand* (25/08/2024):** Dự án âm nhạc đưa Lan và Linh "đi khắp mọi nơi" kết hợp cùng tranh fanart do cộng đồng **Kani** và **Nal** gửi tặng *(Video: Chú bé Hoàng; Mixing: Hanya; Staff hỗ trợ: Kyo, Nanami, Zavie, [Ma Thắng](./23-ma-thang-vtuber.md), Fuu)*.
-* **Chuỗi hoạt động kỷ niệm & Collab trực tuyến &BLOOM (2026):** Buổi stream **Kỷ niệm 4 năm** cùng Nika Linh Lan (08/2026) và các phiên collab nhóm quy tụ các thành viên đang hoạt động của **&BLOOM Project** (`GTA IV / Rat Game`,...).
+* **Chuỗi hoạt động kỷ niệm & Collab trực tuyến &BLOOM (2026):** Buổi stream **Kỷ niệm 4 năm** cùng Nika Linh Lan (08/2026) và các phiên collab nhóm quy tụ các thành viên đang hoạt động của **&BLOOM Project** ([`GTA IV / Rat Game`](https://www.youtube.com/watch?v=RijpAKE8w7w),...).
 * **Sự kiện lễ hội offline:** *(Đang cập nhật — chưa ghi nhận nguồn công khai xác minh riêng sự góp mặt của Nika Lan Linh tại các festival offline như Hobby Horizon, Color Fiesta, Fuyu Festival,...)*
 
 ---

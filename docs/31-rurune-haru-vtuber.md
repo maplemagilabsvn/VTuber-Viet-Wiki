@@ -82,7 +82,7 @@ Trên phần giới thiệu kênh YouTube chính thức, **Rurune Haru** tự gi
 * **Nội dung chủ đạo:**
   * **Gaming FPS & MOBA:** Nổi bật với chuỗi **VALORANT cùng Ru** *(bao gồm series tự trào "TOI NGU FPS – Học chơi Valorant")* và **LMHT cùng Ru** *(rank đơn, Clash ARAM, chơi bản đồ Winter Rift 2026 và các buổi collab leo rank cùng VTuber Việt khác như `@Munechika0w0`)*.
   * **Freetalk & Yapping:** Chuỗi **Freetalk + Yapping cùng Ru**, **Ru meets...** và các buổi trò chuyện ngẫu hứng (*NAY ĐI NGẮM VTUBER VÀ NÓI CHUYỆN MIỄN PHÍ*, *HAPPY BIRTHDAY MY BOY: NATSUME HYUGA 27/11*).
-  * **Karaoke:** Playlist **Karaoke cùng Ru** với những buổi hát giao lưu đầy cảm xúc và hoài niệm như *【KARAOKE】CHUYẾN TÀU TRỞ VỀ TUỔI THƠ HTV3~* hay *【KARAOKE】HÁT HAY KHÔNG BẰNG HAY HÁT*.
+  * **Karaoke:** Playlist **Karaoke cùng Ru** với những buổi hát giao lưu đầy cảm xúc và hoài niệm như [*【KARAOKE】CHUYẾN TÀU TRỞ VỀ TUỔI THƠ HTV3~*](https://www.youtube.com/watch?v=gVzaC1BQzr0) hay [*【KARAOKE】HÁT HAY KHÔNG BẰNG HAY HÁT*](https://www.youtube.com/watch?v=-_y9pw2e4Mw).
   * **Collab VTuber:** Tập hợp trong playlist **Collab Vtubers cùng Ru**, thường xuyên giao lưu và chơi game cùng các nhà sáng tạo trong cộng đồng VTuber Việt Nam.
 
 ---
@@ -103,7 +103,7 @@ Trên phần giới thiệu kênh YouTube chính thức, **Rurune Haru** tự gi
 * **18/11/2026:** Tham gia collab hướng dẫn/chơi *Valorant* được ghi nhận trên nền tảng VNVTUBER.
 * **27/11/2026:** Tổ chức buổi *Freetalk* mừng sinh nhật nhân vật *Natsume Hyuga*.
 * **30/11/2026:** Phát sóng buổi *【League of Legends】RANKED GAME CÙNG VTUBER NÀO ĐÓ ??* hợp tác cùng `@Munechika0w0`.
-* **Tháng 12/2026:** Liên tục lên sóng chuỗi *Học chơi Valorant #3, #4* (`09/12/2026`, `16/12/2026`) và *Clash ARAM* (`20/12/2026`). Tính đến tháng 12/2026, kênh chính đạt **482 người đăng ký** cùng **57 video**, bên cạnh kênh phụ **Kho của Ru** (`@KhocuaRu`) đạt **161 người đăng ký**.
+* **Tháng 12/2026:** Liên tục lên sóng chuỗi *Học chơi Valorant #3, #4* (`09/12/2026`, [`16/12/2026`](https://www.youtube.com/watch?v=f6dfdQKBvKk)) và *Clash ARAM* (`20/12/2026`). Tính đến tháng 12/2026, kênh chính đạt **482 người đăng ký** cùng **57 video**, bên cạnh kênh phụ **Kho của Ru** (`@KhocuaRu`) đạt **161 người đăng ký**.
 
 ---
 
@@ -124,7 +124,7 @@ Trên phần giới thiệu kênh YouTube chính thức, **Rurune Haru** tự gi
 * [【VALORANT】TOI NGU FPS - HỌC CHƠI VALORANT #3: HỌC GIÁO ÁN + THỰC HÀNH + DM](https://www.youtube.com/watch?v=hRjdfZjDoM0) *(09/12/2026)*
 * [【VALORANT】TOI NGU FPS - HỌC CHƠI VALORANT #4: Cứ vậy làm tới là được :v](https://www.youtube.com/watch?v=iare_rBfJM0) *(16/12/2026)*
 * [【League of Legends】TOI MUỐN CLASH ARAM](https://www.youtube.com/watch?v=4CzEzoRlFvo) *(20/12/2026)*
-* *(Các buổi nổi bật khác trên kênh: `【FREETALK】NAY ĐI NGẮM VTUBER VÀ NÓI CHUYỆN MIỄN PHÍ`, `【KARAOKE】CHUYẾN TÀU TRỞ VỀ TUỔI THƠ HTV3~`, `【League of Legends】RANKED GAME - MAP WINTER RIFT 2026 ĐẾN RỒI MINNA ƠI !!`).*
+* *(Các buổi nổi bật khác trên kênh: [`【FREETALK】NAY ĐI NGẮM VTUBER VÀ NÓI CHUYỆN MIỄN PHÍ`](https://www.youtube.com/watch?v=OFz77mr4QiM), `【KARAOKE】CHUYẾN TÀU TRỞ VỀ TUỔI THƠ HTV3~`, [`【League of Legends】RANKED GAME - MAP WINTER RIFT 2026 ĐẾN RỒI MINNA ƠI !!`](https://www.youtube.com/watch?v=ZAxBTmaQ4xY)).*
 
 ---
 

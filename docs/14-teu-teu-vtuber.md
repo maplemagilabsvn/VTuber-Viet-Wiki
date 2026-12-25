@@ -96,7 +96,7 @@ Tổ chức mạo hiểm giả **FRAMERS** — đơn vị chuyên nghiên cứu 
 | Phiên bản | Ngày ra mắt | Thiết kế (Design) | Minh họa (Mama / Illustrator) | Chuyển động (Papa / Rigger) | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Model 1.0 (Gốc)** | 19/05/2024 | — | Kokonoe Kabotsu *(九重かぼす)* | Akatsuki Luci *(あかつきるき)* | Logo: `sadmachines` • Overlay: `Pyrada` • BGM: `dova-s.jp` |
-| **Model Chibi** | 2025 *(sau cột mốc 40K sub 31/05/2025)* | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong buổi `【CHIBI MODEL REVEAL】REVEAL THANK YOU GIFT FOR 40,000 MIMICONS!!!` |
+| **Model Chibi** | 2025 *(sau cột mốc 40K sub 31/05/2025)* | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong buổi [`【CHIBI MODEL REVEAL】REVEAL THANK YOU GIFT FOR 40,000 MIMICONS!!!`](https://www.youtube.com/watch?v=7Da3O3Lctao) |
 
 ---
 
@@ -115,7 +115,7 @@ Tổ chức mạo hiểm giả **FRAMERS** — đơn vị chuyên nghiên cứu 
 * **10/04/2025:** Đạt **20.000 người đăng ký** (chỉ khoảng 2 tuần sau mốc 10K).
 * **28–29/04/2025:** Tổ chức chuỗi **Mega Live** (*Một ngày với Tếu Tếu*, *Vừa mở mắt dậy đã phải thấy Mimicon*).
 * **08/05/2025:** Chạm mốc **30.000 người đăng ký** trên YouTube.
-* **19/05/2025:** Tổ chức buổi kỷ niệm 1 năm hoạt động `【1ST ANNIVERSARY】365 NGÀY BÊN IEMMMM` và phát hành MV cover song ngữ **Spring Snow** (10CM).
+* **19/05/2025:** Tổ chức buổi kỷ niệm 1 năm hoạt động [`【1ST ANNIVERSARY】365 NGÀY BÊN IEMMMM`](https://www.youtube.com/watch?v=uSyggmha5YA) và phát hành MV cover song ngữ **Spring Snow** (10CM).
 * **31/05/2025:** Cán mốc **40.000 người đăng ký** trên YouTube và sau đó ra mắt **Model Chibi** tri ân các Mimicons.
 * **28/09/2025:** **Chính thức tốt nghiệp** khỏi FRAMERS VTuber Project *(theo thông báo chính thức của FRAMERS và bức thư cuối cùng Tếu Tếu gửi đến Mimicon trên Facebook; đồng thời khép lại giai đoạn hợp tác nội dung cùng nhóm BelBel Team)*.
 * **Ghi nhận sau tốt nghiệp (12/2026):** Kênh YouTube lưu giữ khoảng **65.800 người đăng ký** và ~360 video/livestream.
@@ -135,8 +135,8 @@ Tổ chức mạo hiểm giả **FRAMERS** — đơn vị chuyên nghiên cứu 
 
 ### Các bản Cover & Concert nổi bật
 * [【EN/KR COVER】Spring Snow / Tếu Tếu](https://www.youtube.com/watch?v=wbKu1xEwGvk) *(Original: 10CM; Art: Trương Ngọc; Mixing: Kuroki; Video: Musya_ar; ~130K lượt xem)*
-* *【COVER】Koakumadattekamawanai! (小悪魔だってかまわない) / Tếu Tếu* *(~41K lượt xem)*
-* *【KARAOKE】CONCERT NHẠC NGỌT TẾU: Kỉ niệm 15.000 subs* *(~34K lượt xem)*
+* [*【COVER】Koakumadattekamawanai! (小悪魔だってかまわない) / Tếu Tếu*](https://www.youtube.com/watch?v=7qtGod-_zcY) *(~41K lượt xem)*
+* [*【KARAOKE】CONCERT NHẠC NGỌT TẾU: Kỉ niệm 15.000 subs*](https://www.youtube.com/watch?v=B1eVvkerpXA) *(~34K lượt xem)*
 
 ### Video Debut, Livestream & Kỷ niệm tiêu biểu
 * [【DEBUT STREAM】QUÁI VẬT XÚC TU TẾU TẾU ĐÃ ĐỔ BỘ ĐẾN TRÁI ĐẤT #FRAMERS](https://www.youtube.com/watch?v=f8xStSkWAcY)

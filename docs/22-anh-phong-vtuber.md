@@ -108,7 +108,7 @@ Trên tuyến bài giới thiệu thế hệ Gaming VTuber Việt Nam của **Ga
 * **17/05/2024:** Chính thức debut trên YouTube với buổi phát sóng [`【DEBUT STREAM】ẢNH PHONG VỪA CÓ PC MỚI NÊN DEBUT NGAY VÀ LUÔN #FRAMERS`](https://www.youtube.com/watch?v=pVjMVJK7mPk) *(bản lưu hiển thị ngày đăng 18/05/2024 theo múi giờ quốc tế)*.
 * **13/06/2024:** Tổ chức stream kỷ niệm đạt **700 người đăng ký**.
 * **30/06/2024:** Chạm mốc **1.000 người đăng ký** trên YouTube.
-* **09/09/2024:** Phát hành bản cover **`Kawaikute Gomen (可愛くてごめん)`** nhân dịp sinh nhật.
+* **09/09/2024:** Phát hành bản cover **[`Kawaikute Gomen (可愛くてごめん)`](https://www.youtube.com/watch?v=wyjdNcppNUI)** nhân dịp sinh nhật.
 
 ### Năm 2025 – Cột mốc 5K Sub & Thi đấu giải Valorant
 * **05/04/2025:** Kênh YouTube đạt mốc **5.000 người đăng ký**.
@@ -135,11 +135,11 @@ Trên tuyến bài giới thiệu thế hệ Gaming VTuber Việt Nam của **Ga
 
 ### Video Debut & Livestream tiêu biểu
 * [【DEBUT STREAM】ẢNH PHONG VỪA CÓ PC MỚI NÊN DEBUT NGAY VÀ LUÔN #FRAMERS](https://www.youtube.com/watch?v=pVjMVJK7mPk) *(5K lượt xem)*
-* *[RECAP] Trà Ô Lông này cháy được?? Ngày debut của Ảnh Phong #FRAMERS* *(2,4K lượt xem)*
+* [*[RECAP] Trà Ô Lông này cháy được?? Ngày debut của Ảnh Phong #FRAMERS*](https://www.youtube.com/watch?v=SYuJfNtufSU) *(2,4K lượt xem)*
 * [VALORANT - Cùng Ảnh Phong đi vi hành ??? [FRAMERS]](https://www.youtube.com/watch?v=F3v2v2Qsllo)
 * [【VALORANT】#2 TRYHARD ĐỂ CUỐI TUẦN BẮN GIẢI #FRAMERS #NIJI](https://www.youtube.com/watch?v=6c7ukRRRBsQ)
 * [Ảnh Phong Monster Hunter Rise funny moment](https://www.youtube.com/watch?v=DF7IyWE5lgI)
-* *[REACTION] ANIME 7.1.111 HOẠT HÌNH VIỆT LÀM BỞI NGƯỜI VIỆT* *(611 lượt xem)*
+* [*[REACTION] ANIME 7.1.111 HOẠT HÌNH VIỆT LÀM BỞI NGƯỜI VIỆT*](https://www.youtube.com/watch?v=woJZ4-e7Ibw) *(611 lượt xem)*
 
 ---
 

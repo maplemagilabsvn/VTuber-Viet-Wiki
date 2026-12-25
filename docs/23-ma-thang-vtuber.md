@@ -124,7 +124,7 @@ Tuy nhiên, bản thân Ma Thắng trên sóng lại hài hước **phủ nhận
 * **01/12/2025:** Collab duo *Liên Minh Huyền Thoại* cùng **[Kitou An Sa](./20-kitou-an-sa-vtuber.md)**.
 
 ### Năm 2026 – Rời FRAMERS, Giai đoạn Indie & Hợp tác cùng N. Ent
-* **03/04/2026:** Chuyển sang hoạt động độc lập (`#indievtuber`) sau khi rời **FRAMERS VTuber Project** (mở đầu bằng buổi stream `【Eng/Viet】Em là Vtuber mới, mong mọi người giúp đỡ`).
+* **03/04/2026:** Chuyển sang hoạt động độc lập (`#indievtuber`) sau khi rời **FRAMERS VTuber Project** (mở đầu bằng buổi stream [`【Eng/Viet】Em là Vtuber mới, mong mọi người giúp đỡ`](https://www.youtube.com/watch?v=VwUtKIPSxBw)).
 * **Giữa năm 2026:** Bắt đầu hoạt động dưới danh nghĩa **`Ma Thắng【N Ent】`** (*Working with N. Ent*), mở rộng sang nội dung video bình luận chủ đề cộng đồng VTuber và duy trì kênh phụ **Nghe Ma Kể** (`@ThắngAfterDark`).
 * **12/2026:** Kênh YouTube đạt khoảng **6.920 người đăng ký** với **914 video/livestream** — một trong những kênh có mật độ phát sóng rất cao trong cộng đồng VTuber Việt.
 
@@ -132,7 +132,7 @@ Tuy nhiên, bản thân Ma Thắng trên sóng lại hài hước **phủ nhận
 
 ## 🎪 Sự kiện nổi bật
 
-* **Takobel Summer Rumble (07/2025 – Online / Valorant):** Góp mặt kép trong vai trò tuyển thủ đội hình **FRAMERS TEAM 5** (cùng Tri Tiên, Ảnh Phong, Ác Đại, Khả Ái) và **Caster** bình luận trực tiếp cho Day 1 & Day 2 (`Caster Lốp cho giải Takobel Summer Rumble`).
+* **Takobel Summer Rumble (07/2025 – Online / Valorant):** Góp mặt kép trong vai trò tuyển thủ đội hình **FRAMERS TEAM 5** (cùng Tri Tiên, Ảnh Phong, Ác Đại, Khả Ái) và **Caster** bình luận trực tiếp cho Day 1 & Day 2 ([`Caster Lốp cho giải Takobel Summer Rumble`](https://www.youtube.com/watch?v=WW989c8F81Q)).
 * **Lễ hội offline (Hobby Horizon, Color Fiesta...):** *(Chưa ghi nhận nguồn công khai xác nhận riêng lịch tham dự cá nhân — đang cập nhật).*
 
 ---

@@ -99,13 +99,13 @@ Khác với nhiều VTuber có kịch bản cốt truyện cầu kỳ, **Tunako*
 * **13/03/2026:** Bất ngờ "góp giọng" trong video Shorts hài hước *Kro Bị Em Trai Gank* trên kênh Kronus *(thu hút gần 150.000 lượt xem)*.
 
 ### Tháng 11/2026 – Pre-debut & Gây chú ý với dòng nội dung VTuber Coding
-* **09/11/2026:** Lên sóng buổi livestream *Pre-debut* đầu tiên `CÙNG TUNAKO GIẢI ĐỀ HSG TIN HỌC CẤP THÀNH PHỐ TPHCM` để luyện lại kỹ năng sau 2 năm ít đụng lập trình thi đấu; video nhanh chóng đạt hơn **28.000 lượt xem** và gây ấn tượng mạnh với cộng đồng nhờ phong cách dạy code gần gũi cùng màn "cầu cứu" anh trai Kronus chỉ cách đọc donate ngay trên sóng.
-* **16/11/2026:** Phát sóng buổi giải đề `ICPC: TUNAKO LÀM THỬ ĐỀ ICPC QUỐC GIA 2026`, tạo nên khoảnh khắc đáng nhớ khi phòng chat liên tục "oanh tạc" donate từ các "cổ đông" khiến Tunako mất tới 50 phút mới xong bài dễ nhất, đồng thời gặp sự cố dở khóc dở cười khi Windows Defender chặn luôn trình biên dịch vì tưởng nhầm file code là mã độc.
-* **23/11/2026:** Tổ chức buổi livestream `QA: HỎI ĐÁP VỀ TUNAKO xDDD`, chia sẻ chi tiết về bản thân, quá trình học Tin học, định hướng phát triển kênh và những kỷ niệm đời thường cùng Kronus.
+* **09/11/2026:** Lên sóng buổi livestream *Pre-debut* đầu tiên [`CÙNG TUNAKO GIẢI ĐỀ HSG TIN HỌC CẤP THÀNH PHỐ TPHCM`](https://www.youtube.com/watch?v=qqtq1Ti4KCM) để luyện lại kỹ năng sau 2 năm ít đụng lập trình thi đấu; video nhanh chóng đạt hơn **28.000 lượt xem** và gây ấn tượng mạnh với cộng đồng nhờ phong cách dạy code gần gũi cùng màn "cầu cứu" anh trai Kronus chỉ cách đọc donate ngay trên sóng.
+* **16/11/2026:** Phát sóng buổi giải đề [`ICPC: TUNAKO LÀM THỬ ĐỀ ICPC QUỐC GIA 2026`](https://www.youtube.com/watch?v=YsVGjCqCuGE), tạo nên khoảnh khắc đáng nhớ khi phòng chat liên tục "oanh tạc" donate từ các "cổ đông" khiến Tunako mất tới 50 phút mới xong bài dễ nhất, đồng thời gặp sự cố dở khóc dở cười khi Windows Defender chặn luôn trình biên dịch vì tưởng nhầm file code là mã độc.
+* **23/11/2026:** Tổ chức buổi livestream [`QA: HỎI ĐÁP VỀ TUNAKO xDDD`](https://www.youtube.com/watch?v=rj_ZjCE86oI), chia sẻ chi tiết về bản thân, quá trình học Tin học, định hướng phát triển kênh và những kỷ niệm đời thường cùng Kronus.
 
 ### Tháng 12/2026 – Duy trì chuỗi luyện đề Advance
 * Đầu tháng 12/2026: Tạm nghỉ một tuần để tập trung cho hội nghị nghiên cứu khoa học *(SoICT)* và các đồ án trên trường đại học.
-* **14/12/2026:** Trở lại với buổi stream `ADVANCE: TUNA TIẾP TỤC LUYỆN ĐỀ NGẪU NHIÊN xD`, thử sức giải bài toán *Prefix Sum 3D* của ICPC Miền Nam và nhận được sự ghé thăm giao lưu từ nhiều khán giả cũng như cộng đồng lập trình thi đấu.
+* **14/12/2026:** Trở lại với buổi stream [`ADVANCE: TUNA TIẾP TỤC LUYỆN ĐỀ NGẪU NHIÊN xD`](https://www.youtube.com/watch?v=og1UVldQfis), thử sức giải bài toán *Prefix Sum 3D* của ICPC Miền Nam và nhận được sự ghé thăm giao lưu từ nhiều khán giả cũng như cộng đồng lập trình thi đấu.
 
 ---
 

@@ -127,7 +127,7 @@ Trong thiết lập nhân vật, Du Chama là **em gái sinh đôi của K CHAN*
 * **22/02/2026:** Phát hành MV cover **PHÉP MÀU** (MAYDAYs ft. Minh Tốc, đạt **74K+ lượt xem**).
 * **06/07/2026:** Ra mắt *DAILY VLOG | Gặp fan tại fes, make up daily và đi chơi chill chill!* (đạt **127K+ lượt xem**).
 * **Khoảng tháng 10–11/2026:** Chạm mốc **100.000 người đăng ký** trên kênh YouTube chính; tổ chức stream *100k SÚP HẠNH PHÚC KHI LÀM CHAMA DU!* và livestream ăn mừng đặc biệt.
-* **19/12/2026:** Tổ chức buổi stream sinh nhật chung năm 2026 cùng **K CHAN** (`1 2 3 CÙNG ĐÓN SINH NHẬT CÙNG DU VÀ K-CHAN NÀO!!`).
+* **19/12/2026:** Tổ chức buổi stream sinh nhật chung năm 2026 cùng **K CHAN** ([`1 2 3 CÙNG ĐÓN SINH NHẬT CÙNG DU VÀ K-CHAN NÀO!!`](https://www.youtube.com/watch?v=_CI9Jqmc4dA)).
 * **Cuối năm 2026:** Kênh chính đạt hơn **105.000 người đăng ký** (387 video); kênh dự phòng `@Duu-chama` đạt hơn **29.100 người đăng ký** (66 video).
 
 ---

@@ -117,7 +117,7 @@ Sở hữu phản xạ cực nhạy cùng phong thái khó lường, Lyra luôn 
 
 * **Sự kiện / Lễ hội offline (Hobby Horizon, Color Fiesta, Fuyu Festival...):** *(Đang cập nhật — hiện chưa ghi nhận nguồn công khai xác thực về lễ hội offline mà Lyra Furiosa tham gia).*
 * **Các buổi Megalive & Cột mốc cộng đồng trực tuyến:**
-  * **Chuỗi *VALORANT: MEGA LIVE RANK VANG* & *24h go flat*:** Các phiên livestream leo rank kéo dài nhiều giờ liền cùng cộng đồng Miu.
+  * **Chuỗi [*VALORANT: MEGA LIVE RANK VANG*](https://www.youtube.com/watch?v=9wYQ4gQ4FT4) & *24h go flat*:** Các phiên livestream leo rank kéo dài nhiều giờ liền cùng cộng đồng Miu.
   * **Ra mắt Original Song *"Trái Tim Máy Móc"* (08/10/2025):** Dự án âm nhạc phối hợp nội bộ cùng **Aion Dualis** và **Silent Shade** trong hệ sinh thái CelestiVE.
 
 ---
@@ -128,7 +128,7 @@ Sở hữu phản xạ cực nhạy cùng phong thái khó lường, Lyra luôn 
 * [**【ORIGINAL SONG】"TRÁI TIM MÁY MÓC" \| LyraFuriosa**](https://www.youtube.com/watch?v=Z1oPBd5NmAU) *(phát hành 08/10/2025)* — Video + Mixing: `@aion.dualis` · Lyrics + BGM: `@silentshadevtuber`.
 
 ### Cover & Video âm nhạc
-* *【Vietsub + COVER】COME HOME / LYRA FURIOSA* *(~1,4K lượt xem)*
+* [*【Vietsub + COVER】COME HOME / LYRA FURIOSA*](https://www.youtube.com/watch?v=Hs2QTkjpTWM) *(~1,4K lượt xem)*
 * [落泪DJ 2026 Rơi Lệ Remix 【Vietsub】](https://www.youtube.com/watch?v=Ty5KCXHyr_c) *(16/06/2026 — ~6,3K lượt xem)*
 
 ### Livestream & Video tiêu biểu

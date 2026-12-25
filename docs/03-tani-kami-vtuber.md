@@ -121,7 +121,7 @@
 
 ### Năm 2025 – Ra mắt Summer Outfit & Mở rộng mạch Lore
 * **10/08/2025:** Tham gia hoạt động giao lưu offline tại Đà Nẵng cùng các đồng nghiệp VTuber.
-* **28/10/2025:** Công bố *【LIVE2D SHOWCASE】SUMMER OUTFIT*, ra mắt bộ trang phục mùa hè mới.
+* **28/10/2025:** Công bố [*【LIVE2D SHOWCASE】SUMMER OUTFIT*](https://www.youtube.com/watch?v=jiTJOjnLJHA), ra mắt bộ trang phục mùa hè mới.
 * **07/11/2025:** Phát hành video *【TANI LORE 2】Quá Khứ* (kịch bản: Tani Kami, minh họa: Vegasasu, dựng phim: @T).
 * **Cuối năm 2025:** Kết thúc hành trình đồng hành cùng dự án LuAmi Media.
 
@@ -158,7 +158,7 @@
 * [【TRAILER VTUBER】Tani Kami Vtuber](https://www.youtube.com/watch?v=DS5-qcov-20)
 * [【DEBUT STREAM】BALD HAMSTER | Tani Kami](https://www.youtube.com/watch?v=C83TTJ6Dr3A)
 * *【TANI LORE】Sự Khởi Đầu | Vietsub* & [【TANI LORE 2】Quá Khứ](https://www.youtube.com/watch?v=yHHQTzfxLck)
-* *【LIVE2D SHOWCASE】GOD HAMSTER* & [【LIVE2D SHOWCASE】SUMMER OUTFIT](https://www.youtube.com/watch?v=jiTJOjnLJHA)
+* [*【LIVE2D SHOWCASE】GOD HAMSTER*](https://www.youtube.com/watch?v=lHaZxWRAygo) & [【LIVE2D SHOWCASE】SUMMER OUTFIT](https://www.youtube.com/watch?v=jiTJOjnLJHA)
 * [Vtuber lồng tiếng động vật VÔ TRI (Part 1)](https://www.youtube.com/watch?v=JUrWWSE3abY) *(hơn 1,2 triệu lượt xem)* & *Vtuber lồng tiếng con cá VÔ TRI (Part 2)* *(hơn 2,8 triệu lượt xem)*
 * [Vtuber dùng nút bạc để làm dĩa mì](https://www.youtube.com/watch?v=HMlc3k1NwJc) & [UNBOX NÚT BẠC 100K SUBSCRIBE YOUTUBE](https://www.youtube.com/watch?v=MO0UjzI7Xvc)
 * [Tui ép bạn cùng phòng debut thành Vtuber](https://www.youtube.com/watch?v=mQ4wboKRMyw)

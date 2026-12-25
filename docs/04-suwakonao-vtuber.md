@@ -129,7 +129,7 @@ Do đặc tính loài sứa vốn không có não, mục tiêu tối thượng c
 ### Năm 2026 – Lột xác với Model 3.0 & Phủ sóng các Festival lớn 3 miền
 * **15/05/2026:** Ra mắt MV cover *JANE DOE (Kenshi Yonezu, Hikaru Utada)* với sự đồng hành đóng góp của cộng đồng donator.
 * **Tháng 06 – 07/2026:** Liên tiếp xuất hiện với vai trò khách mời VTuber tại 3 lễ hội lớn: **Akimitsu: My Adventure with Dra-kun** (Hà Nội), **TouchFes Mizubomb** (Suối Tiên, TP.HCM) và **Hobby Horizon: Singularity** (Sky Expo, TP.HCM) cùng Kiki.
-* **19/09/2026:** Chính thức ra mắt **Model 3.0** (`SUWAKO NAO TRONG DIỆN MẠO HOÀN TOÀN MỚI`), khép lại chặng đường 4 năm gắn bó của Model 2.0.
+* **19/09/2026:** Chính thức ra mắt **Model 3.0** ([`SUWAKO NAO TRONG DIỆN MẠO HOÀN TOÀN MỚI`](https://www.youtube.com/watch?v=9W8xPzXJFE4)), khép lại chặng đường 4 năm gắn bó của Model 2.0.
 * **03–04/10/2026:** Lần đầu tiên góp mặt với vai trò Guest VTuber tại lễ hội **Color Fiesta: Wonderland** ở TP.HCM.
 * **Tháng 12/2026:** Đảm nhận vai trò MC Khách Mời tại sự kiện off-fan screening **Yến Hội Ma Nữ – Cuộc Hẹn Trần Thế** (**12/12/2026**) và tái ngộ khán giả Hà Nội trong đại tiệc cuối năm **Akimitsu: Grand Fes – The F1rst Take** (**20/12/2026**).
 

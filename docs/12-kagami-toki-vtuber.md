@@ -104,7 +104,7 @@ Bị mất hết sức mạnh thần linh, để mưu sinh và từng bước kh
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Model 1.0 (Gốc)** | 05/05/2024 *(debut lại với Vietuber: 30/06/2024)* | — | Aofumi Ly Li | Batz | Phiên bản Mèo Thời Gian gốc; BGM debut: にょる |
 | **Model 2.0 (*Toki 2.0 / Devi Nyannnnn*)** | 28/06/2025 | — | Sammacherasu | Rich Tran | Thiết kế áo hoodie kèm phụ kiện mèo đặc trưng, tông màu chủ đạo hồng – đen |
-| **Trang phục bãi biển (*Mèo Biển*)** | 11/07/2026 | — | Sammacherasu | Rich Tran | Ra mắt qua stream *【NEW OUTFIT REVEAL】Chuẩn bị ra khơi cùng "Mèo Biển" Kagami Toki nha !!* |
+| **Trang phục bãi biển (*Mèo Biển*)** | 11/07/2026 | — | Sammacherasu | Rich Tran | Ra mắt qua stream [*【NEW OUTFIT REVEAL】Chuẩn bị ra khơi cùng "Mèo Biển" Kagami Toki nha !!*](https://www.youtube.com/watch?v=Vax9Qlk8xIY) |
 | **Model 3D** | 15/11/2026 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong buổi phát sóng [*IT'S TOKI 3D TIME! \| 3D DEBUT*](https://www.youtube.com/watch?v=6YHH_07H0jk) |
 
 ---
@@ -115,7 +115,7 @@ Bị mất hết sức mạnh thần linh, để mưu sinh và từng bước kh
 * **03/09/2022:** Thành lập kênh YouTube `@KagamiToki`.
 * **05/05/2024 (20:00 GMT+7):** Chính thức ra mắt trên YouTube với buổi phát sóng `🐱【DEBUT STREAM】Cùng chào đón Toki-sama nào ! | KAGAMI TOKI⚙️`.
 * **26/05/2024:** Đăng tải buổi chia sẻ `【KAGASHIN】Vì sao KAGAMI TOKI lại quyết định trở thành VTUBER`.
-* **30/06/2024:** Lên sóng buổi debut với tư cách **thành viên thứ 4 của Vietuber Production** (`HELLO, I AM KAGAMI TOKI, THE 4TH MEMBER OF VIETUBER PRODUCTION | DEBUT STREAM !`). *(Ngày rời Vietuber Production và thời điểm thành lập nhóm DEKOBU hiện đang cập nhật.)*
+* **30/06/2024:** Lên sóng buổi debut với tư cách **thành viên thứ 4 của Vietuber Production** ([`HELLO, I AM KAGAMI TOKI, THE 4TH MEMBER OF VIETUBER PRODUCTION | DEBUT STREAM !`](https://www.youtube.com/watch?v=F6e7EMf6OO8)). *(Ngày rời Vietuber Production và thời điểm thành lập nhóm DEKOBU hiện đang cập nhật.)*
 
 ### Năm 2025 – Model 2.0 & Lần đầu góp mặt tại Hobby Horizon
 * **28/06/2025:** Ra mắt **Model 2.0** (*Devi Nyannnnn*) phong cách hoodie mèo hồng – đen.
@@ -126,7 +126,7 @@ Bị mất hết sức mạnh thần linh, để mưu sinh và từng bước kh
 * **11/07/2026:** Ra mắt bộ trang phục bãi biển (*Mèo Biển*).
 * **17–19/07/2026:** Tham gia **Hobby Horizon Singularity 2026 (HH26)** tại Booth V6, Lobby A1, Trung tâm Triển lãm Hội nghị Sky Expo (TP.HCM) với các sản phẩm merch giới hạn và hoạt động Fan Call.
 * **31/07/2026:** Đăng tải vlog du lịch đầu tiên trên kênh (*Vlog Đà Lạt*).
-* **15/11/2026:** Chính thức ra mắt mô hình **3D Debut** trên YouTube (`IT'S TOKI 3D TIME!`).
+* **15/11/2026:** Chính thức ra mắt mô hình **3D Debut** trên YouTube ([`IT'S TOKI 3D TIME!`](https://www.youtube.com/watch?v=6YHH_07H0jk)).
 * **28/11/2026:** Tổ chức stream mừng cột mốc **70.000 người đăng ký** (*Kagami Toki "đã có" 70.000 Toka-chan dưới hầm!?*).
 * **12/2026:** Tiếp tục hoạt động sôi nổi cùng nhóm **DEKOBU** *(ra mắt MV cover chung **Người Đầu Tiên** với Tenan Haruhi)*; kênh đạt khoảng **70.400 người đăng ký** cùng hơn **1.400 video/livestream**.
 
@@ -143,8 +143,8 @@ Bị mất hết sức mạnh thần linh, để mưu sinh và từng bước kh
 ## 🎵 Âm nhạc & Sản phẩm tiêu biểu
 
 ### Các bản Cover & Nhạc nền nổi bật
-* *【COVER SONG】summertime* — Cover bởi Kagami Toki
-* *【COVER SONG】WAIT* — Kagami Tokii x Kagami Toki
+* [*【COVER SONG】summertime*](https://www.youtube.com/watch?v=ilkOUTYx0AU) — Cover bởi Kagami Toki
+* [*【COVER SONG】WAIT*](https://www.youtube.com/watch?v=DBxrifXJ1uw) — Kagami Tokii x Kagami Toki
 * *【Cover MV】Người Đầu Tiên (Juky San feat. buitruonglinh)* — Kagami Toki x Tenan Haruhi *(phát hành trên kênh DEKOBU)*
 * *【TOKI BGM】IT'S TOKI TIME* — Sáng tác bởi Hana Chirusato
 

@@ -105,30 +105,30 @@ Không còn muốn cô đơn giữa vũ trụ bao la, hai chị em chọn dừng
 * **26/05/2022:** Tạo kênh YouTube chính thức.
 * **12–13/08/2022:** Tiết lộ tên "Linh" & "Lan" và mở trang Facebook chính thức cho hai chị em.
 * **15/08/2022:** NIJIGEN giới thiệu chính thức cặp song sinh Gen 2.5 — Nika Lan Linh & Nika Linh Lan.
-* **18/08/2022:** Đăng video giới thiệu giọng nói (`Nika Linh Lan Voice Teaser`).
-* **20/08/2022:** Phát hành bản cover solo đầu tay **`神っぽいな | God-ish`** (Pinocchio-P) và chính thức debut ngay sau đó với buổi phát sóng [`Cùng Linh Lan đi t...tìm chiếc bánh thống trị thế giới | DEBUT STREAM | NIKA LINH LAN`](https://www.youtube.com/watch?v=Ijl5lmYaiVw).
+* **18/08/2022:** Đăng video giới thiệu giọng nói ([`Nika Linh Lan Voice Teaser`](https://www.youtube.com/watch?v=29wp0UJo04U)).
+* **20/08/2022:** Phát hành bản cover solo đầu tay **[`神っぽいな | God-ish`](https://www.youtube.com/watch?v=hu3qSlQ8Y2M)** (Pinocchio-P) và chính thức debut ngay sau đó với buổi phát sóng [`Cùng Linh Lan đi t...tìm chiếc bánh thống trị thế giới | DEBUT STREAM | NIKA LINH LAN`](https://www.youtube.com/watch?v=Ijl5lmYaiVw).
 * **25/08/2022:** Cán mốc **10.000 người đăng ký** trên YouTube chỉ **5 ngày sau khi debut**.
 * **23/10/2022 & 25/10/2022:** Debut trực tuyến trên Bilibili cùng hai tiểu nhóm **Sirens4U** (mảng âm nhạc) và **Talk-a-Tea** (mảng trò chuyện).
 * **19/11/2022:** Ra mắt bản cover nhóm *"See Tình" (Remix)* cùng Sirens4U.
 
 ### Năm 2023–2024 – Birthday Concert & Kỷ niệm 2 năm *Hand in Hand*
 * **25/01/2023:** Tham gia *Talkshow đầu năm cùng Tatsumi Rumia*, tạo nên giai thoại nổi tiếng về câu chuyện nộp thông số máy tính khi phỏng vấn NIJIGEN.
-* **Năm 2023:** Phát hành các MV cover nổi bật như **`【MV】アイドル - IDOL / YOASOBI`** (~34K lượt xem) và **`デーモンロード (Demon Lord) - Kanaria`** (~8.7K lượt xem).
-* **26/04/2024:** Tổ chức buổi hòa nhạc sinh nhật trực tuyến **`BIRTHDAY CONCERT PT.1`**.
+* **Năm 2023:** Phát hành các MV cover nổi bật như **[`【MV】アイドル - IDOL / YOASOBI`](https://www.youtube.com/watch?v=dbjNeJFMfH8)** (~34K lượt xem) và **[`デーモンロード (Demon Lord) - Kanaria`](https://www.youtube.com/watch?v=Rkpl_9ytBAg)** (~8.7K lượt xem).
+* **26/04/2024:** Tổ chức buổi hòa nhạc sinh nhật trực tuyến **[`BIRTHDAY CONCERT PT.1`](https://www.youtube.com/watch?v=xBRo9WEYfF0)**.
 * **25/08/2024:** Cùng chị gái Nika Lan Linh phát hành MV song ca **`HAND IN HAND`** nhân dịp **Kỷ niệm 2 năm hoạt động (2nd Anniversary)**.
 
 ### Năm 2025–2026 – Thời kỳ *&BLOOM Project*
-* **25/11/2025:** NIJIGEN đổi tên thương hiệu thành **&BLOOM Project**; kênh YouTube cập nhật tên `Linh Lan Ch. 仁香リンラン【&BLOOM】`.
-* **Năm 2026:** Phát hành loạt bản cover song ca cùng Mano (*YOU ARE ONLY*, *THÍCH QUÁ RÙI NÀ*), tổ chức stream *Tết 2026*, *Mid-Autumn Festival Chitchat* (25/09/2026), *Kỷ niệm 4 năm* cùng chị gái Lan Linh (08/2026) và tích cực góp mặt trong các buổi collab cùng toàn thể **&BLOOM** (*The Rat Squad's Heist &BLOOM*, *Mimic Party Halloween*, *Mage Arena*). Tính đến tháng 12/2026, kênh đạt **~32.100–32.200 người đăng ký**, **~2,2 triệu tổng lượt xem** và **639 video/livestream** *(theo YouTube và Portal Virtual Creator)*.
+* **25/11/2025:** NIJIGEN đổi tên thương hiệu thành **&BLOOM Project**; kênh YouTube cập nhật tên [`Linh Lan Ch. 仁香リンラン【&BLOOM】`](https://www.youtube.com/watch?v=17prfEHmgJ4).
+* **Năm 2026:** Phát hành loạt bản cover song ca cùng Mano (*YOU ARE ONLY*, *THÍCH QUÁ RÙI NÀ*), tổ chức stream *Tết 2026*, *Mid-Autumn Festival Chitchat* (25/09/2026), *Kỷ niệm 4 năm* cùng chị gái Lan Linh (08/2026) và tích cực góp mặt trong các buổi collab cùng toàn thể **&BLOOM** (*The Rat Squad's Heist &BLOOM*, [*Mimic Party Halloween*](https://www.youtube.com/watch?v=xDGieABR3tk), *Mage Arena*). Tính đến tháng 12/2026, kênh đạt **~32.100–32.200 người đăng ký**, **~2,2 triệu tổng lượt xem** và **639 video/livestream** *(theo YouTube và Portal Virtual Creator)*.
 
 ---
 
 ## 🎪 Sự kiện nổi bật
 
 * **Ra mắt tiểu nhóm trên Bilibili (10/2022):** Debut trực tuyến cùng **Sirens4U** (23/10/2022 — gồm [Hibiki Du Ca](./16-hibiki-du-ca-vtuber.md), [Misora Kanon](./17-kanon-vtuber.md), [Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md), Nika Linh Lan; mảng âm nhạc) và **Talk-a-Tea** (25/10/2022 — gồm Hibiki Du Ca, [Kisaki Thiên Trà](./37-kisaki-thien-tra-vtuber.md), Nika Linh Lan; mảng trò chuyện).
-* **Birthday Concert Pt.1 (26/04/2024 – Trực tuyến YouTube):** Buổi hòa nhạc sinh nhật trực tuyến `WILL YOU MARRY ME? | BIRTHDAY CONCERT PT.1`.
+* **Birthday Concert Pt.1 (26/04/2024 – Trực tuyến YouTube):** Buổi hòa nhạc sinh nhật trực tuyến [`WILL YOU MARRY ME? | BIRTHDAY CONCERT PT.1`](https://www.youtube.com/watch?v=xBRo9WEYfF0).
 * **Dự án cộng đồng & MV Kỷ niệm 2 năm *Hand in Hand* (25/08/2024):** Phối hợp cùng Nika Lan Linh, đội ngũ sản xuất và cộng đồng fan Kani & Nal.
-* **Chuỗi hoạt động Collab trực tuyến &BLOOM (2026):** *Kỷ niệm 4 năm* cùng Lan Linh (08/2026), *Halloween / Mimic Party ft. &BLOOM*, *The Rat Squad's Heist &BLOOM*, *Mage Arena ft. Nanamii, Lan Linh, Tri Tiên*.
+* **Chuỗi hoạt động Collab trực tuyến &BLOOM (2026):** *Kỷ niệm 4 năm* cùng Lan Linh (08/2026), [*Halloween / Mimic Party ft. &BLOOM*](https://www.youtube.com/watch?v=xDGieABR3tk), *The Rat Squad's Heist &BLOOM*, *Mage Arena ft. Nanamii, Lan Linh, Tri Tiên*.
 * **Sự kiện lễ hội offline:** *(Đang cập nhật — chưa ghi nhận nguồn công khai xác minh riêng sự góp mặt của Nika Linh Lan tại các festival offline như Hobby Horizon, Color Fiesta, Fuyu Festival,...)*
 
 ---

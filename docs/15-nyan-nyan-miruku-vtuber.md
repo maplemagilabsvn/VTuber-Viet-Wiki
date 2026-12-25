@@ -113,7 +113,7 @@ Thế nhưng, vì một sự cố bất ngờ khiến toàn bộ sức mạnh b�
 * **17/09/2022:** Chính thức ra mắt (debut) trên YouTube với buổi stream [`【DEBUT STREAM】KAKAKA MA CÀ MÈO ANIME ĐÃ ĐẾN RỒI ĐÂY`](https://www.youtube.com/watch?v=l-b-O0XVLDw) và đạt **1.000 người đăng ký ngay trong ngày debut**.
 
 ### Năm 2023 – Bùng nổ với loạt Cover lời Việt
-* **2023:** Loạt video cover hài hước lời Việt như *KAWAIKUTE GOMEN TIẾNG VIỆT* *(~793K lượt xem)* và *[COVER TIẾNG VIỆT] Kyoufuu All Back Quạc Quạc* *(~55K lượt xem)* giúp tên tuổi Miruku lan tỏa rộng rãi trong cộng đồng VTuber Việt Nam.
+* **2023:** Loạt video cover hài hước lời Việt như *KAWAIKUTE GOMEN TIẾNG VIỆT* *(~793K lượt xem)* và [*[COVER TIẾNG VIỆT] Kyoufuu All Back Quạc Quạc*](https://www.youtube.com/watch?v=874qCZbzNOw) *(~55K lượt xem)* giúp tên tuổi Miruku lan tỏa rộng rãi trong cộng đồng VTuber Việt Nam.
 
 ### Năm 2024 – Gia nhập LuAmi Media & Vươn ra sân khấu quốc tế
 * **02/05/2024:** Chính thức được công bố gia nhập dự án truyền thông **LuAmi Media** (thế hệ **ZERO**) cùng Káo Pinku, Suwaa Hakirin, [Tani Kami](./03-tani-kami-vtuber.md) và Gumi Gumi.
@@ -122,7 +122,7 @@ Thế nhưng, vì một sự cố bất ngờ khiến toàn bộ sức mạnh b�
 
 ### Năm 2025 – Tốt nghiệp LuAmi Media
 * **04/2025:** Chia sẻ góc nhìn về chi phí đầu tư làm VTuber trong *Báo cáo Phân tích Thị trường VTuber tại Việt Nam* của CelestiVE.
-* **2025:** Phát hành bản cover *Pháo | SỰ NGHIỆP CHƯỚNG | cover siêu bậy* *(~92K lượt xem)*.
+* **2025:** Phát hành bản cover [*Pháo | SỰ NGHIỆP CHƯỚNG | cover siêu bậy*](https://www.youtube.com/watch?v=OhXvAI3P5VU) *(~92K lượt xem)*.
 * **03/11/2025:** **LuAmi Media** thông báo chính thức các thành viên trong dự án kết thúc hành trình đồng hành cùng LuAmi để chuẩn bị cho khởi đầu mới.
 
 ### Năm 2026 – Đồng hành cùng A4IA+, Hobby Horizon & Color Fiesta 17
@@ -154,9 +154,9 @@ Thế nhưng, vì một sự cố bất ngờ khiến toàn bộ sức mạnh b�
 * *Pháo | SỰ NGHIỆP CHƯỚNG | cover siêu bậy* *(~92K lượt xem)*
 * *Nanmonee (Got Nothing) Vietnamese Lyrics* *(~77K lượt xem)*
 * *MENTE MÁ VIẾNG VIỆT (HPNY 2026)* *(~61K lượt xem)*
-* *[COVER TIẾNG VIỆT] Kyoufuu All Back Quạc Quạc ヘ(´Θ｀)ヘ* *(~55K lượt xem)*
+* [*[COVER TIẾNG VIỆT] Kyoufuu All Back Quạc Quạc ヘ(´Θ｀)ヘ*](https://www.youtube.com/watch?v=874qCZbzNOw) *(~55K lượt xem)*
 * *【Cover】Xin Lỗi Vì Tui Quá Dễ Thương (可愛くてごめん / Kawaikute Gomen)* *(~40K lượt xem)*
-* *Bá Hổ Thuyết Hachimi - Nyan Nyan Miruku Cover* *(~28K lượt xem)*
+* [*Bá Hổ Thuyết Hachimi - Nyan Nyan Miruku Cover*](https://www.youtube.com/watch?v=Yo1C1zki1vA) *(~28K lượt xem)*
 
 ### Video Debut, Lồng tiếng & Livestream tiêu biểu
 * [【DEBUT STREAM】KAKAKA MA CÀ MÈO ANIME ĐÃ ĐẾN RỒI ĐÂY ψ (`∇ ´) ψ](https://www.youtube.com/watch?v=l-b-O0XVLDw)

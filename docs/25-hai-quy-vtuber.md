@@ -96,7 +96,7 @@ Một ngày đẹp trời, cô con gái cưng của thần biển **Poseidon** v
 | **PNGTuber gốc (và hầu hết biến thể)** | 20/09/2021 | Hải Quỳ | Hải Quỳ *(tự vẽ)* | — | Giai đoạn tiền debut PNGTuber |
 | **PNG Năm mới 2022** | 02/02/2022 | Drosalya | Drosalya | — | Trang phục mừng năm mới |
 | **PNG Hải Quỳ Bully** | 14/02/2022 | 2c0ncua | 2c0ncua | — | Ra mắt nhân mốc 500 lượt đăng ký |
-| **Model Live2D 2D chính thức** | 04/10/2022 | Hải Quỳ & Kioku Gihi | Kioku Gihi | Kioku Gihi | Ra mắt trong `【DEBUT STREAM】Ma Pháp Thiếu Nữ Rì Tạc Xin Được Phép Xuất Kích!` |
+| **Model Live2D 2D chính thức** | 04/10/2022 | Hải Quỳ & Kioku Gihi | Kioku Gihi | Kioku Gihi | Ra mắt trong [`【DEBUT STREAM】Ma Pháp Thiếu Nữ Rì Tạc Xin Được Phép Xuất Kích!`](https://www.youtube.com/watch?v=SUzmuDJLeP8) |
 | **Trang phục Trung úy Lực lượng cánh bạc** | 01/06/2023 | Kioku Gihi | Kioku Gihi | Kioku Gihi | Model/trang phục Live2D mới |
 
 ---

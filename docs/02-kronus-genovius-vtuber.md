@@ -125,7 +125,7 @@ Sau khi nữ thần Ironus qua đời, một mảnh vỡ của chiếc khiên đ
 * **25/05/2024:** Đạt **20.000 người đăng ký**.
 * **30/05/2024:** Fanpage **Vietuber Studio (Vietuber Production)** công bố Kronus trở thành VTuber thuộc thế hệ đầu tiên của dự án cùng với [Suwako Nao](./04-suwakonao-vtuber.md).
 * **14/07/2024:** Công bố lịch ra mắt Model 3.0.
-* **28/07/2024:** Chính thức Debut **Model 3.0** (`【DEBUT MODEL 3.0】KRO ĐÃ CHÍNH THỨC NHẬP GIA TÙY TỤC`).
+* **28/07/2024:** Chính thức Debut **Model 3.0** ([`【DEBUT MODEL 3.0】KRO ĐÃ CHÍNH THỨC NHẬP GIA TÙY TỤC`](https://www.youtube.com/watch?v=YPDxkDqLG1k)).
 * **14/08/2024:** Chạm mốc **100.000 người đăng ký** trên YouTube (Nút Bạc).
 
 ### Năm 2025 – Quay lại hoạt động tự do & Vươn tầm quốc tế
@@ -161,7 +161,7 @@ Sau khi nữ thần Ironus qua đời, một mảnh vỡ của chiếc khiên đ
 ### Video Debut & Shorts tiêu biểu
 * *NEW VTUBER: Kronus Genovius VOICE TEASER (ft. Krokonut Song)*
 * [*-DEBUT STREAM- Something Is Rising & It Is a SHIELD VTUBER!!*](https://www.youtube.com/watch?v=OXCzRwDwlz8)
-* *【DEBUT】MODEL 2.0 REVEALS!!*
+* [*【DEBUT】MODEL 2.0 REVEALS!!*](https://www.youtube.com/watch?v=QGKLMTXSwp0)
 * *【DEBUT MODEL 3.0】KRO ĐÃ CHÍNH THỨC NHẬP GIA TÙY TỤC*
 * Các Shorts triệu view nổi bật: *Kro Quên Tắt Mic & Cái Kết*, *Show Facebook Cho Viewer & Cái Kết*, *Kro Show Full Tay & Cái Kết*.
 

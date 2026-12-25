@@ -96,19 +96,19 @@ Từ một cuộc gặp gỡ định mệnh tại đây, Iris quyết định th
 ## 🗓️ Lịch sử hoạt động & Cột mốc
 
 ### Tháng 09/2026 – Hé lộ sự xuất hiện
-* **22/09/2026:** Phát hành video đầu tay `【VOICE TEASER】A NEW VTUBER - IRIS` trên kênh **Iris Emperus** (`@IrisEmperus`), giới thiệu cốt truyện ma cà rồng và thông báo lịch Pre-debut dự kiến vào ngày **28/09/2026** *(đúng ngày sinh nhật nhân vật)*.
+* **22/09/2026:** Phát hành video đầu tay [`【VOICE TEASER】A NEW VTUBER - IRIS`](https://www.youtube.com/watch?v=3rF9VGnd75Y) trên kênh **Iris Emperus** (`@IrisEmperus`), giới thiệu cốt truyện ma cà rồng và thông báo lịch Pre-debut dự kiến vào ngày **28/09/2026** *(đúng ngày sinh nhật nhân vật)*.
 * **28/09/2026:** Buổi Pre-debut buộc phải tạm hoãn 1 tuần do gặp sự cố kỹ thuật ngoài ý muốn.
 
 ### Tháng 10/2026 – Chính thức Pre-debut & Mở rộng nội dung
 * **05/10/2026:** Chính thức lên sóng buổi [`【PRE DEBUT STREAM】THỜI KHẮC THỨC TỈNH CỦA MA CÀ RỒNG ĐÃ ĐẾN!!!`](https://www.youtube.com/watch?v=ue4lrMvwoe4) kéo dài hơn 3 tiếng rưỡi với sự đồng hành của quản lý **Catty**.
 * **10/10/2026:** Tổ chức buổi `【FREETALK】TÂM SỰ HẬU PRE DEBUT` cùng quản lý **Catty** và người bạn **Vĩnh** *(lần đầu thử nghiệm kết nối đồng thời 3 model Live2D trên sóng qua VNet)*.
 * **Giữa & Cuối tháng 10/2026:** Liên tục lên sóng các nội dung đa dạng như *Brother Hai's Pho Restaurant*, *Delta Force*, *Poppy Playtime*, mở đầu chuỗi *Karaoke* (`BẢN GIAO HƯỞNG CỦA MA CÀ RỒNG` – **21/10/2026**) và từng có buổi livestream *Plants vs. Zombies* kéo dài tận 6 tiếng.
-* **31/10/2026:** Tổ chức buổi `【FREETALK】BỮA TIỆC ĐÊM HALLOWEEN` đúng đêm Halloween; ngay trên sóng, quản lý **Catty** bất ngờ debut trước một **model mới độc quyền** khiến cả phòng chat thích thú.
+* **31/10/2026:** Tổ chức buổi [`【FREETALK】BỮA TIỆC ĐÊM HALLOWEEN`](https://www.youtube.com/watch?v=N7X9K_weU9Y) đúng đêm Halloween; ngay trên sóng, quản lý **Catty** bất ngờ debut trước một **model mới độc quyền** khiến cả phòng chat thích thú.
 
 ### Tháng 11 – 12/2026 – Tăng trưởng ổn định & Đổi tên kênh thành Iris Ch.
-* **Tháng 11/2026:** Duy trì lịch phát sóng đều đặn *(12 buổi livestream trong tháng)* với các series *Otaku's Adventure*, *Reaction Chiến Thần Lạc Hồng* và *Plants vs. Zombies R.I.P Mode #1*; đạt mức tăng trưởng hơn **35%** người đăng ký trên bảng theo dõi **VNVTUBER** và vượt mốc **100 người đăng ký**.
-* **04/12/2026:** Tổ chức buổi `【FREETALK】BƯỚC NGOẶT ĐỊNH MỆNH` bàn luận về tương lai cộng đồng VTuber Việt Nam và đón nhận **khoản donate đầu tiên** trên sóng từ khán giả.
-* **Tháng 12/2026:** Cập nhật tên hiển thị kênh từ **Iris Emperus** sang **Iris Ch.** (`@IrisCh.VTuber`), tổ chức buổi `【KARAOKE】A VSINGER - IRIS` (**08/12/2026**) và tiếp tục chinh phục *Plants vs. Zombies R.I.P Mode #2* (**19/12/2026**).
+* **Tháng 11/2026:** Duy trì lịch phát sóng đều đặn *(12 buổi livestream trong tháng)* với các series *Otaku's Adventure*, [*Reaction Chiến Thần Lạc Hồng*](https://www.youtube.com/watch?v=dqS-oC3qShE) và *Plants vs. Zombies R.I.P Mode #1*; đạt mức tăng trưởng hơn **35%** người đăng ký trên bảng theo dõi **VNVTUBER** và vượt mốc **100 người đăng ký**.
+* **04/12/2026:** Tổ chức buổi [`【FREETALK】BƯỚC NGOẶT ĐỊNH MỆNH`](https://www.youtube.com/watch?v=uiTMcPzpQBQ) bàn luận về tương lai cộng đồng VTuber Việt Nam và đón nhận **khoản donate đầu tiên** trên sóng từ khán giả.
+* **Tháng 12/2026:** Cập nhật tên hiển thị kênh từ **Iris Emperus** sang **Iris Ch.** (`@IrisCh.VTuber`), tổ chức buổi [`【KARAOKE】A VSINGER - IRIS`](https://www.youtube.com/watch?v=hqX6jeAEbU8) (**08/12/2026**) và tiếp tục chinh phục *Plants vs. Zombies R.I.P Mode #2* (**19/12/2026**).
 
 ---
 

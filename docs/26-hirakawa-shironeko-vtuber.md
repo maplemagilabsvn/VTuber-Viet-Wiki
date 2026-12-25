@@ -86,7 +86,7 @@ Trong thiết lập nhân vật (Model 3.0), **Hirakawa Shironeko** là một **
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Model 1.0 (Khởi đầu)** | 27/12/2022 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Xuất hiện trong giai đoạn đầu livestream |
 | **Model 2.0** | 31/08/2023 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Chính thức debut model 2D |
-| **Model 3.0 (Đại pháp sư Tiên tộc)** | 27/12/2025 *(hé lộ concept art 01/09/2024)* | Lenka | Lenka | Lenka | Ra mắt trong buổi `【DEBUT MODEL】PHÁP SƯ TIÊN TỘC GIỜ ĐÃ CÓ MODEL VTUBER` |
+| **Model 3.0 (Đại pháp sư Tiên tộc)** | 27/12/2025 *(hé lộ concept art 01/09/2024)* | Lenka | Lenka | Lenka | Ra mắt trong buổi [`【DEBUT MODEL】PHÁP SƯ TIÊN TỘC GIỜ ĐÃ CÓ MODEL VTUBER`](https://www.youtube.com/watch?v=RBEnQ393Azk) |
 
 ---
 
@@ -106,7 +106,7 @@ Trong thiết lập nhân vật (Model 3.0), **Hirakawa Shironeko** là một **
 * **27/12/2025:** Chính thức ra mắt **Model 3.0 – Đại pháp sư Tiên tộc** đúng dịp kỷ niệm 3 năm kể từ buổi stream đầu tiên.
 
 ### Năm 2026 – Tăng trưởng mạnh lên gần 90K người đăng ký
-* **16/02/2026:** Tổ chức buổi *STREAM ĐÓN NĂM MỚI CÙNG MÈO TRẮNG*.
+* **16/02/2026:** Tổ chức buổi [*STREAM ĐÓN NĂM MỚI CÙNG MÈO TRẮNG*](https://www.youtube.com/watch?v=1fLIJ9woxi8).
 * **17/04/2026:** Ra mắt video tổng hợp quy mô lớn *175 Interesting Facts About Poppy Playtime | Full Movie* (~603K lượt xem).
 * **08/2026:** Tham gia collab co-op hài hước *"BA VTUBER NÀY LÊN ĐỈNH KHI BỊ XÍCH CÙNG NHAU"*.
 * **28/10/2026:** Tổ chức livestream họp bàn chốt **mascot** cùng cộng đồng.

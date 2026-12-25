@@ -136,7 +136,7 @@ Tuy nhiên, trong một trận chiến quyết liệt, sự nhiễu loạn khôn
 * **[Ai Kotoba [DECO*27 ft. Miku] (Vietnamese ver) | Cover by Suki Yukoshi](https://m.youtube.com/watch?v=RIXjRsE-QgU)** *(31/08/2026 – ~3,8 nghìn lượt xem)*
 * *Tori no Uta / Bird's Poem (Vietnamese cover)* *(~2,6 nghìn lượt xem)*
 * *TAK - PPPP | Seikai Mori and Suki Yukoshi (Cover)* *(~2,5 nghìn lượt xem)*
-* *[HAPPY BIRTHDAY] Nghe kể là năm 90s | Suki Yukoshi ft. Mano cover* *(~2,1 nghìn lượt xem)*
+* [*[HAPPY BIRTHDAY] Nghe kể là năm 90s | Suki Yukoshi ft. Mano cover*](https://www.youtube.com/watch?v=ujoOqiNSK00) *(~2,1 nghìn lượt xem)*
 * *Connecting ♪ Dreams of Youth* *(collab cùng Kotorin Shirayuki Official và 4 nghệ sĩ khác – ~1,1 nghìn lượt xem)*
 
 ### Livestream & Video tiêu biểu

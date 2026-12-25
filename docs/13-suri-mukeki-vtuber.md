@@ -95,9 +95,9 @@ Khi chuyển sinh sang dị giới, **Suri** bị tách thành hai bản thể m
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Model 1.0 (Gốc)** | 17/04/2021 | — | kcomorebi | Truong Thanh Tan | Phiên bản ra mắt lần đầu (*Reincarnation of a slime named Suri*) |
 | **Model bản thể Irus** | 12/10/2021 | — | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong buổi `【DEBUT NEW MODEL】Irus on the mic` |
-| **Model 2.0** | 25/05/2022 | — | Turbulence | *(Đang cập nhật)* | Ra mắt trong buổi `【DEBUT NEW MODEL】Một diện mạo mới của vị vua năm xưa` |
-| **Model 3.0 (*Suri Hàng Hiệu*)** | 21/01/2023 | — | T_blence | Sophiel | Ra mắt trong buổi `【NEW MODEL 3.0 REVEAL】Suri Hàng Hiệu đã cập bến!)` |
-| **Model 3D** | 06/09/2026 | — | Hasukatsu *(3D Model)* | Hasukatsu *(3D Model)* | Ra mắt trong buổi `【3D MODEL DEBUT】Hãy đến quán cafe của tớ!!` |
+| **Model 2.0** | 25/05/2022 | — | Turbulence | *(Đang cập nhật)* | Ra mắt trong buổi [`【DEBUT NEW MODEL】Một diện mạo mới của vị vua năm xưa`](https://www.youtube.com/watch?v=BGNzRlVD_A0) |
+| **Model 3.0 (*Suri Hàng Hiệu*)** | 21/01/2023 | — | T_blence | Sophiel | Ra mắt trong buổi [`【NEW MODEL 3.0 REVEAL】Suri Hàng Hiệu đã cập bến!)`](https://www.youtube.com/watch?v=BmvlOAWcq5Q) |
+| **Model 3D** | 06/09/2026 | — | Hasukatsu *(3D Model)* | Hasukatsu *(3D Model)* | Ra mắt trong buổi [`【3D MODEL DEBUT】Hãy đến quán cafe của tớ!!`](https://www.youtube.com/watch?v=NFTrWHiWYHs) |
 
 ---
 
@@ -111,7 +111,7 @@ Khi chuyển sinh sang dị giới, **Suri** bị tách thành hai bản thể m
 * **30/10/2021:** Tổ chức buổi stream mừng sinh nhật đầu tiên sau khi debut.
 
 ### Năm 2022 – Hội viên YouTube, Cán mốc 10K & Lần đầu cosplay trên sóng
-* **25/05/2022:** Ra mắt Model 2.0 (*Một diện mạo mới của vị vua năm xưa*).
+* **25/05/2022:** Ra mắt Model 2.0 ([*Một diện mạo mới của vị vua năm xưa*](https://www.youtube.com/watch?v=BGNzRlVD_A0)).
 * **07/07/2022:** Kích hoạt tính năng **Hội viên (Membership)** trên YouTube với 3 cấp bậc theo chủ đề slime.
 * **02/08/2022:** Cán mốc **10.000 người đăng ký** trên YouTube *(chia sẻ xác nhận trên X/Twitter ngày 03/08/2022)*.
 * **11/08/2022:** Thực hiện buổi stream cosplay đầu tiên trên kênh (`SURI COSPLAY WAIFU CỦA BẠN CHỈ MỘT LẦN DUY NHẤT`).
@@ -144,14 +144,14 @@ Khi chuyển sinh sang dị giới, **Suri** bị tách thành hai bản thể m
 * [アイドル (YOASOBI) ／ Suri Mukeki ー English COVER](https://www.youtube.com/watch?v=9HQlOiPRGW0) *(~24K lượt xem)*
 * *♪ Thời Không Sai Lệch ♪ 《错位时空》 (Japanese Ver) Cover by Suri Mukeki* *(~22K lượt xem)*
 * *【夜に駆ける / Yoru ni Kakeru】- YOASOBI Covered by Suri Mukeki* *(~20K lượt xem)*
-* *【Daisy Crown】- Suri Mukeki (cover) / Wuthering Waves* *(~11K lượt xem)*
+* [*【Daisy Crown】- Suri Mukeki (cover) / Wuthering Waves*](https://www.youtube.com/watch?v=DBqyHiP25gM) *(~11K lượt xem)*
 * *【Dancing through fantasies】- Suri Mukeki (cover)*
 * *Hope is the thing with feathers* & *Sway to My Beat in Cosmos* *(Honkai: Star Rail)*
 * *『I really want to stay at your house』 / Cyberpunk Edgerunners*
 * *Pretender - Official髭男dism / Suri Mukeki cover (Acoustic Ver)*
 * [【Wilt - VOEZ】- Suri Mukeki (cover)](https://www.youtube.com/watch?v=vE8eMF8lmHQ)
 * *【Dạo bước Hong Kong 1999】- Suri Mukeki (cover)*
-* *【Uchiage Hanabi】- cover by Suri Mukeki & Sofieru*
+* [*【Uchiage Hanabi】- cover by Suri Mukeki & Sofieru*](https://www.youtube.com/watch?v=BHE5cKNqDNk)
 * *【FREE / Kpop Demon Hunters】- Suri Mukeki & Yama Aki (cover)*
 
 ### Video ASMR, Vlog & Livestream tiêu biểu

@@ -78,7 +78,7 @@ Thực ra, cô thần tượng bí ẩn ấy chính là **Natsumi Hạ Chi** —
 
 * **Phong cách cá nhân:** Tinh nghịch, hay lơ đễnh, thần bí nhưng rất đỗi ngọt ngào và giàu năng lượng khi giao lưu hay hát trên sóng.
 * **Nội dung chủ đạo:**
-  * **Ca hát & Karaoke:** Tham gia biểu diễn sân khấu offline, các buổi karaoke sôi động (*`BÙNG CHÁY KARAOKE CÙNG NATSUMI HẠ CHI`*) và đặc biệt gây ấn tượng khi thể hiện các dòng nhạc đa dạng từ V-pop/Remix đến dân ca trữ tình (*"Chim Trắng Mồ Côi"*).
+  * **Ca hát & Karaoke:** Tham gia biểu diễn sân khấu offline, các buổi karaoke sôi động (*[`BÙNG CHÁY KARAOKE CÙNG NATSUMI HẠ CHI`](https://www.youtube.com/watch?v=kk9iNsriUYI)*) và đặc biệt gây ấn tượng khi thể hiện các dòng nhạc đa dạng từ V-pop/Remix đến dân ca trữ tình (*"Chim Trắng Mồ Côi"*).
   * **Gaming & Freetalk:** Trải nghiệm nhiều thể loại từ *Honkai: Star Rail*, *No Man's Sky*, otome game (*Otome Legends*), đến vẽ tranh thử tài họa sĩ và trò chuyện tâm sự cùng hội **Mỡ hành**.
 
 ---
@@ -113,7 +113,7 @@ Thực ra, cô thần tượng bí ẩn ấy chính là **Natsumi Hạ Chi** —
 * **26/03/2023:** Trực tiếp góp mặt biểu diễn và giao lưu trên sân khấu **AniAni Festival 3** *(Công viên Phần mềm Quang Trung, Q.12, TP.HCM)* cùng Hibiki Du Ca và Misora Kanon.
 * **21/05/2023:** Góp giọng cùng **Misora Kanon** trong dự án Genshin Impact fansong **"Chasing the Silhouette of Dawn"** *(KaeLuc fandom VN x NIJIGEN)*.
 * **30/09/2023:** NIJIGEN thông báo **Natsumi Hạ Chi** sẽ chính thức tốt nghiệp vì có những định hướng cá nhân mới trong tương lai — trở thành **thành viên đầu tiên** tốt nghiệp khỏi dự án.
-* **31/10/2023:** Tổ chức buổi stream chia tay `Ngày tốt nghiệp của Natsumi Hạ Chi ~ Hãy để Chi cảm ơn mọi người một lẫn nữa nhé ~`, trò chuyện cùng các thành viên NIJIGEN và đọc thư của hội **Mỡ hành**.
+* **31/10/2023:** Tổ chức buổi stream chia tay [`Ngày tốt nghiệp của Natsumi Hạ Chi ~ Hãy để Chi cảm ơn mọi người một lẫn nữa nhé ~`](https://www.youtube.com/watch?v=zkKFmRbxc-A), trò chuyện cùng các thành viên NIJIGEN và đọc thư của hội **Mỡ hành**.
 * **Lưu trữ kênh *(12/2026)*:** Kênh YouTube lưu trữ ghi nhận **23.200 người đăng ký**, **135 video** và **692.349 lượt xem**.
 
 ---

@@ -93,7 +93,7 @@ Cô luôn mang bên mình một **chiếc vali đặc biệt chứa đầy nhữ
 | Phiên bản | Ngày ra mắt | Thiết kế (Design) | Minh họa (Mama / Illustrator) | Chuyển động (Papa / Rigger) | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Model 1.0 (Misora Kanon – Gốc)** | 30/04/2022 | *(Đang cập nhật)* | Gendo | Susu Awoo | Tóc dài xanh nhạt phối hồng dưới đuôi và lọn mái, mắt tím, buộc tóc hai bên kèm phụ kiện hồng – vàng |
-| **Model 2.0 (2025 Model)** | 31/05/2025 | *(Đang cập nhật)* | Toko | Vịt | Ra mắt trong buổi `[2ND MODEL DEBUT]` (`#kanonreturn`) đánh dấu giai đoạn hoạt động mới |
+| **Model 2.0 (2025 Model)** | 31/05/2025 | *(Đang cập nhật)* | Toko | Vịt | Ra mắt trong buổi [`[2ND MODEL DEBUT]`](https://www.youtube.com/watch?v=avtvGW98kck) (`#kanonreturn`) đánh dấu giai đoạn hoạt động mới |
 
 ---
 
@@ -113,7 +113,7 @@ Cô luôn mang bên mình một **chiếc vali đặc biệt chứa đầy nhữ
 
 ### Năm 2025 – Model mới, Đổi nghệ danh *KaNon* & Ca khúc gốc đầu tay
 * **01/01/2025:** Góp giọng **tiếng Việt** trong dự án cover đa ngôn ngữ *"Made to Order"* (Kasamura Tota) do Yomeguri Hana thực hiện cùng 10 VTuber quốc tế.
-* **31/05/2025:** Ra mắt **Model Live2D thứ hai** trong buổi stream `[2ND MODEL DEBUT] Gần mực thì đen, gần thiên nhiên thì thư giãn~` (`#kanonreturn`).
+* **31/05/2025:** Ra mắt **Model Live2D thứ hai** trong buổi stream [`[2ND MODEL DEBUT] Gần mực thì đen, gần thiên nhiên thì thư giãn~`](https://www.youtube.com/watch?v=avtvGW98kck) (`#kanonreturn`).
 * **05/08/2025:** Chính thức thông báo đổi nghệ danh từ **Misora Kanon** thành **KaNon** nhằm tinh gọn tên gọi và nhấn mạnh hình ảnh một VSinger đến từ Việt Nam; cùng ngày phát hành bản digital ca khúc gốc đầu tay **"Nhảy dưới bầu trời xanh"**.
 * **06/08/2025:** Công chiếu **Official MV "Nhảy dưới bầu trời xanh"** trên YouTube.
 * **25/11/2025:** NIJIGEN thông báo đổi tên dự án thành **&BLOOM Project**; kênh YouTube cập nhật tên `KaNon Ch. カノン【&BLOOM】`.
@@ -125,7 +125,7 @@ Cô luôn mang bên mình một **chiếc vali đặc biệt chứa đầy nhữ
 
 ## 🎪 Sự kiện nổi bật
 
-* **Vietnam - Japan Comic Fes 2022 (27–28/08/2022 – Nhà thi đấu Nguyễn Du, TP.HCM):** Sau dịp lễ hội truyện tranh Việt – Nhật lớn năm 2022, KaNon đã tổ chức buổi phát sóng *`【FREETALK】Cảm nhận về fes Vietnam - Japan Comic 2022`* (30/08/2022) — cũng là thời điểm kênh đạt mốc 20K sub *(chi tiết vai trò cụ thể trên sân khấu/gian hàng tại fes: Đang cập nhật)*.
+* **Vietnam - Japan Comic Fes 2022 (27–28/08/2022 – Nhà thi đấu Nguyễn Du, TP.HCM):** Sau dịp lễ hội truyện tranh Việt – Nhật lớn năm 2022, KaNon đã tổ chức buổi phát sóng *[`【FREETALK】Cảm nhận về fes Vietnam - Japan Comic 2022`](https://www.youtube.com/watch?v=bKlIfHq9EWw)* (30/08/2022) — cũng là thời điểm kênh đạt mốc 20K sub *(chi tiết vai trò cụ thể trên sân khấu/gian hàng tại fes: Đang cập nhật)*.
 * **Ra mắt tiểu nhóm âm nhạc Sirens4U (23/10/2022 – Bilibili):** Đêm diễn ra mắt trực tuyến của unit chuyên mảng âm nhạc thuộc NIJIGEN gồm 4 thành viên: Hibiki Du Ca, Misora Kanon, Natsumi Hạ Chi và Nika Linh Lan.
 * **Dự án Cover đa quốc gia *"Made to Order"* (01/01/2025):** Đại diện giọng hát tiếng Việt cùng 9 VTuber đến từ Nhật Bản, Hàn Quốc, Anh, Pháp, Tây Ban Nha, Thái Lan, Malaysia, Đức và Bồ Đào Nha.
 * **Hoạt động Offline / Rebranding 2025:** Trong thông báo đổi nghệ danh ngày 05/08/2025, KaNon xác nhận có chia sẻ sớm kế hoạch này với khán giả đã tham gia sự kiện offline trước đó *(tên sự kiện offline và địa điểm cụ thể: Đang cập nhật)*.

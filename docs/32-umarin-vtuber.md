@@ -87,7 +87,7 @@ Những câu chuyện vụn vặt và trải nghiệm thú vị từ quán bún 
 * **Phong cách cá nhân:** Mang nét đối lập thú vị **"sáng Emo, đêm idol live stream"** — ban ngày ít nói, vẻ mặt "vô cảm" khi múc bún bò nhưng đôi tai luôn dựng lên để hóng chuyện; đến đêm lại bùng nổ năng lượng, lầy lội, hài hước và gần gũi cùng khán giả. Kênh hướng đến tinh thần giải trí, chữa lành (*healing*) thay vì thuần trình diễn kỹ năng game.
 * **Nội dung chủ đạo:**
   * **Trò chuyện (Free Talk) & Confession:** Kể chuyện đời thường tại quán bún, đếm ngược cuối tháng, đọc và bình luận các mẩu chuyện "thú tội"/tâm sự hài hước của người xem (thường cắt thành loạt YouTube Shorts sôi nổi).
-  * **Livestream Gaming & Collab:** Trải nghiệm đa dạng tựa game từ *Valorant*, *Liên Quân Mobile*, *Needy Streamer Overload*, *Don't Starve Together*, *The Survivalists*, *Blood Strike*, *Uma Musume*, *Petit Planet*, *NTE*, *Forgetax* đến các tựa game suy luận nhóm (*Among Us*, *Blood on the Clocktower*).
+  * **Livestream Gaming & Collab:** Trải nghiệm đa dạng tựa game từ *Valorant*, *Liên Quân Mobile*, [*Needy Streamer Overload*](https://www.youtube.com/watch?v=-mEDfceP_b4), *Don't Starve Together*, *The Survivalists*, *Blood Strike*, *Uma Musume*, *Petit Planet*, *NTE*, *Forgetax* đến các tựa game suy luận nhóm (*Among Us*, *Blood on the Clocktower*).
   * **Karaoke & Âm nhạc:** Các buổi hát chill thư giãn trước giờ ngủ và sản xuất MV cover trau chuốt dành tặng cộng đồng Tô Bún.
   * **Hoạt động sáng tạo & Handcam:** Vẽ tranh cho fan, làm tier list game đã chơi và livestream handcam mở quà từ người hâm mộ.
 
@@ -112,7 +112,7 @@ Những câu chuyện vụn vặt và trải nghiệm thú vị từ quán bún 
 * **08/03/2026:** Tham gia buổi **Mega Collab Among Us** đông đảo cùng nhiều VTuber Việt Nam (Malfine, Datas102, Moe Kimora, Siini, Sứa Pollo, Fuyuki Inari, Tiểu thư Miho, SylvirNoctra, Itachizame).
 * **20/04/2026:** Chính thức **Debut 2.0** trên YouTube với tên gọi **Umarin**, mở buổi phát sóng [*【DEBUT STREAM】IDOL BÁN BÚN BOÀ TỚI ĐÂY !!!*](https://www.youtube.com/watch?v=uovBdaqVYEg).
 * **19/05/2026:** Tổ chức buổi collab đấu trí *Blood on the Clocktower*.
-* **30–31/10/2026:** Thực hiện chuỗi livestream mừng sinh nhật gồm *IT'S MY BIRTHDAY TOMORROW!* (30/10/2026) và *【BIRTHDAY STREAM】ĂN BÁNH MỞ QUÀ CÁC BÚN TẶNG* (31/10/2026).
+* **30–31/10/2026:** Thực hiện chuỗi livestream mừng sinh nhật gồm [*IT'S MY BIRTHDAY TOMORROW!*](https://www.youtube.com/watch?v=pUPSb9vvGC4) (30/10/2026) và [*【BIRTHDAY STREAM】ĂN BÁNH MỞ QUÀ CÁC BÚN TẶNG*](https://www.youtube.com/watch?v=6Ju1dAwvnos) (31/10/2026).
 * **Cuối năm 2026:** Kênh YouTube đạt khoảng **2.950 – 3.000 người đăng ký** cùng trên **317 video/livestream** và loạt Shorts tương tác đều đặn.
 
 ---

@@ -108,7 +108,7 @@ Tuy nhiên, thay vì thực sự chinh phạt thế giới, "chiến binh báo t
 | Phiên bản | Ngày ra mắt | Minh họa (Mama / Illustrator) | Chuyển động (Papa / Rigger) | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
 | **Model 1.0 (Live2D)** | 03/03/2023 *(Showcase: 06/03/2023)* | `facebook.com/h5n16` *(tên nghệ sĩ đang cập nhật)* | **Suwaa Sagryuu** *(`@SuwaaHakirin`)* | Thiết kế hé lộ 13/07/2022, công bố 13/10/2022, chỉnh sửa 22/11/2022; rig bằng Live2D Cubism |
-| **New Outfit (2026)** | 20/11/2026 | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong buổi stream *[ New Outfit ] Meet Zu in a new look ♥ \| 16+ only !!!* |
+| **New Outfit (2026)** | 20/11/2026 | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong buổi stream [*[ New Outfit ] Meet Zu in a new look ♥ \| 16+ only !!!*](https://www.youtube.com/watch?v=o0de4PmTa8Q) |
 
 ---
 
@@ -120,7 +120,7 @@ Tuy nhiên, thay vì thực sự chinh phạt thế giới, "chiến binh báo t
 * **27/08/2022:** Khởi tạo kênh YouTube dưới danh nghĩa **Azu Livyatan** *(theo Wiki Virtual YouTuber)*.
 * **13/10/2022:** Công bố chính thức model (và thực hiện đợt chỉnh sửa vào ngày **22/11/2022**).
 * **19/01/2023:** Đăng tải video đầu tiên lên kênh YouTube.
-* **03/03/2023:** Chính thức **Debut Live2D** trên YouTube với buổi stream `- DEBUT STREAM - ĐẾN LÚC XÂM CHIẾM TRÁI ĐẤT RỒI (⁄ ⁄•⁄ω⁄•⁄ ⁄)`. Ngày **06/03/2023**, rigger Suwaa đăng tải video *【Live2D Showcase】Azu Livyatan*.
+* **03/03/2023:** Chính thức **Debut Live2D** trên YouTube với buổi stream `- DEBUT STREAM - ĐẾN LÚC XÂM CHIẾM TRÁI ĐẤT RỒI (⁄ ⁄•⁄ω⁄•⁄ ⁄)`. Ngày **06/03/2023**, rigger Suwaa đăng tải video [*【Live2D Showcase】Azu Livyatan*](https://www.youtube.com/watch?v=KgxcFwm1-lU).
 * **Năm 2023:** Đạt **3.000 sub** (22/05/2023), **4.000 sub** (08/07/2023) và **5.000 sub** (10/08/2023).
 
 ### Năm 2024 – Tăng trưởng mạnh & Chuỗi AZUVLOG viral
@@ -134,10 +134,10 @@ Tuy nhiên, thay vì thực sự chinh phạt thế giới, "chiến binh báo t
 * **22/11/2025:** Đăng tải *『AZUVLOG』Meet Azu in a 1:1 ratio at Hobby Horizon ♡ ♡* (**59K+ lượt xem**).
 
 ### Năm 2026 – Kỷ niệm 3 năm, Hobby Horizon 07/2026 & Trang phục mới
-* **Khoảng tháng 03/2026:** Tổ chức livestream kỷ niệm **3 năm hoạt động** (*[ 3rd Anniversary ]*) và ăn mừng cán mốc **80.000 người đăng ký** (tiến lên **90.000 sub** vào khoảng giữa năm 2026).
+* **Khoảng tháng 03/2026:** Tổ chức livestream kỷ niệm **3 năm hoạt động** ([*[ 3rd Anniversary ]*](https://www.youtube.com/watch?v=pobYJde-Inc)) và ăn mừng cán mốc **80.000 người đăng ký** (tiến lên **90.000 sub** vào khoảng giữa năm 2026).
 * **24/06/2026:** Xác nhận trên bài đăng YouTube sẽ góp mặt tại lễ hội **Hobby Horizon (17–19/07/2026)** tại **Sky Expo, Quận 12, TP.HCM**.
 * **Tháng 09–10/2026:** Thực hiện chuỗi **Megalive** nhiều ngày liền giao lưu cùng khán giả.
-* **20/11/2026:** Ra mắt **New Outfit** (*[ New Outfit ] Meet Zu in a new look ♥ | 16+ only !!!*).
+* **20/11/2026:** Ra mắt **New Outfit** ([*[ New Outfit ] Meet Zu in a new look ♥ | 16+ only !!!*](https://www.youtube.com/watch?v=o0de4PmTa8Q)).
 * **Cuối năm 2026:** Kênh YouTube đạt gần **95.800 người đăng ký**, khoảng **236–237 video** và hơn **9,93 triệu lượt xem**.
 
 ---

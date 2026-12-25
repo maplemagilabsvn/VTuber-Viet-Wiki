@@ -116,7 +116,7 @@
 
 ## 🎪 Sự kiện nổi bật
 
-* **Color Fiesta ("Fes Cofi" – 10/2024):** Kitou An Sa đăng tải video kỷ niệm ghé thăm và giao lưu tại lễ hội *Color Fiesta* (`Tôi gặp bạn Dolia xinh xắn này trong Fes Cofi`, hashtag `#cofi`).
+* **Color Fiesta ("Fes Cofi" – 10/2024):** Kitou An Sa đăng tải video kỷ niệm ghé thăm và giao lưu tại lễ hội *Color Fiesta* ([`Tôi gặp bạn Dolia xinh xắn này trong Fes Cofi`](https://www.youtube.com/watch?v=J6l9QIX3KxQ), hashtag `#cofi`).
 * **Color Fiesta Season 15: Emerald (10/2025) & Season 17: Wonderland (10/2026):** Đơn vị chủ quản **&BLOOM Project** góp mặt với khu vực gian hàng và sân khấu giao lưu tại hai mùa lễ hội *Color Fiesta* *(lịch tham dự riêng từng phiên của cá nhân Kitou An Sa đang cập nhật)*.
 * **Hoạt động liên dự án cùng FRAMERS:** Góp mặt trong nội dung giao lưu giữa hai dự án trực thuộc NIJI Entertainment (hashtag `#nijigen #framers #hocchien #backtoschool #vschoolbattle`).
 
@@ -133,7 +133,7 @@
 * [Chú ý âm thanh | GAME KINH DỊ | Kitou An Sa](https://www.youtube.com/watch?v=PCl7GftXBeI) *(4,9K lượt xem)*
 * [An Sa Bantumlum Theo Ý "Anh" | BUCKSHOT ROULETTE](https://www.youtube.com/watch?v=oG7nqtsmnjA)
 * [SINH TỒN CHỈ VỚI 1 Ô | Minecraft](https://www.youtube.com/watch?v=aF8dCZOmGT0)
-* *REACTION TRAILER ANIME VIETNAM 7.1.111 | KITOU AN SA | NIJIGEN* *(1,7K lượt xem)*
+* [*REACTION TRAILER ANIME VIETNAM 7.1.111 | KITOU AN SA | NIJIGEN*](https://www.youtube.com/watch?v=6_UJB9pE55c) *(1,7K lượt xem)*
 * *Little Du Ca 響ゆうか why are you crying, crying so hard* *(YouTube Shorts, 25K lượt xem)*
 * *An Sa often orders food online* *(YouTube Shorts, 16K lượt xem)*
 

@@ -108,7 +108,7 @@ Rồi tại một vùng đất xa, một bé gái ra đời trong gia đình bì
 * **01/09/2022:** Kích hoạt tính năng **hội viên** *(Membership — Hội kín Ochapi)* trên YouTube.
 * **08/09/2022:** Chạm mốc **20.000 người đăng ký** trên YouTube ngay trong một buổi stream trò chuyện.
 * **25/10/2022:** Ra mắt trực tuyến trên **Bilibili** cùng tiểu nhóm trò chuyện **Talk-a-Tea** (cùng Hibiki Du Ca và Nika Linh Lan).
-* **17/11/2022:** Thực hiện buổi stream `【FREETALK】CẢM NHẬN ANI ANI` chia sẻ trải nghiệm sau dịp lễ hội AniAni Festival.
+* **17/11/2022:** Thực hiện buổi stream [`【FREETALK】CẢM NHẬN ANI ANI`](https://www.youtube.com/watch?v=PgluLHSdiE4) chia sẻ trải nghiệm sau dịp lễ hội AniAni Festival.
 * **25/12/2022:** Phát hành bản cover solo chính thức đầu tiên — **"One Voice" (ただ声一つ)** của Rokudenashi.
 
 ### Năm 2023 – Các bản cover nổi bật
@@ -118,13 +118,13 @@ Rồi tại một vùng đất xa, một bé gái ra đời trong gia đình bì
 
 ### Năm 2024 – Lễ tốt nghiệp
 * **25/05/2024:** Fanpage chính thức của NIJIGEN thông báo **Kisaki Thiên Trà** sẽ chính thức tốt nghiệp vì lý do cá nhân.
-* **27/05/2024 (20:00):** Tổ chức buổi livestream tốt nghiệp `Lần cuối cùng này, tất cả hãy cùng ở bên cạnh tớ nhé ~ | Lễ Tốt Nghiệp Của Kisaki Thiên Trà`, khép lại hành trình hơn 2 năm hoạt động cùng NIJIGEN *(tính đến cuối tháng 12/2026, kênh YouTube lưu trữ ghi nhận **26,2K người đăng ký**, **301 video** và **1.237.176 lượt xem**)*.
+* **27/05/2024 (20:00):** Tổ chức buổi livestream tốt nghiệp [`Lần cuối cùng này, tất cả hãy cùng ở bên cạnh tớ nhé ~ | Lễ Tốt Nghiệp Của Kisaki Thiên Trà`](https://www.youtube.com/watch?v=aJP3lLUL3wg), khép lại hành trình hơn 2 năm hoạt động cùng NIJIGEN *(tính đến cuối tháng 12/2026, kênh YouTube lưu trữ ghi nhận **26,2K người đăng ký**, **301 video** và **1.237.176 lượt xem**)*.
 
 ---
 
 ## 🎪 Sự kiện nổi bật
 
-* **Vietnam - Japan Comic Fes 2022 (27–28/08/2022 – Nhà thi đấu Nguyễn Du, 116 Nguyễn Du, Q.1, TP.HCM):** Lễ hội truyện tranh và văn hóa Việt – Nhật lớn tại TP.HCM. Thiên Trà thực hiện buổi phát sóng `Cảm nhận lần đầu ra mắt tại VIETNAM - JAPAN COMIC FES 2022 x NIJIGEN VTUBER PROJECT` (28/08/2022) ngay sau sự kiện *(chi tiết vai trò cụ thể trên sân khấu/gian hàng: Đang cập nhật)*.
+* **Vietnam - Japan Comic Fes 2022 (27–28/08/2022 – Nhà thi đấu Nguyễn Du, 116 Nguyễn Du, Q.1, TP.HCM):** Lễ hội truyện tranh và văn hóa Việt – Nhật lớn tại TP.HCM. Thiên Trà thực hiện buổi phát sóng [`Cảm nhận lần đầu ra mắt tại VIETNAM - JAPAN COMIC FES 2022 x NIJIGEN VTUBER PROJECT`](https://www.youtube.com/watch?v=WF-hj0BWNKA) (28/08/2022) ngay sau sự kiện *(chi tiết vai trò cụ thể trên sân khấu/gian hàng: Đang cập nhật)*.
 * **Ra mắt tiểu nhóm Talk-a-Tea (25/10/2022 – Bilibili):** Đêm diễn ra mắt trực tuyến của sub-unit chuyên trò chuyện thuộc NIJIGEN gồm ba thành viên **Hibiki Du Ca**, **Kisaki Thiên Trà** và **Nika Linh Lan**.
 * **AniAni Festival 2 (13/11/2022):** Sau sự kiện, Thiên Trà tổ chức buổi stream `【FREETALK】CẢM NHẬN ANI ANI` (17/11/2022) giao lưu cùng khán giả *(địa điểm cụ thể và vai trò trên sân khấu: Đang cập nhật)*.
 

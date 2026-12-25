@@ -96,7 +96,7 @@
 | Phiên bản | Ngày ra mắt | Thiết kế (Design) | Minh họa (Mama / Illustrator) | Chuyển động (Papa / Rigger) | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Model 1.0 (Gốc)** | 08/08/2021 | *(Đang cập nhật)* | Siriuf Long | Vịt | Tóc hồng tết bím hai bên, cài tóc trắng, mắt hồng, răng nanh nhỏ, đầm sweet Lolita hồng – trắng kèm túi thỏ bông |
-| **Trang phục 2 (2nd Outfit)** | 01/01/2022 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong stream `Du Ca Pro Max?? \| 2ND OUTFIT REVEAL` |
+| **Trang phục 2 (2nd Outfit)** | 01/01/2022 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong stream [`Du Ca Pro Max?? \| 2ND OUTFIT REVEAL`](https://www.youtube.com/watch?v=rYaODjY_s5E) |
 | **Model Chibi (VIP Model)** | 09/08/2024 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong stream kỷ niệm 3 năm hoạt động |
 | **Model 3D** | 14/02/2025 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong stream sinh nhật `3D REVEAL BIRTHDAY STREAM`, dùng trong stream *Ring Fit Adventure* |
 
@@ -106,7 +106,7 @@
 
 ### Năm 2021 – Ra mắt Gen 1 & Tăng trưởng thần tốc
 * **03/08/2021:** Thành lập kênh YouTube chính thức.
-* **04/08/2021:** Đăng tải video giới thiệu đầu tiên `MY NAME IS HIBIKI DU CA ゴッドの響ゆうかです！`.
+* **04/08/2021:** Đăng tải video giới thiệu đầu tiên [`MY NAME IS HIBIKI DU CA ゴッドの響ゆうかです！`](https://www.youtube.com/watch?v=VcnooTyx-uc).
 * **08/08/2021:** Chính thức debut trên YouTube với buổi phát sóng [`Lễ cưới của Hibiki Du Ca cùng các Người đẹp | HIBIKI DU CA DEBUT STREAM`](https://www.youtube.com/watch?v=RZ6LFJwYxL0).
 * **10/08/2021:** Đạt mốc **10.000 người đăng ký** chỉ sau 2 ngày debut.
 * **11/08/2021:** Ra mắt bản cover solo chính thức đầu tiên — *"Goodbye Sengen"* (Chinozo).
@@ -119,7 +119,7 @@
 * **16/12/2021:** Chạm mốc **50.000 người đăng ký** trên YouTube.
 
 ### Năm 2022 – Cán mốc Nút Bạc 100K & Thành lập tiểu nhóm
-* **01/01/2022:** Ra mắt trang phục thứ hai (`2ND OUTFIT REVEAL`).
+* **01/01/2022:** Ra mắt trang phục thứ hai ([`2ND OUTFIT REVEAL`](https://www.youtube.com/watch?v=rYaODjY_s5E)).
 * **14/01/2022:** Có buổi livestream đầu tiên trên nền tảng TikTok.
 * **27/01/2022:** Tham dự sự kiện **AniAni Festival x NIJIGEN** cùng Akatsuki Ban Mai.
 * **01/02/2022:** Đạt mốc **60.000 người đăng ký** (`60K SUBS ENDURANCE`).
@@ -135,7 +135,7 @@
 ### Năm 2024 – Vượt qua hiatus, Ra mắt Chibi & Hit Cover
 * **05/02/2024:** Fanpage dự án NIJIGEN thông báo Hibiki Du Ca tạm ngừng hoạt động (*hiatus*) vô thời hạn vì một số lý do khách quan, nhưng các kênh mạng xã hội vẫn duy trì mở.
 * **07/07/2024:** Góp mặt trò chuyện cùng Akatsuki Ban Mai trong buổi lễ tốt nghiệp của người bạn cùng Gen 1.
-* **09/08/2024:** Ra mắt model Chibi (`VIP MODEL REVEAL`) nhân kỷ niệm 3 năm hoạt động.
+* **09/08/2024:** Ra mắt model Chibi ([`VIP MODEL REVEAL`](https://www.youtube.com/watch?v=VZMh5XcoG0w)) nhân kỷ niệm 3 năm hoạt động.
 * **Năm 2024:** Gây sốt với hai bản cover tiếng Việt *"Tò Te Tí"* (~420K lượt xem) và *"Đừng Làm Trái Tim Anh Đau"* (~395K lượt xem), cùng chuỗi reaction *Anh Trai Vượt Ngàn Chông Gai 2024*.
 
 ### Năm 2025 – Ra mắt Model 3D & Đổi thương hiệu &BLOOM
@@ -157,7 +157,7 @@
 * **Ra mắt tiểu nhóm trên Bilibili (10/2022):** Debut trực tuyến cùng **Sirens4U** (23/10/2022, gồm Hibiki Du Ca, [Misora Kanon](./17-kanon-vtuber.md), [Natsumi Hạ Chi](./39-natsumi-ha-chi-vtuber.md), [Nika Linh Lan](./19-nika-linh-lan-vtuber.md) — mảng âm nhạc) và **Talk-a-Tea** (25/10/2022, gồm Hibiki Du Ca, [Kisaki Thiên Trà](./37-kisaki-thien-tra-vtuber.md), Nika Linh Lan — mảng trò chuyện).
 * **Japan Trend Festival 2023 (23–24/09/2023 – Nhà Văn hóa Thanh niên TP.HCM, số 4 Phạm Ngọc Thạch, Q.1):** Lễ hội giao lưu văn hóa Nhật – Việt nhân kỷ niệm 50 năm thiết lập quan hệ ngoại giao Việt Nam – Nhật Bản. Hibiki Du Ca góp mặt trình diễn sân khấu *(ghi nhận fancam tiết mục "Kawaikutegomen")* và phát động tặng vé miễn phí trên kênh YouTube.
 * **Sự kiện Offline riêng & Kỷ niệm 5 năm `#DUCA55` (2023 & 08/2026):** Tổ chức gặp gỡ người hâm mộ trực tiếp *(ghi nhận teaser `HIBIKI DU CA'S OFFICIAL OFFLINE` năm 2023 và chuỗi stream mở bán vé, tặng vé và recap `OFFLINE #DUCA55` tháng 7–8/2026; địa điểm chi tiết: Đang cập nhật)*.
-* **Sự kiện Collab trực tuyến &BLOOM & Niji Ent (2026):** *Ngày hội Niji Ent (&BLOOM + FRAMERS)* (21/06/2026), *&BLOOM Tái ngộ dịp Halloween 2026* (31/10/2026).
+* **Sự kiện Collab trực tuyến &BLOOM & Niji Ent (2026):** *Ngày hội Niji Ent (&BLOOM + FRAMERS)* (21/06/2026), [*&BLOOM Tái ngộ dịp Halloween 2026*](https://www.youtube.com/watch?v=oHnkOiMPdXE) (31/10/2026).
 
 ---
 
