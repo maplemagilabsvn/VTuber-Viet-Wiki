@@ -101,7 +101,7 @@ Tuy nhiên, trong một trận chiến quyết liệt, sự nhiễu loạn khôn
 
 ### Năm 2021 – 2024 – Khởi tạo kênh, Debut & Sản phẩm âm nhạc tập thể
 * **26/09/2021:** Khởi tạo kênh YouTube chính thức.
-* **19/05/2024 (20:30 GMT+7):** Chính thức ra mắt tại **Hojo Studio** với tư cách thành viên thứ 5 (Gen 2) qua buổi phát sóng `-DEBUT STREAM- SUKI ĐÃ TỚI RỒI ĐÂYYYY`.
+* **19/05/2024 (20:30 GMT+7):** Chính thức ra mắt tại **Hojo Studio** với tư cách thành viên thứ 5 (Gen 2) qua buổi phát sóng [`-DEBUT STREAM- SUKI ĐÃ TỚI RỒI ĐÂYYYY`](https://www.youtube.com/watch?v=q7HRkEUyDek).
 * **30/06/2024:** Góp mặt trong MV gốc tập thể **KEEP SHINING - HOJO!** cùng Lunaby, Sim Chan, Rika Midori và Morie *(phát hành trên Spotify, Apple Music, YouTube Music bởi M Music Records / Bandina / METUB Network)*.
 * **14/08/2024:** Ra mắt MV cover lời Việt **Sway To My Beat In Comos - Robin (Vietnamese Version)** đúng dịp sinh nhật.
 

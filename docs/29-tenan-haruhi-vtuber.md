@@ -104,7 +104,7 @@ Trên phần giới thiệu kênh YouTube chính thức, **Tenan Haruhi** tự m
 * **01/11/2026:** Đồng hành cùng Kagami Toki trong buổi watchalong chào đón màn debut model 3D của "chị lớn" Volcaly Deri.
 * **02/12/2026:** Collab *Hands Over* cùng DEKOBU và khách mời Kitō An Sa, Tsubame Kynn trên kênh Volcaly Deri.
 * **Tháng 12/2026:** Phát hành MV cover song ca **Người Đầu Tiên** *(Juky San feat. buitruonglinh)* cùng **Kagami Toki** dưới thương hiệu DEKOBU.
-* **20/12/2026 (19:20 GMT+7):** Chính thức ra mắt **Model 3D (VRChat)** qua buổi phát sóng `ĐÔNG RỒI CÓ THIẾU AI HONG ? | DEBUT MODEL 3D`; cùng lúc, kênh DEKOBU tổ chức buổi **Watchalong Party** với sự cổ vũ của Kagami Toki và Volcaly Deri. Kênh YouTube cá nhân đạt khoảng **2.710–2.720 người đăng ký** cùng **147 video**.
+* **20/12/2026 (19:20 GMT+7):** Chính thức ra mắt **Model 3D (VRChat)** qua buổi phát sóng [`ĐÔNG RỒI CÓ THIẾU AI HONG ? | DEBUT MODEL 3D`](https://www.youtube.com/watch?v=9QgMdweEUFs); cùng lúc, kênh DEKOBU tổ chức buổi **Watchalong Party** với sự cổ vũ của Kagami Toki và Volcaly Deri. Kênh YouTube cá nhân đạt khoảng **2.710–2.720 người đăng ký** cùng **147 video**.
 
 ---
 

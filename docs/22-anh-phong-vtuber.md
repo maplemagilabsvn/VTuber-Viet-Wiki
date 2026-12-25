@@ -105,7 +105,7 @@ Trên tuyến bài giới thiệu thế hệ Gaming VTuber Việt Nam của **Ga
 * **09/05/2024:** Trang Facebook của **FRAMERS** đăng teaser công bố 3 thành viên mới (Ma Thắng, Ảnh Phong, Tếu Tếu).
 * **10/05/2024:** Ảnh Phong chính thức xuất hiện trên Facebook.
 * **13/05/2024 & 22/05/2024:** Xuất hiện trên các bài viết của **GameK** và **Kenh14** giới thiệu làn sóng Gaming VTuber Việt Nam của FRAMERS.
-* **17/05/2024:** Chính thức debut trên YouTube với buổi phát sóng `【DEBUT STREAM】ẢNH PHONG VỪA CÓ PC MỚI NÊN DEBUT NGAY VÀ LUÔN #FRAMERS` *(bản lưu hiển thị ngày đăng 18/05/2024 theo múi giờ quốc tế)*.
+* **17/05/2024:** Chính thức debut trên YouTube với buổi phát sóng [`【DEBUT STREAM】ẢNH PHONG VỪA CÓ PC MỚI NÊN DEBUT NGAY VÀ LUÔN #FRAMERS`](https://www.youtube.com/watch?v=pVjMVJK7mPk) *(bản lưu hiển thị ngày đăng 18/05/2024 theo múi giờ quốc tế)*.
 * **13/06/2024:** Tổ chức stream kỷ niệm đạt **700 người đăng ký**.
 * **30/06/2024:** Chạm mốc **1.000 người đăng ký** trên YouTube.
 * **09/09/2024:** Phát hành bản cover **`Kawaikute Gomen (可愛くてごめん)`** nhân dịp sinh nhật.

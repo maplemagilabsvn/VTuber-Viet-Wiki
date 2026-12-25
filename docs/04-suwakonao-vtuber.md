@@ -106,7 +106,7 @@ Do đặc tính loài sứa vốn không có não, mục tiêu tối thượng c
 ## 🗓️ Lịch sử hoạt động & Cột mốc
 
 ### Năm 2021 – Những bước đi đầu tiên
-* Bắt đầu hoạt động trên YouTube với tư cách VTuber Việt Nam, đăng tải các video và buổi phát sóng đời đầu như *Sứa và chiếc xe đạp bất ổn* (**13/11/2021**) và *(Not a debut) Hồi phục trí nhớ cho Sứa 10%* (**26/11/2021**).
+* Bắt đầu hoạt động trên YouTube với tư cách VTuber Việt Nam, đăng tải các video và buổi phát sóng đời đầu như [*Sứa và chiếc xe đạp bất ổn*](https://www.youtube.com/watch?v=HGhOcHKsJ38) (**13/11/2021**) và [*(Not a debut) Hồi phục trí nhớ cho Sứa 10%*](https://www.youtube.com/watch?v=IAuF8EDskqo) (**26/11/2021**).
 
 ### Năm 2022 – 2023 – Định hình phong cách & Xây dựng cộng đồng Neuron
 * Sử dụng **Model 2.0** với hình tượng thủ thư đeo kính quen thuộc, nhanh chóng ghi dấu ấn qua các buổi kể chuyện đời sống tại Nhật Bản, giao lưu tiếng Nhật và chơi game giải trí.

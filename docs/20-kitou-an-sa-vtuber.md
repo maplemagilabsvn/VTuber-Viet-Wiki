@@ -101,7 +101,7 @@
 * **31/12/2023:** **NIJIGEN Vtuber Project** chính thức công bố thành viên thế hệ thứ ba (**Gen 3**) duy nhất là **Kitou An Sa**, đồng thời đăng tải video hé lộ tạo hình (*Model Reveal*).
 
 ### Năm 2024 – Debut & Hòa nhập cộng đồng
-* **06/01/2024 (20:00):** Chính thức ra mắt (debut) trên YouTube với buổi livestream `Lỡ dại quá đà, Kitou An Sa bị isekai lúc nào không hay - DEBUT STREAM`.
+* **06/01/2024 (20:00):** Chính thức ra mắt (debut) trên YouTube với buổi livestream [`Lỡ dại quá đà, Kitou An Sa bị isekai lúc nào không hay - DEBUT STREAM`](https://www.youtube.com/watch?v=_yYiF8tDuFU).
 * **10/2024:** Chia sẻ video ghi lại trải nghiệm tham dự lễ hội **Color Fiesta** (*Fes Cofi*, đăng ngày 09/10/2024).
 
 ### Năm 2025 – Chuyển đổi sang &BLOOM Project & Collab đa dự án

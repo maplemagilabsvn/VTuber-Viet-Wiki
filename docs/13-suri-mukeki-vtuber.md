@@ -105,7 +105,7 @@ Khi chuyển sinh sang dị giới, **Suri** bị tách thành hai bản thể m
 
 ### Năm 2021 – Ra mắt & Mở rộng Lore Suri / Irus
 * **26/02/2021:** Xuất hiện lần đầu trên các nền tảng trực tuyến *(theo Virtual Humans)*.
-* **17/04/2021:** Chính thức debut trên YouTube với buổi phát sóng `-DEBUT STREAM- Reincarnation of a slime named Suri`.
+* **17/04/2021:** Chính thức debut trên YouTube với buổi phát sóng [`-DEBUT STREAM- Reincarnation of a slime named Suri`](https://www.youtube.com/watch?v=NtWXLRCG10A).
 * **23/09/2021:** Tổ chức Free Talk hé lộ model mới cùng cốt truyện mở rộng của Suri và Irus.
 * **12/10/2021:** Ra mắt model bản thể khác mang tên **Irus**.
 * **30/10/2021:** Tổ chức buổi stream mừng sinh nhật đầu tiên sau khi debut.

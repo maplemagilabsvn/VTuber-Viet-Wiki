@@ -109,7 +109,7 @@ Trong thiết lập nhân vật, Du Chama là **em gái sinh đôi của K CHAN*
 * **30/06/2024:** Thành lập kênh YouTube chính thức.
 * **10/07/2024:** Đăng tải bài viết VTuber đầu tiên trên Facebook.
 * **05/08/2024:** Công bố tạo hình model Live2D chính thức.
-* **11/08/2024:** Chính thức debut với buổi stream **`[DEBUT STREAM] Du-chama! Máy Giặt Đã Bắt Đầu Hoạt Động!!🍥🎀`**, bùng nổ cột mốc **10.000 người đăng ký** và **2.200 người xem trực tiếp**.
+* **11/08/2024:** Chính thức debut với buổi stream **[`[DEBUT STREAM] Du-chama! Máy Giặt Đã Bắt Đầu Hoạt Động!!🍥🎀`](https://www.youtube.com/watch?v=c8aeYtCI6_k)**, bùng nổ cột mốc **10.000 người đăng ký** và **2.200 người xem trực tiếp**.
 * **07/09/2024:** Cán mốc **20.000 người đăng ký** trên YouTube; đến ngày **11/09/2024** chính thức mở gói **YouTube Membership**.
 * **11/12/2024 & 28/12/2024:** Phát hành bộ đôi vlog viral *[VLOG#1] Một ngày Đi Cosplay Cùng Du-Chama có gì vui?* (**249K+ lượt xem**) và *[VLOG#2] Một ngày cosplay tại nhà của Vtuber Du-chama* (**165K+ lượt xem**).
 * **19/12/2024:** Đón sinh nhật chung đầu tiên cùng **K CHAN**.

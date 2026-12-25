@@ -110,7 +110,7 @@ Những câu chuyện vụn vặt và trải nghiệm thú vị từ quán bún 
 
 ### Năm 2026 – Debut 2.0 Umarin & Phát triển cộng đồng
 * **08/03/2026:** Tham gia buổi **Mega Collab Among Us** đông đảo cùng nhiều VTuber Việt Nam (Malfine, Datas102, Moe Kimora, Siini, Sứa Pollo, Fuyuki Inari, Tiểu thư Miho, SylvirNoctra, Itachizame).
-* **20/04/2026:** Chính thức **Debut 2.0** trên YouTube với tên gọi **Umarin**, mở buổi phát sóng *【DEBUT STREAM】IDOL BÁN BÚN BOÀ TỚI ĐÂY !!!*.
+* **20/04/2026:** Chính thức **Debut 2.0** trên YouTube với tên gọi **Umarin**, mở buổi phát sóng [*【DEBUT STREAM】IDOL BÁN BÚN BOÀ TỚI ĐÂY !!!*](https://www.youtube.com/watch?v=uovBdaqVYEg).
 * **19/05/2026:** Tổ chức buổi collab đấu trí *Blood on the Clocktower*.
 * **30–31/10/2026:** Thực hiện chuỗi livestream mừng sinh nhật gồm *IT'S MY BIRTHDAY TOMORROW!* (30/10/2026) và *【BIRTHDAY STREAM】ĂN BÁNH MỞ QUÀ CÁC BÚN TẶNG* (31/10/2026).
 * **Cuối năm 2026:** Kênh YouTube đạt khoảng **2.950 – 3.000 người đăng ký** cùng trên **317 video/livestream** và loạt Shorts tương tác đều đặn.

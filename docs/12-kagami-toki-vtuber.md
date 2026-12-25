@@ -105,7 +105,7 @@ Bị mất hết sức mạnh thần linh, để mưu sinh và từng bước kh
 | **Model 1.0 (Gốc)** | 05/05/2024 *(debut lại với Vietuber: 30/06/2024)* | — | Aofumi Ly Li | Batz | Phiên bản Mèo Thời Gian gốc; BGM debut: にょる |
 | **Model 2.0 (*Toki 2.0 / Devi Nyannnnn*)** | 28/06/2025 | — | Sammacherasu | Rich Tran | Thiết kế áo hoodie kèm phụ kiện mèo đặc trưng, tông màu chủ đạo hồng – đen |
 | **Trang phục bãi biển (*Mèo Biển*)** | 11/07/2026 | — | Sammacherasu | Rich Tran | Ra mắt qua stream *【NEW OUTFIT REVEAL】Chuẩn bị ra khơi cùng "Mèo Biển" Kagami Toki nha !!* |
-| **Model 3D** | 15/11/2026 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong buổi phát sóng *IT'S TOKI 3D TIME! \| 3D DEBUT* |
+| **Model 3D** | 15/11/2026 | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* | Ra mắt trong buổi phát sóng [*IT'S TOKI 3D TIME! \| 3D DEBUT*](https://www.youtube.com/watch?v=6YHH_07H0jk) |
 
 ---
 
