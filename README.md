@@ -1,6 +1,3 @@
-> [!WARNING]
-> **Đây không phải repository gốc.** Nội dung và mã nguồn tại đây là bản fork và có thể lệch so với dự án gốc. Nếu bạn đi lạc, vui lòng quay về **[repo gốc của tác giả: letamphong628/VTuber-Viet-Wiki](https://github.com/letamphong628/VTuber-Viet-Wiki)**.
-
 <div align="center">
 
 # VTuber Việt Wiki
